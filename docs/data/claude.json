@@ -1,164 +1,234 @@
 {
   "items": [
     {
-      "id": "cc_d4a02db2",
-      "title": "Claude の Fable・Opus・Sonnet に設計・管理・実装を分けたら、テストを通った穴を最後のレビューだけが見つけた",
-      "url": "https://zenn.dev/kuu_dqx/articles/fable-opus-sonnet-three-stages",
+      "id": "cc_d4f0012f",
+      "title": "「勝手に送らない・推測で埋めない」製造業AIの設計：Claude for Manufacturing の17スキルの調査と動作検証",
+      "url": "https://zenn.dev/retrieva_tech/articles/e8188074fed653",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527574+00:00",
-      "excerpt": "個人で、自宅のサーバ群と小さなアプリをいくつか運用しています。作業のほとんどは Claude Code と一緒にやっています。 2026年11月の半ばから、Claude のモデルを1つに決めず、段ごとに分けて任せるようにしました。計画と設計は Fable、作業の管理とレビューは Opus、実装は Sonnet です。 この記事は、その体制で 11月21日の夕方から22日にかけて回した4件の記録です"
+      "fetchedAt": "2026-12-03T06:48:24.896126+00:00",
+      "excerpt": "2026年11月、Anthropicは製造業向けのClaudeのプラグイン「Claude for Manufacturing」を公開しました。本記事では、GitHubで公開されているプラグインの中身（READMEと各スキルの手順書）をもとにその特徴を整理し、実際にスキルを動かして確かめた結果と、実案件で使うための前提条件を紹介します。 この記事の読み方 DX推進・企画・営業の方：「はじめに」、1章"
     },
     {
-      "id": "cc_81735c59",
-      "title": "Claude Codeに作業フォルダの外を触らせない——PreToolUseフックで範囲外の読み書きと破壊的コマンドを確認にする",
-      "url": "https://zenn.dev/kensho_ya/articles/claude-code-pretooluse-hook-workspace-guard",
+      "id": "cc_117e4560",
+      "title": "Claude Desktop の拡張（.mcpb）を自作して分かった、仕様書どおりにいかない挙動",
+      "url": "https://zenn.dev/ceres_tech_blog/articles/96bffdcfe1b695",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527540+00:00",
-      "excerpt": "ST・FHマクロ用のスキルの原本、マニュアルの PDF、記事の原稿を、私は1台の外付けドライブにまとめて置いている。Claude Desktop の Code タブ（Claude Code）には、そのドライブの中だけで作業させている。 この線引きは、全部の会話で読まれる指示ファイル（CLAUDE.md）に文章で書いたうえで、Claude Code のフックでも確かめさせている。範囲の外へ書く・範囲"
+      "fetchedAt": "2026-12-03T06:48:24.896071+00:00",
+      "excerpt": "社内で「AI を業務で使おう」という話になったとき、エンジニアには Claude Code のようなターミナルの道具があります。一方で、営業・企画・管理部門のメンバーにとっては、ターミナルを開くこと自体がハードルです。 その点、Claude Desktop はとても都合がいい 道具です。普通のデスクトップアプリとして入り、チャットで頼めば作業してくれる。そして カスタムの MCP サーバーを足すこ"
     },
     {
-      "id": "cc_3fbdeea7",
-      "title": "CLAUDE.mdの「やるな」は止まるか。deny・hookと同じ操作で90回比べた",
-      "url": "https://zenn.dev/kosukeozawa/articles/claude-md-deny-hook-compare",
+      "id": "cc_877d15ff",
+      "title": "クリップした記事をClaudeにつないで、自分が読んだものについて聞いてみる",
+      "url": "https://zenn.dev/trevor/articles/365019ca2bba4d",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527510+00:00",
-      "excerpt": "Claude Code に「.env を読むな」「rm -rf をするな」と伝える場所は3つあります。CLAUDE.md に書く、settings.json の permissions.deny に書く、PreToolUse の hook で止める。公式ドキュメントは「CLAUDE.md は文脈で、強制する設定ではない。確実に止めたいなら hook を使う」と書いています。 では、実際に同じ操作を"
+      "fetchedAt": "2026-12-03T06:48:24.896013+00:00",
+      "excerpt": "トレバーです。1234asdfという、読んだ記事をクリップしておくアプリを個人で作っています。この記事には自分のサービスの紹介が含まれます。先にお伝えしておきます。 読んだ記事はブックマークしたり、自分あてのチャットにリンクを送ったりしていました。でも、あとから見返すことはほとんどありませんでした。保存するのは簡単で、困っていたのは取り出すほうでした。 それで、クリップした記事をAIアプリから読め"
     },
     {
-      "id": "cc_2950bcf2",
-      "title": "「AIっぽい文章」をやめたくて、Claude Codeに自分の文体を学習させるスキルを作った話",
-      "url": "https://zenn.dev/astrskcojp/articles/ef8b23f02e63a2",
+      "id": "cc_6bf0ac7b",
+      "title": "社内の Claude 使いすぎを止めたくて動画を作ったら、ドパガキ仕様に進化した話",
+      "url": "https://zenn.dev/msmt/articles/0958886c30c0da",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527477+00:00",
-      "excerpt": "📖 読了時間：約10分 この記事でわかること AI文章の「AIっぽさ」問題に、引き算（NGワード回避）ではなく足し算（自分の書き癖を覚えさせる）で挑んだ話 最初に思いついたアイデアが、なぜ壁打ちの中で筋が悪いと判明したか 実際にどう設計し、Claude Codeのmemory機構とskillでどう形にしたか ChatGPTやClaudeに文章を書いてもらうと、どうしても「AIっぽさ」が出ることがあ"
+      "fetchedAt": "2026-12-03T06:48:24.895959+00:00",
+      "excerpt": "ドパガキに育てられた結果、30秒より長い動画が作れない体になりました。 どうも、アトラエでコーポレートエンジニアやってます、紺谷です。 この記事は「Atrae Security × CorporateIT Advent Calendar 2026」の2日目の記事です。 昨日は同じチームのオミが、アドベントカレンダーの開幕あいさつを書いてくれました。 さてさて、2日目ということで、 今回は、社内の "
     },
     {
-      "id": "cc_585c8ba4",
-      "title": "【非エンジニア】Claude Codeを使ってはじめて筋トレアプリを一人で作ってリリースするまで",
-      "url": "https://zenn.dev/astrskcojp/articles/07bfc4e879645f",
+      "id": "cc_28b17dd1",
+      "title": "Inspectorの検出を週次でClaudeに直させる仕組み ― 検出から修正・再検査まで回す週次ループ",
+      "url": "https://zenn.dev/kokosu/articles/inspector-weekly-claude-fix",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527423+00:00",
-      "excerpt": "📖 読了時間：約5分 この記事でわかること 非エンジニアのディレクターが、筋トレアプリへの不満をきっかけに自分でアプリを作ることになった経緯 「社内エンジニアに頼む」→「AIで自分でもできそう」→「結局1人でリリースまで完了」という方針転換の中身 構想・ワイヤーフレーム作りから実装までの、実際の進め方の変化 普段はディレクターとして、クライアント業務や社内のプロジェクトを横断的に見ている自分ですが"
+      "fetchedAt": "2026-12-03T06:48:24.895912+00:00",
+      "excerpt": "本番の Inspector を開いたら、HIGH が70件超ありました。 全部、修正版が出ているはずのものばかりです。 なのに、アプリを何度デプロイしても消えない。 原因はアプリの側にありませんでした。 ベースイメージが1か月ほど作り直されておらず、古い OS パッケージのまま出荷され続けていたんです。 ベースを作り直さない限り、アプリのデプロイを何回回しても OS パッケージの脆弱性は消えません"
     },
     {
-      "id": "cc_9e5c49d2",
-      "title": "声で頼むとタスクに分けて進めてくれる Claude Duet に、割り込みの受付係をお願いしたい",
-      "url": "https://zenn.dev/flinters_blog/articles/c460f8eb696564",
+      "id": "cc_7fbf101a",
+      "title": "claude -p を自動で回すときの落とし穴 4 つ",
+      "url": "https://zenn.dev/usagit/articles/fb43046996fbf0",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527381+00:00",
-      "excerpt": "こんにちは。FLINTERSの河内です。 社内で毎週開いている AI 活用の勉強会で、今回（2026-11-30）は早瀬さんの担当でした。テーマは Claude Duet です。ずっと動いていて、必要なときに向こうから声をかけてくるタイプのエージェントです。ウェイトリストに登録していた早瀬さんのところに先週末に利用の案内が届いたので、それから数日使ってみた報告をしてもらいました。 私は個人で Op"
+      "fetchedAt": "2026-12-03T06:48:24.895862+00:00",
+      "excerpt": "claude -p を子プロセスとして動かすエージェント基盤を作っています。対話で使うときには見えない振る舞いに、自動で回す中で 4 回つまずきました。 最初は作り始めの日です。道具を絞るつもりで --allowedTools Read だけを渡したところ、Bash で date が実行されました。 そのあとも、つまずきは続きました。途中で止めたはずの実行が、終了コード 0 の「成功」として記録さ"
     },
     {
-      "id": "cc_253037c6",
-      "title": "Claude APIのモデル廃止を棚卸し——Sonnet 4.5は11/30廃止・Opus 4.5は1/22・Haiku 4.5も期日超え",
-      "url": "https://zenn.dev/sktt_panda/articles/claude-api-model-deprecation-audit-2026-11",
+      "id": "cc_e2d56693",
+      "title": "週末主夫ハーネスクッキング 〜Claudeと「レシピ通りにしかできない」からの卒業〜",
+      "url": "https://zenn.dev/wisevine/articles/a07ef9bf504815",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527291+00:00",
-      "excerpt": "Claude API では、Sonnet 4.5（claude-sonnet-4-5-20250929）の廃止日が 2026年11月30日だった。11月23日には Opus 4.5 の廃止予告も出て、廃止日は 2027年1月22日。廃止されたモデルへのリクエストは 404 not_found_error になる モデル廃止ページの「Tentative retirement date」は「この日より"
+      "fetchedAt": "2026-12-03T06:48:24.895792+00:00",
+      "excerpt": "「レシピ通りにしかできないね」 「コクがない！」 家族によく言われてきた言葉です。レシピ通りの何がいけないのか。そもそもコクって何なのか。意味が分かりませんでした。 週末は主夫です。平日はコーポレートITをやっていて、土日は台所に立ちます。目標はひとつで、家族においしいご飯を食べさせたい。 この記事は、AIに料理をさせる話ではありません。AIと一緒に、少しずつ高いレベルの料理ができるようになる話で"
     },
     {
-      "id": "cc_4ed29cc1",
-      "title": "Claude Duetを自動化に組む前に、公式の制約を読む",
-      "url": "https://zenn.dev/mokudesignworks/articles/claude-duet-official-limits",
+      "id": "cc_7a40236a",
+      "title": "【アドベントカレンダー2日目】参考画像 1 枚から、分解できるロボットの生き物を Claude に 3 体作らせた",
+      "url": "https://zenn.dev/kamijoharuto/articles/cutaway-robot-creatures",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.527225+00:00",
-      "excerpt": "Claude Duetは、Anthropicが出した個人向けのAIエージェントです。 2026年11月28日に公式の記事と製品ページを読み直したので、自動化を組む人が判断に使える範囲を整理します。 この記事は、公式が書いていることだけを元にしています。 使った感想や、動作の検証は含みません。 Duetは、research preview(試験提供)の位置づけです。 製品ページには、次のように書かれ"
+      "fetchedAt": "2026-12-03T06:48:24.895747+00:00",
+      "excerpt": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレの2日目ということで、昨日の3本と合わせて合計6本のブログが出る予定です。1日やってみて、ほとんど人手で1日3本を書くのは大変だとわかりました。そのため、環境を整えて、書くことに集中できるようにしたいなと思っています。 今回は、Claude Code に参考画像を 1 枚渡して、分解できるロボットの生き物の 3D"
     },
     {
-      "id": "cc_b5d9d8e7",
-      "title": "Claude Code の Stop フックでテストを検証させた。分かった上限と、効かなかった場面",
-      "url": "https://zenn.dev/oaoage/articles/claude-code-stop-hook-test-check",
+      "id": "cc_3a8f15c2",
+      "title": "Claude Code の指示はどこに書くか — 「いつ読み込まれるか」で選ぶ設定と、反復・レビューの進め方",
+      "url": "https://zenn.dev/cvl/articles/claude-code-instruction-placement",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.490013+00:00",
-      "excerpt": "Claude Code が「できました」と言って終わるとき、本当にテストが通っているかを、Stop フックで外から確かめさせる試験をしました。フックはテストを走らせ、失敗なら終了を拒否して、失敗内容を Claude に返します。 結果は、期待した「フックのおかげで直った」例は作れませんでした。課題が簡単で、フックなしでも全件成功したためです。代わりに、直せないテストではフックが9回起動して打ち切ら"
+      "fetchedAt": "2026-12-03T06:48:24.895693+00:00",
+      "excerpt": "Claude Code を使い込むほど、「この指示はどこに書けばいいのか」で迷う場面が増えます。CLAUDE.md、.claude/rules/、@import、スキル、サブエージェント、REVIEW.md と置き場所は複数あり、どこに書いても一応は動いてしまうため、気づかないうちにコンテキストを無駄にしていることもあります。 本記事では、これらを「いつ読み込まれるか」という1つの軸で整理します。"
     },
     {
-      "id": "cc_2d77cdd0",
-      "title": "CLAUDE.md に書くだけでは守られなかったので、Claude Code のフックで見張らせた",
-      "url": "https://zenn.dev/room_25/articles/claude-code-rules-hooks",
+      "id": "cc_dbac016e",
+      "title": "Electronが重いのとプロンプト注入が嫌で、Claude CodeやCodexをまとめて使える14MBのRust製クライアント",
+      "url": "https://zenn.dev/eveningstudy/articles/d738acd9f01dd3",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489979+00:00",
-      "excerpt": "英単語アプリを2つ、Claude Code にほぼ全部を任せて作っています。作者がやるのは、決めること、聴いて選ぶこと、ログインすることくらいです。 任せる量が増えるほど、「この決まりだけは守ってほしい」というものが増えました。最初はそれを全部 CLAUDE.md に書いていましたが、書いてあっても守られない日がありました。 そこで、守らせたいことのうち、機械で判定できるものはフックとテストに移す"
+      "fetchedAt": "2026-12-03T06:48:24.895611+00:00",
+      "excerpt": "最近いろいろなプランやツールを試していたら、手元の PC にコーディングエージェント（Devin、Kiro、Claude Code、Codex、Antigravity など）がどんどん増えてきました。ターミナルを行き来するのが面倒になってきたので、ひとつにまとめて管理できるクライアントを探し始めました。 ただ、アカウントをプロキシ経由で抜き出して独自のエージェントフレームワークで動かすタイプのクラ"
     },
     {
-      "id": "cc_10c251c8",
-      "title": "v0・Claude Code・Cursor で作った日本語ページの崩れを6業種で数えた（直しの CSS つき）",
-      "url": "https://zenn.dev/nihongo_ui/articles/b4efdf19ad39c5",
+      "id": "cc_e1aae57c",
+      "title": "Windows で Claude Code を止める git push を例に、権限・フック・テストを実測する",
+      "url": "https://zenn.dev/charge0315/books/claude-code-windows-guardrails",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489943+00:00",
-      "excerpt": "Claude Code や Cursor、v0 にお店のホームページを作らせると、それらしいページが数分でできあがります。ところが、スマホで開いてみると、文字が詰まって読みにくい、変な所で改行されている、ということがよくあります。AIは英語のページを基準に作るので、日本語では初期値のままだと崩れるからです。 整体院、定食屋、美容室、行政書士、工務店、子どもの教室の6業種で、AIが英語の初期値のまま"
+      "fetchedAt": "2026-12-03T06:48:24.856692+00:00",
+      "excerpt": "Windows 11 と Claude Code 2.1.332 で、git push を止める設定を実行して確かめた記録です。 Bash ツールと PowerShell ツールの両方で、deny・ask・フックの効き方を比べ、 PowerShell 5.1 の構文エラー、フックの入力の文字コード、すり抜けにくい判定とそのテストを、 本に全文を載せたスクリプトと実際の出力で確かめます。 Anthr"
     },
     {
-      "id": "cc_c628c6df",
-      "title": "Claude Codeを夜中に回す前にやっておく、お金の安全装置まとめ",
-      "url": "https://zenn.dev/saihu/articles/6eaee60a1fb059",
+      "id": "cc_9832cb1e",
+      "title": "Claude Codeのサブエージェント: コンテキストとトークン数",
+      "url": "https://zenn.dev/systemdesignsim/articles/claude-code-subagents-explained",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489888+00:00",
-      "excerpt": "Claude Codeを寝ている間に回すようになってから、朝いちばんに気になるのは「ちゃんと終わったか」より「いくら使ったか」になりました。自分がやっている対策を、月額プランとAPIキーに分けてまとめます。 ここを間違えると、下の対策が全部ずれます。 対話モードで /status を開くと、使われているログインが出ます ANTHROPIC_API_KEY が環境変数に入っていると、月額プランより優"
+      "fetchedAt": "2026-12-03T06:48:24.856635+00:00",
+      "excerpt": "本記事は System Design Simple の英語記事の日本語版です。原文: Claude Codeのサブエージェントは、読む作業をヘルパーに渡す仕組みです。ヘルパーはそれぞれ自分のコンテキストウィンドウで動き、要約だけをメインの会話に戻します。だからメインの会話は、読んだファイルの中身ではなく、やるべき作業そのものを抱えたままにできます。ただしヘルパーも自分のトークンを使います。Anth"
     },
     {
-      "id": "cc_225a0172",
-      "title": "Claude Codeのモデルとeffortの使い分け：失敗したらどっちを上げるか",
-      "url": "https://zenn.dev/miyan/articles/claude-code-model-effort",
+      "id": "cc_7ad48db7",
+      "title": "Claude Codeが人間に優しいPRの説明文を作るようにする",
+      "url": "https://zenn.dev/to43ki/articles/12affdfe97cdba",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489849+00:00",
-      "excerpt": "Claude Codeを使っていると、モデル選びで迷います。 全部Opusにすると安心だけど、コストと速度がつらい 全部Haikuにすると安いけど、大事な場面で失敗しそうで不安 失敗したとき「モデルを上げる」以外の打ち手が思いつかない 私の運用では、タスクの種類ごとにモデルを固定し、失敗したときは診断してからモデルかeffort（＝モデルにどれだけ粘って働かせるかの設定）のどちらかを上げる、という"
+      "fetchedAt": "2026-12-03T06:48:24.856575+00:00",
+      "excerpt": "こちらはTechCommit AdventCalendar2026の3日目の記事になります。 Claude CodeにPRを作らせるとき、説明文はClaudeが書いたものをそのまま出していませんか？ PRの説明文を読むのは人間です。毎回構成の違う文章を渡されると、読む側はしんどい思いをします。AIに任せて手を抜くのはよいのですが、手を抜くなら工夫して手を抜く必要があります。 この記事ではClaud"
     },
     {
-      "id": "cc_21f1c1fd",
-      "title": "Claude Codeで「蚊になる3Dゲーム」を3日で作った話：three.jsのトゥーン表現と当たり判定",
-      "url": "https://zenn.dev/oreumgames/articles/3065f1796d0b10",
+      "id": "cc_3c460560",
+      "title": "Claude Code で 3D モデルから物理シミュレーションまで通す: 部品の強度計算と、大手町を吹き抜ける台風の風",
+      "url": "https://zenn.dev/wfukatsu/articles/20261202-224226-cad-physics-lbm-wind",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489817+00:00",
-      "excerpt": "韓国で無料のブラウザゲームを作っている OREUM GAMES です。 Claude Code で作った3Dゲーム「MOGIZ（モギズ）」の作り方を、技術寄りにまとめます。 遊べるページ: プレイヤーは家に住む一家を狙う蚊です。 蚊をドローンのように上下左右に動かして、血を吸いやすい場所を探してチュウチュウ吸うのがこのゲームの面白さです。 一回の命で家族7人（猫、犬、赤ちゃん、男子高校生、母、父、"
+      "fetchedAt": "2026-12-03T06:48:24.856531+00:00",
+      "excerpt": "この記事では、3D モデルを作るところから物理シミュレーションの結果を出すところまでを Claude Code で通すためのリポジトリ 3d-phys-simulation の中身と使い方を解説します。入っているのは次の 2 つです。 cad-physics-sim スキル: CAD で作った部品に対して、強度(応力・たわみ)、固有振動、熱伝導、落下や機構の動きを計算し、手計算の式と照合したレポー"
     },
     {
-      "id": "cc_6914799c",
-      "title": "Claude Code と話しながら、5日で自分専用のタスク管理アプリを作った（Next.js 16 + Supabase + LINE）",
-      "url": "https://zenn.dev/knowlai/articles/091f66e1dcf67f",
+      "id": "cc_6adc6e63",
+      "title": "Claude Code の「API換算コスト」を自分のログから出す | セッションJSONLの集計スクリプトを30行で書く",
+      "url": "https://zenn.dev/yunisuta/articles/claude-code-api-jsonl-30-claudecode-6qjeyj",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489767+00:00",
-      "excerpt": "KnOwlAi🦉です。ふだんは SES で働いている IT エンジニアで、学びながら作ったものを書いていきます。 最初の記事は、Claude Code と日本語で話しながら作った、自分専用のタスク管理アプリ「やることノート」 の話です。 Today の画面（見本のデータ） 結論から書くと、こうなりました。 1日目で最初の形ができて、5日で毎日使えるものになった コードは自分ではほぼ書いていない（約"
+      "fetchedAt": "2026-12-03T06:48:24.856480+00:00",
+      "excerpt": "Claude Code を毎日回していると、こう聞かれて詰まる瞬間があります。 従量課金(API)で使っていたら、月いくらだったのか どのプロジェクト、どのモデルが重いのか キャッシュは効いているのか 答えは手元にあります。Claude Code はセッションの全やり取りをローカルに JSONL で保存していて、そこにトークン使用量が入っています。この記事では、そのログを集計して日別・プロジェクト"
     },
     {
-      "id": "cc_0df6ed93",
-      "title": "Claude Code に「企画・実装・レビュー・技術判断」の 4 役を任せて、iOS アプリを公開した話",
-      "url": "https://zenn.dev/bossagyu/articles/volstra-claude-code-four-roles",
+      "id": "cc_0b7174cb",
+      "title": "Claude Codeの1回のリクエストを半分にしたら、テスト1件でどれだけ節約できたのか",
+      "url": "https://zenn.dev/deepgroove_blog/articles/fe61efd1f2ed80",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T01:52:29.489697+00:00",
-      "excerpt": "パーソナルジムに通い始めて、筋トレの記録アプリをいくつか使いました。欲しい機能が無かったり、有料だったりする物が多くありました。 いまは AI で開発の手間が下がっています。それなら、欲しい物は全部自分で作ればいい。そう思って作ったのが、筋トレ記録アプリの Volstra です。記録したセットから 17 部位の回復を目安として計算し、今日鍛える部位と種目を提案します。 この記事は、アプリの中身では"
+      "fetchedAt": "2026-12-03T06:48:24.856431+00:00",
+      "excerpt": "この記事は、Deep Groove Product & Tech アドベントカレンダー 2026の3日目の記事です。 QAエンジニアの茂木です。 2026年10月にDeep Grooveに入社し、現在は労務の手続きを扱うSaaSのQAをしています。 前職ではゲームやスマホアプリのQAを担当し、QAの仕事は5年ほどになります。 テストの量が増えてもQAがボトルネックにならないように、テストの設計から"
+    },
+    {
+      "id": "cc_23f51bf0",
+      "title": "Claude Code の定期実行495回の「コスト」を回の種類別に集計した — Max 定額でも見ておく数字",
+      "url": "https://zenn.dev/crossclub_lab/articles/claude-code-unattended-cost-495-runs",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856347+00:00",
+      "excerpt": "この記事は、筆者の Zenn の本・有料 note の案内（PR）を含みます。 Claude Code を毎日自動で動かしていると、「1回でどのくらい使っているのか」が見えなくなります。筆者は 2026年10月22日から、自動の回（claude -p を定期実行するもの）の結果を1回ごとに記録しています。その495回分を、2026年11月30日に集計しました。 最初に断っておきます。この記事の金額"
+    },
+    {
+      "id": "cc_2110d09b",
+      "title": "自作スキルで Claude Code に AI チームを立てて、習慣化アプリを作らせ、使用量がどこに消えたか数えてみた",
+      "url": "https://zenn.dev/ux_xu/articles/mochime-ai-team-setup",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856292+00:00",
+      "excerpt": "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 3 日目の記事です。 ユカイ工学で、BOCCO emo のファームウェアなどソフトウェアを担当している石本です。 好きなものは、テキーラとジンです。テキーラは特にブランコが好きで、力強いアガベの風味にソーダ割りでフレッシュ感が加わるのがたまりません。ジンは、ジュニパーベリーに柑橘の皮やハーブなど何種類ものボタニカルを合わせて、1"
+    },
+    {
+      "id": "cc_328ce6c6",
+      "title": "大仓库用 Cursor 还是 Claude Code？长任务里上下文不够用时先看这几件事",
+      "url": "https://zenn.dev/anyvai/articles/2031426984c18e",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856242+00:00",
+      "excerpt": "在大仓库里做跨很多文件的重构，或把一项任务在同一段对话里拖得很长时，先不要比「谁的上下文窗口数字更大」，也不要问「谁写代码更强」。窗口是厂商能力和套餐限制的一部分，不等于这次会话已经理解了整个仓库。更有用的做法是先看三件事：这次要动多少相互依赖的文件，对话会不会一路追加，中途要不要反复对着 diff 核对。 Cursor 是读者更熟悉的名字。2026-11-30，厂商在官方新闻里写明「Cursor"
+    },
+    {
+      "id": "cc_d213e6d6",
+      "title": "Claude Codeの公開スキルは取り込む前に確認する：自動実行とライセンス",
+      "url": "https://zenn.dev/cutlet_of_pork/articles/claude-code-third-party-skills-vetting",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856193+00:00",
+      "excerpt": "GitHubなどで公開されているClaude Codeのスキル（SKILL.md）は、フォルダごと写すだけで使える。便利な反面、スキルはClaudeに読ませる手順書であると同時に、Claudeにコマンドを実行させる入口にもなる。AnthropicのAgent Skillsの文書でも、セキュリティの節で「自分で作ったかAnthropicから得たスキルだけを使う」ことを勧め、知らない出所のものは使う前"
+    },
+    {
+      "id": "cc_32a2fff1",
+      "title": "Claude Codeの判断待ちを集約し、65件の判断ログを集計した",
+      "url": "https://zenn.dev/ryskokmt/articles/db91969413acf9",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856136+00:00",
+      "excerpt": "Claude Codeを複数セッション立ち上げて仕事をしている。 セッションを増やすと、当然ながら確認事項も増える。 こういう設計にしようと思うんですけど、どうですか？ CIが通りました。マージしていいですか？ 関連する課題を見つけました。Issueを起票しますか？ デプロイしていいですか？ しかも、Claude Codeだけを見ていれば仕事が終わるわけではない。 Slackも見なければならないし"
+    },
+    {
+      "id": "cc_bfa25fc3",
+      "title": "ルールはツールを呼ぶ瞬間に出す: guardrail で CLAUDE.md を軽くする",
+      "url": "https://zenn.dev/kaguraai/articles/tool-guardrails-claude-md",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.856086+00:00",
+      "excerpt": "たとえば、CLAUDE.md に「gh pr merge に --delete-branch を付けない」と書いておいたのに、エージェントが付けてコマンドを組み立てました。ほかの作業中には関係のない注意ですが、そのコマンドを出す直前には読んでほしい一行です。 Kagura Memory Cloud の guardrail は、対応するクライアントの hook が特定のツール呼び出しに反応する仕組み"
+    },
+    {
+      "id": "cc_8d3ed0ed",
+      "title": "Claude Code に Wiki を書かせる仕組みを、フォルダ構成と起動場所から理解する",
+      "url": "https://zenn.dev/otas20261115/articles/claude-code-auto-team-wiki",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T06:48:24.855984+00:00",
+      "excerpt": "「社内 Wiki の執筆を Claude Code に任せて、作業のたびに記録が自動でたまるようにする」という記事を見かけました。読んで終わりにせず、実際にやるならどう組むのかを調べたので、まとめます。フォルダをどう置くか、Claude Code をどこで起動するか、そしてなぜそれで動くのか(CLAUDE.md の読み込みの仕組み)が中心です。 元記事(note)の出発点は、「Wiki が更新され"
     },
     {
       "id": "cc_7e1649f0",
@@ -167,7 +237,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-07T10:02:34+09:00",
-      "fetchedAt": "2026-12-02T01:52:29.785267+00:00",
+      "fetchedAt": "2026-12-03T06:48:25.199410+00:00",
       "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claude Cod..."
     },
     {
@@ -177,7 +247,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-03T04:27:29+09:00",
-      "fetchedAt": "2026-12-02T01:52:29.963984+00:00",
+      "fetchedAt": "2026-12-03T06:48:25.432694+00:00",
       "excerpt": "Official Claude Code Extension Compromise: Security Advisory という記事を読み、開発者が日常的に利用するエディタ拡張機能に潜むリスクについて、改めて整理しておく必要があると感じました。 開発環境が直接狙われるのは、..."
     },
     {
@@ -187,7 +257,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-28T23:34:14+09:00",
-      "fetchedAt": "2026-12-02T01:52:29.964026+00:00",
+      "fetchedAt": "2026-12-03T06:48:25.432750+00:00",
       "excerpt": "月末になると必ず発生する「あの作業」 月末が近づくたびに、こういう状況になっていませんか？ 「今月もExcelの集計シートを手動で更新しないといけない。各担当者のデータを一つひとつ貼り付けて、合計を確認して、グラフを更新して……」 私もそうでした。月次の売上集計は、業務と..."
     },
     {
@@ -197,9 +267,9 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-21T22:38:52+09:00",
-      "fetchedAt": "2026-12-02T01:52:29.964053+00:00",
+      "fetchedAt": "2026-12-03T06:48:25.432788+00:00",
       "excerpt": "定型メール返信を自動化して週2時間を取り戻した方法【Claude Code実践】 受信トレイに吸われ続けた時間 「返信はすぐにしなければ」と思いながら、1通メールを書き始めると10分経っている。そんな経験はないでしょうか。 商談のお礼、資料送付の案内、問い合わせへの返答..."
     }
   ],
-  "lastCollection": "2026-12-02T01:52:29.964064+00:00"
+  "lastCollection": "2026-12-03T06:48:25.432801+00:00"
 }
