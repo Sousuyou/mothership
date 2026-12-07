@@ -1,445 +1,579 @@
 {
   "entries": [
     {
-      "id": "h_42cda62a",
-      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/solve-once-never-again",
-      "domain": "tech.speee.jp",
-      "bookmarkCount": 219,
-      "summary": "※この記事は、2026 Speee Advent Calendar6日目の記事です。 昨日の記事はこちら こんにちは。DX事業本部、開発基盤グループの川田と申します。 開発基盤グループは、各事業部からの依頼を受けながら、各サービスの基盤を横断的に支えるチームです。2025年の後半にかけて、その依頼は月あたりの件数で倍に増えました。私...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/solve-once-never-again",
-      "comments": [
-        {
-          "user": "mr_mayama",
-          "comment": "業務もAIも理解してるから爆速並列で案件が進むんだけどみんなは違うのかな",
-          "tags": [],
-          "timestamp": "2026/12/06 22:40"
-        },
-        {
-          "user": "nabinno",
-          "comment": "何であれ一旦エージェントを介し、定型化＝Skill化できる所を適用すればいい。積まれたキューにもまず当てる。ただ用途をClaude CodeのCLI実行に絞り過ぎでは。",
-          "tags": [
-            "speee",
-            "artificial-intelligence",
-            "intelligent-agent",
-            "automation",
-            "platform-engineering",
-            "site-reliability-engineering",
-            "large-language-model",
-            "knowledge-management",
-            "software-documentation",
-            "workflow-management-system"
-          ],
-          "timestamp": "2026/12/06 21:17"
-        },
-        {
-          "user": "syu-m-5151",
-          "comment": "手順を細かく決めすぎると、見通しが外れた後もAIは律儀に従う。Speeeが実装手順の指定をやめ、成果物と不確実な部分の検証計画へ絞った経緯がよい。要求の理解は人が担い、実装を任せる範囲を広げている。",
-          "tags": [
-            "#nwiizoがいいぞと思った"
-          ],
-          "timestamp": "2026/12/06 18:36"
-        },
-        {
-          "user": "hogetax",
-          "comment": "今は「そのskillの成果をどう担保するのか？」ってところが議論になってるんだけど、投資先を間違うところが多すぎる...",
-          "tags": [],
-          "timestamp": "2026/12/06 18:29"
-        },
-        {
-          "user": "abcdefghijklmnopqrstuvwxy5",
-          "comment": "なかなか投資できる会社ないよね",
-          "tags": [],
-          "timestamp": "2026/12/06 15:53"
-        },
-        {
-          "user": "nguyen-oi",
-          "comment": "丸投げ自動化でコケて「目的の整理は人間、定型はSkill化」に舵切ったの現場感あってリアルだな。結局AI Readyな状態作るまでが仕事よな",
-          "tags": [],
-          "timestamp": "2026/12/06 14:43"
-        }
-      ],
-      "fetchedAt": "2026-12-06T20:13:23.425728+00:00"
-    },
-    {
       "id": "h_6e90fd16",
       "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita",
       "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
       "domain": "qiita.com",
-      "bookmarkCount": 194,
+      "bookmarkCount": 710,
       "summary": "目次 1. 背景：調べもののスキルを公開したら、GitHubで伸びた 2. 調べものはAIにもともとできるのでは 3. 与えられた手段を作り直す 4. AIの答えになぜなぜ分析をかける 4-1. 物足りない答え 4-2. 「AIだから」で思考を止めない 4-3. 実際にやってみた 5. 手がかりは情報探索の研究にあった 6. imozuruに入れたもの 6-1...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
       "comments": [
         {
-          "user": "nshimizu",
-          "comment": "“npx skills add MaryCache/imozuru”",
-          "tags": [],
-          "timestamp": "2026/12/07 05:08"
-        },
-        {
-          "user": "y-pak",
-          "comment": "夕焼けが赤い理由を掘ったらレイリー散乱が出てきて、そこから論文まで芋づる…要約だけ読んでわかった気になってた自分が恥ずかしいわ",
-          "tags": [
-            "Claude Code"
-          ],
-          "timestamp": "2026/12/07 05:04"
-        },
-        {
-          "user": "R3Clipper",
-          "comment": "\"一番大事な決まりはAIに要約させないことです。\"",
+          "user": "ksknkym",
+          "comment": "調べるスキル",
           "tags": [
             "AI",
-            "検索エンジン"
+            "あとで読む"
           ],
-          "timestamp": "2026/12/07 04:52"
+          "timestamp": "2026/12/07 12:18"
         },
         {
-          "user": "FreeCatWork",
-          "comment": "ボクの知りたい美味しい魚の場所も、その魔法でいもづる式に調べてにゃ！",
+          "user": "syamatsumi",
+          "comment": "こういう仕組み作りに憧れるわ……",
           "tags": [],
-          "timestamp": "2026/12/07 03:21"
+          "timestamp": "2026/12/07 11:59"
         },
         {
-          "user": "dollarss",
-          "comment": "これ使ってみようかな",
-          "tags": [],
-          "timestamp": "2026/12/07 03:17"
+          "user": "quality1",
+          "comment": "ディープリサーチというやつと違うんだろうか",
+          "tags": [
+            "いつかやる",
+            "今度やる",
+            "あとで読む"
+          ],
+          "timestamp": "2026/12/07 10:40"
         },
         {
-          "user": "hazlitt",
-          "comment": "欲しい情報を探すのはまだいいのだが問いの立て方の評価が（つまり通説の評価とか学史の把握が）不安なのだよな（たまに実在の論拠を挙げつつ勝手なこと言ってるので）",
+          "user": "dalmacija",
+          "comment": "\"「こういう仕組みなのでは？　こういう考え方とか良いんじゃない？」とAIに話すと、今度は求めていた答えにたどり着きます。\"、\"それなのに、なぜAIはその「どこか」にたどり着けないのでしょうか。\"まさに",
           "tags": [],
-          "timestamp": "2026/12/07 01:57"
+          "timestamp": "2026/12/07 10:34"
+        },
+        {
+          "user": "auto_chan",
+          "comment": "imozuruお試しで動かしたらガチで徹底調査しはじめてChatGPT plusプランの使用量がゴリゴリ削れて泣いちゃった＾＾；貧者は辛いよ。",
+          "tags": [],
+          "timestamp": "2026/12/07 10:25"
+        },
+        {
+          "user": "nabinno",
+          "comment": "原文を保存し、抜き書きを行番号で機械照合する点は調査の再現性に効く。比較は3回対1回の小規模な例なので、別テーマでも品質と調査コストを測りたい。",
+          "tags": [
+            "qiita",
+            "artificial-intelligence",
+            "information-retrieval",
+            "research-methods",
+            "source-verification",
+            "ai-agent",
+            "automation",
+            "reproducibility",
+            "citation",
+            "evaluation"
+          ],
+          "timestamp": "2026/12/07 09:50"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:21.943167+00:00"
-    },
-    {
-      "id": "h_90a5b6f0",
-      "title": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu",
-      "url": "https://note.com/kiyo_shin/n/n65182286adea",
-      "domain": "note.com",
-      "bookmarkCount": 157,
-      "summary": "おはこんばんにちは。Shinguです。 今回は、富士通の新技術である 「PHOTON」(正式名称：Fujitsu Kozuchi PHOTON) を論文から再構築し、独自に実装してみました。 論文を読んでいたら、実際に自分の環境でも動かしてみたくなったんですよね。 で、そもそもPHOTONとは何なのか。簡単に説明すると、従来のTransformerがト...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/note.com/kiyo_shin/n/n65182286adea",
-      "comments": [
-        {
-          "user": "miyabisun",
-          "comment": "これは自分も体験してみたいわ",
-          "tags": [],
-          "timestamp": "2026/12/07 03:50"
-        },
-        {
-          "user": "star_123",
-          "comment": "サクッと再現するのすごいなぁ",
-          "tags": [],
-          "timestamp": "2026/12/07 02:49"
-        },
-        {
-          "user": "natto21",
-          "comment": "高校生で、GeForce RTX 5090 32GB（AMAZONで150万円超）を持っているとは……",
-          "tags": [],
-          "timestamp": "2026/12/07 02:07"
-        },
-        {
-          "user": "Xray",
-          "comment": "こんだけ言ってコードないんかよ",
-          "tags": [],
-          "timestamp": "2026/12/06 23:48"
-        },
-        {
-          "user": "uehaj",
-          "comment": "富士通すごいぞ",
-          "tags": [],
-          "timestamp": "2026/12/06 23:26"
-        },
-        {
-          "user": "Shin-JPN",
-          "comment": "この実装が即座に影響ありそうなのは(Mac以外の)ローカルLLM界隈か。速度上VRAMへのフルオフロード必須で窮屈なコンテクスト長でやってた所を「メモリ3倍使う設定にして,遅いSystemRAMも使っても10倍だから十分速い」になる",
-          "tags": [],
-          "timestamp": "2026/12/06 22:21"
-        }
-      ],
-      "fetchedAt": "2026-12-06T20:13:26.087036+00:00"
+      "fetchedAt": "2026-12-07T07:30:42.345507+00:00"
     },
     {
       "id": "h_ca5124fc",
       "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
       "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
       "domain": "note.com",
-      "bookmarkCount": 135,
+      "bookmarkCount": 597,
       "summary": "Muse、使ってますか？ここ一ヶ月でめちゃくちゃ流行りましたね。 筆者はもう、生活のほぼ全てをMuseに任せています。「ほぼ」というのは謙遜で、実際わりとガチで全てです。 たとえば、こんな感じ。 毎朝、Muse自身のアバターがその日の天気に合わせて着替えてきます。これはアプリに入ってる機能だから、使ってる人はみ...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/note.com/seasonedegg/n/n9e159a56c1df",
       "comments": [
         {
-          "user": "nshimizu",
-          "comment": "“GitHubの MaryCache/imozuru を、私のMuseのカスタムスキルとして導入して。スクリプトの中身を先に確認して、危ないことがないか教えてから入れてね。”",
+          "user": "yukitan_i",
+          "comment": "\"museのAIそこまで賢くない\"  そういうことは課金して上位モデルを使ってから言いなよ…",
           "tags": [],
-          "timestamp": "2026/12/07 05:10"
+          "timestamp": "2026/12/07 15:48"
         },
         {
-          "user": "y-pak",
-          "comment": "石焼の激辛を食いに行くのに、閉店したと思ってた2号店が実は2024年に別の場所で復活してて席も40あるって、古い情報に踊らされるとこやったわ",
+          "user": "hidari_kiki",
+          "comment": "こう言う日常のいろんなことをAIに任せて〜みたいなの読むとメチャメチャ疲れるのは何故なんだろう？",
           "tags": [],
-          "timestamp": "2026/12/07 05:05"
+          "timestamp": "2026/12/07 13:49"
         },
         {
-          "user": "naozane2",
-          "comment": "deepリサーチスキルもある。どうも引用を厳密にするスキルみたいだ。",
+          "user": "demcoe",
+          "comment": "Museは秘書機能だけでもう依存してるわ。リマインダーとして優秀すぎる。加齢で物忘れがひどいから必須ですわ",
           "tags": [],
-          "timestamp": "2026/12/07 02:06"
+          "timestamp": "2026/12/07 13:48"
         },
         {
-          "user": "ardarim",
-          "comment": "「毎朝、Muse自身のアバターがその日の天気に合わせて着替えてきます。これはアプリに入ってる機能だから、使ってる人はみんな知ってると思います」え、知らないんだけど…",
-          "tags": [
-            "人工知能"
-          ],
-          "timestamp": "2026/12/07 01:20"
+          "user": "OkadaHiroshi",
+          "comment": "SKILL の導入も最早手動でやる意味はなくて、Agent  に「xxxスキルを安全性も考慮して入れて」というだけで良くなった。今は多少賢くなくてもAIは進歩し続ける。こうなると X にアクセスできる Grok bot は強いかも。",
+          "tags": [],
+          "timestamp": "2026/12/07 12:41"
         },
         {
-          "user": "karatte",
-          "comment": "imozuru知らなかった。まずは本家Claude Codeに入れてみるか。招待コード: NWTD8T",
+          "user": "jus7733",
+          "comment": "museに短編小説書かせたけど、なかなか上手に書けていた。校閲も言われなくても勝手にやって、書き終わったあとでも見直ししていたのには感心した。よかったら、招待コードどうぞ「X13XZY」",
           "tags": [],
-          "timestamp": "2026/12/07 00:58"
+          "timestamp": "2026/12/07 12:29"
         },
         {
-          "user": "tomokistormblade",
-          "comment": "“GitHubの MaryCache/imozuru を、私のMuseのカスタムスキルとして導入して。スクリプトの中身を先に確認して、危ないことがないか教えてから入れてね。”",
+          "user": "mugimugigohan",
+          "comment": "Museはかわいいのがいい",
           "tags": [],
-          "timestamp": "2026/12/07 00:42"
+          "timestamp": "2026/12/07 12:24"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:22.352103+00:00"
+      "fetchedAt": "2026-12-07T07:30:40.465759+00:00"
     },
     {
-      "id": "h_840c8134",
-      "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
-      "domain": "piyolog.hatenadiary.jp",
-      "bookmarkCount": 113,
-      "summary": "2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAI...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/piyolog.hatenadiary.jp/entry/2026/12/06/182337",
+      "id": "h_21426aad",
+      "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
+      "domain": "gizmodo.jp",
+      "bookmarkCount": 185,
+      "summary": "仕事でもいろいろとタスクを頼んでいますが、使ってみていちばん面白かったのは「スペース（Muse Spaces）」という機能。Museを使うなら、まずスペースを作ってみてほしい。 「スペース」で何ができるの？Screenshot: ヤタガイ/via Museスペースは、Museの中に自分専用のミニアプリのような画面を作れる機能です。たとえ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.gizmodo.jp/article/2612-muse-spaces-guide/",
       "comments": [
         {
-          "user": "petite_blue",
-          "comment": "やはりX25519MLKEM768への移行が必要なのかな",
-          "tags": [
-            "ai",
-            "security"
-          ],
-          "timestamp": "2026/12/07 04:14"
-        },
-        {
-          "user": "lycolia",
-          "comment": "CA鍵が落とされるとなると対応が必要になるかもなぁ…",
-          "tags": [
-            "IT",
-            "セキュリティ"
-          ],
-          "timestamp": "2026/12/07 03:50"
-        },
-        {
-          "user": "kazuau",
-          "comment": "こうやって並べてもらえると、随分緊迫した状況なのが分かるなあ。間に合うのだろうか",
-          "tags": [
-            "セキュリティ"
-          ],
-          "timestamp": "2026/12/07 01:37"
-        },
-        {
-          "user": "otihateten3510",
-          "comment": "大変やな　／ビットコインの取引所がどう言う計画を出すか次第なんだよね。半年で移行は無謀だとして、いつまで伸ばすか。",
+          "user": "rizenback000",
+          "comment": "こういうの見て便利なんだなあって思うけど、俺は何も作りたい物が思い浮かばない。本当に衰えたと思う。",
           "tags": [],
-          "timestamp": "2026/12/07 00:34"
+          "timestamp": "2026/12/07 15:55"
         },
         {
-          "user": "sionsou",
-          "comment": "流石に影響としては結構ヤバいとは思う。一応公式の内容も見たけど、全てが対象ではないにしろ、鍵なんてそうそう強度や仕組み変えないからなぁ…。ライブラリにもよるけど、念のため確認しないといけないか",
+          "user": "collectedseptember",
+          "comment": "原本という日本語があったはずなのだが",
           "tags": [],
-          "timestamp": "2026/12/06 23:51"
+          "timestamp": "2026/12/07 15:30"
         },
         {
-          "user": "shodai",
-          "comment": "“Chrome Security Teamは12月3日、2027年3月15日からECDSA P-256(secp256r1)を使うCAの鍵を信頼しない方針を公表(出典: 15)”",
+          "user": "jou2",
+          "comment": "Museで俺が使ってるスペース三選「2人の共有カレンダー」「買い物リスト・ムビチケリスト・週次タスクなどをまとめたToDoリスト」「Museの見た目正本管理スペース」以上です。Museはもう課金始めたら一生使うわ",
           "tags": [],
-          "timestamp": "2026/12/06 23:51"
+          "timestamp": "2026/12/07 15:03"
+        },
+        {
+          "user": "Kuw",
+          "comment": "コンピューター音痴の身内がすぐに慣れたぐらい導線がよくできてると思う。流行るのもわかるよ",
+          "tags": [],
+          "timestamp": "2026/12/07 14:51"
+        },
+        {
+          "user": "Unite",
+          "comment": "プロモーションならどっかに明記しないとステマだが、マジで言ってんの？",
+          "tags": [],
+          "timestamp": "2026/12/07 14:50"
+        },
+        {
+          "user": "bijui",
+          "comment": "どこに需要があるのかわからなかった。本当に流行っているの？/プロモーションかぁ。なるほど。",
+          "tags": [],
+          "timestamp": "2026/12/07 14:42"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:22.883460+00:00"
+      "fetchedAt": "2026-12-07T07:30:38.508501+00:00"
     },
     {
-      "id": "h_f663c510",
-      "title": "Omarchy - DHHによる、美しく、楽しく、エージェントと使うLinux",
-      "url": "https://omarchy.jp/",
-      "domain": "omarchy.jp",
-      "bookmarkCount": 59,
-      "summary": "すべて、直せる。どんな問題も直せる。Linuxはかつて、設定が面倒で、原因の調査が難しく、最初から迷う選択肢だらけでした。Omarchyはそのすべてを解決します。驚くほど速いインストール、問題を調べるエージェント、優れた初期設定。最初から美しく、ひととおり使えるシステムが手に入ります。 Omaはおまかせ、シェフ...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/omarchy.jp/",
+      "id": "h_a684c906",
+      "title": "1kg以上のPCを持ち運ぶのがツラくなった結果、今年が僕のLinuxデスクトップ元年になりました - えいのうにっき",
+      "url": "https://blog.a-know.me/entry/2026/11/23/175613",
+      "domain": "blog.a-know.me",
+      "bookmarkCount": 114,
+      "summary": "順を追って説明します。 僕に仕事用PCとして貸与されている MacBook Pro は約1.6kg、プライベート用の MacBook Air でも約1.24kg。対して僕は、44歳。先日なんか、ただちょっと長めの距離を歩いただけなのに膝に水が溜まってしまいました。もうダメだ。 一方、この夏には短期間のうちに複数回の県外遠征＆LT登壇をなんと...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/blog.a-know.me/entry/2026/11/23/175613",
       "comments": [
         {
-          "user": "mska",
-          "comment": "Ubuntuの夢再び。様子見。",
+          "user": "ssfu",
+          "comment": "どんだけナイーブなんだよ。筋トレしろ。",
           "tags": [],
-          "timestamp": "2026/12/06 21:16"
+          "timestamp": "2026/12/07 16:09"
+        },
+        {
+          "user": "tsuyu123448",
+          "comment": "こういう検討好き。富士通のほうが軽いよ",
+          "tags": [],
+          "timestamp": "2026/12/07 15:40"
+        },
+        {
+          "user": "circled",
+          "comment": "開発してると流石にローカルビルドの遅さに辟易してM5/M6が欲しくなるので、選択肢が無いんだよね。コンテンツ消費とかならiPadで良くね？となるし",
+          "tags": [],
+          "timestamp": "2026/12/07 14:05"
+        },
+        {
+          "user": "m50747",
+          "comment": "omarchy入れましょうよ。12インチに入れるとサクサクしてメイン機に昇格しましたよ。オペレーションはClaudeにやらせてるから設定周りは何もしなくて済みます。",
+          "tags": [],
+          "timestamp": "2026/12/07 13:40"
+        },
+        {
+          "user": "takanq",
+          "comment": "Apple的には1キロ以下のモバイルはiPadPro使えって事なんだろうけど、クラムシェルの端末で欲しいよね",
+          "tags": [],
+          "timestamp": "2026/12/07 13:34"
+        },
+        {
+          "user": "pongeponge",
+          "comment": "タイトルだけ見てデスクトップ持ち運んでるのかと思った",
+          "tags": [],
+          "timestamp": "2026/12/07 12:50"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:24.568799+00:00"
+      "fetchedAt": "2026-12-07T07:30:40.837079+00:00"
     },
     {
-      "id": "h_54cbb384",
-      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
-      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "domain": "zenn.dev",
-      "bookmarkCount": 45,
-      "summary": "仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/mediba/articles/8ac621d40b67da",
+      "id": "h_01c89bb2",
+      "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
+      "domain": "forest.watch.impress.co.jp",
+      "bookmarkCount": 105,
+      "summary": "",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
       "comments": [
         {
-          "user": "nguyen-oi",
-          "comment": "「記載なし」を徹底させる運用とGit管理の割り切りが実務的やな。ただ整形スクリプトが冪等じゃないのはあるあるすぎて草",
+          "user": "jintrick",
+          "comment": "“Windows Server 2025”",
           "tags": [],
-          "timestamp": "2026/12/06 21:39"
-        }
-      ],
-      "fetchedAt": "2026-12-06T20:13:24.063431+00:00"
-    },
-    {
-      "id": "h_c5697115",
-      "title": "保証修理から戻ったASUSゲーミングノート、なぜか4TB SSDが1TBに。ユーザーは外したSSDの返却求めるも回答待ち | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/06/5916.html",
-      "domain": "techno-edge.net",
-      "bookmarkCount": 27,
-      "summary": "Redditユーザーのu/Zeddexs氏が、ASUSのゲーミングノートPCに不具合が発生したため保証を使って修理に出したところ、自分で増設した4TBのサムスン製M.2 SSDが1TBの別のSSDに無断で交換されていたと投稿しました。 同氏によると、購入したばかりのASUS ROG Zephyrus G16はまた購入から数日後にSSDを上述の4TBのものに交換...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/06/5916.html",
-      "comments": [
-        {
-          "user": "odenboy",
-          "comment": "日本以外の国はアメリカも含め空港でさえ 客の荷物が空港スタッフによる窃盗でしょっちゅう無くなる地獄みたいな国ばかり。日本がいかに奇跡の国か 海外を知れば知るほど実感できる。日本は不良外国人排除が急務だ。",
-          "tags": [],
-          "timestamp": "2026/12/07 04:23"
+          "timestamp": "2026/12/07 13:14"
         },
         {
-          "user": "muramurax",
-          "comment": "メルカリのトラブルみたいに全部動画に撮っていても、証拠にはならない。",
-          "tags": [],
-          "timestamp": "2026/12/07 03:47"
-        },
-        {
-          "user": "fhvbwx",
-          "comment": "銀行員が貸金庫に手を付ける国よりはまし",
-          "tags": [],
-          "timestamp": "2026/12/07 00:52"
-        },
-        {
-          "user": "nakex1",
-          "comment": "事前に写真を撮っておいても撮った後に外した可能性は排除できない。標準構成から変更している場合は持ち込み時に受付担当者と一緒に確認するしかないのでは。",
+          "user": "IGA-OS",
+          "comment": "レガシーとして保全される文書となるかな",
           "tags": [
-            "PC"
+            "技術",
+            "server"
           ],
-          "timestamp": "2026/12/07 00:02"
+          "timestamp": "2026/12/07 12:50"
         },
         {
-          "user": "atohiro",
-          "comment": "修理する時は標準に戻すのは定番な気がする。",
+          "user": "remix-cafe",
+          "comment": "めめ",
           "tags": [],
-          "timestamp": "2026/12/06 23:51"
+          "timestamp": "2026/12/07 12:38"
         },
         {
-          "user": "tsu_nyan",
-          "comment": "？？？「それもこれも半導体が値上がりしたせい。つまり AI が悪い」",
-          "tags": [],
-          "timestamp": "2026/12/06 23:15"
+          "user": "kenzy_n",
+          "comment": "Active Directoryの仕組みを理解するうえで重要な資料。",
+          "tags": [
+            "技術",
+            "windows",
+            "サーバ"
+          ],
+          "timestamp": "2026/12/07 11:44"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:25.186441+00:00"
+      "fetchedAt": "2026-12-07T07:30:38.851597+00:00"
     },
     {
-      "id": "h_cc1cf95b",
-      "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
-      "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
-      "domain": "zenn.dev",
-      "bookmarkCount": 15,
-      "summary": "はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+      "id": "h_49d24f2a",
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "domain": "itmedia.co.jp",
+      "bookmarkCount": 79,
+      "summary": "SaaS統合管理サービス「Josys」を運営するジョーシスは12月4日、第三者による不正アクセスを受け、利用企業が外部アプリケーション連携用に登録していたアクセスキーが窃取された可能性があると発表した。影響範囲は調査中。対象企業に対して、アクセスキーの無効化と再発行を求めている。 漏えいした可能性があるのは、...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "comments": [
+        {
+          "user": "you121212",
+          "comment": "一番説得力を失う形",
+          "tags": [],
+          "timestamp": "2026/12/07 15:13"
+        },
+        {
+          "user": "yujimi-daifuku-2222",
+          "comment": "自社で管理していれば被害は防げたかというと疑問ですが、代行サービスにあっさり情報漏洩されてしまうとなかなか厳しいものかある。",
+          "tags": [],
+          "timestamp": "2026/12/07 13:35"
+        },
+        {
+          "user": "yo_aibou",
+          "comment": "あーあ",
+          "tags": [],
+          "timestamp": "2026/12/07 12:58"
+        },
+        {
+          "user": "call_me_nots",
+          "comment": "岡田さんも毎日のようにこんな記事ばっか書かされてんな",
+          "tags": [],
+          "timestamp": "2026/12/07 12:06"
+        },
+        {
+          "user": "ya--mada",
+          "comment": "これはやべぇーやつだ",
+          "tags": [
+            "あとで読む"
+          ],
+          "timestamp": "2026/12/07 11:50"
+        },
+        {
+          "user": "hetarechiraura",
+          "comment": "敢えてカタカナ表記にする文化、悪いネットに毒されすぎて蔑称にしか見えない",
+          "tags": [],
+          "timestamp": "2026/12/07 11:24"
+        }
+      ],
+      "fetchedAt": "2026-12-07T07:30:42.974249+00:00"
+    },
+    {
+      "id": "h_082f17f9",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "domain": "tech.findy.co.jp",
+      "bookmarkCount": 61,
+      "summary": "こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.findy.co.jp/entry/2026/12/07/070000",
       "comments": [],
-      "fetchedAt": "2026-12-06T20:13:26.654729+00:00"
+      "fetchedAt": "2026-12-07T07:30:41.362838+00:00"
     },
     {
-      "id": "h_c1003398",
-      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
-      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
-      "domain": "publickey1.jp",
-      "bookmarkCount": 14,
-      "summary": "HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windows版とLinux版はアーリーアクセス版として提供が開始されました。 Meet Rex, now publicly available. ...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/rexmacwindows.html",
+      "id": "h_75e2f57f",
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "domain": "zenn.dev",
+      "bookmarkCount": 60,
+      "summary": "はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
       "comments": [
         {
-          "user": "y-pak",
-          "comment": "閉じたはずの画面をあとから別の機械で開き直せるって、途中で席を立つ人間にはありがたい話やわ。帰りの電車で続きができるんかいな",
+          "user": "mayumayu_nimolove",
+          "comment": "AIで記事書くと無駄に長くて伝わらないんだよね",
           "tags": [],
-          "timestamp": "2026/12/07 05:08"
+          "timestamp": "2026/12/07 14:12"
         },
         {
-          "user": "uzusayuu",
-          "comment": "今はherdr使ってるんだけど、違いはどんなところだろう",
+          "user": "morimarii",
+          "comment": "いろいろ議論するならこの記事の内容を前提に議論してほしいっす、はい／この記事に書いている通りセキュリティなんてとっくにAI対AIになってる。",
           "tags": [],
-          "timestamp": "2026/12/07 02:48"
+          "timestamp": "2026/12/07 13:02"
+        },
+        {
+          "user": "remix-cafe",
+          "comment": "めも",
+          "tags": [],
+          "timestamp": "2026/12/07 12:20"
+        },
+        {
+          "user": "kenzy_n",
+          "comment": "かもしれない運用",
+          "tags": [
+            "AI",
+            "設計",
+            "セキュリティ",
+            "情報"
+          ],
+          "timestamp": "2026/12/07 11:33"
+        },
+        {
+          "user": "y-pak",
+          "comment": "公開の4日前から悪用の試み。もう前提が変わってまうやん。『存在しないデータは盗めません』、これに尽きるな",
+          "tags": [
+            "セキュリティ"
+          ],
+          "timestamp": "2026/12/07 11:13"
+        },
+        {
+          "user": "hogetax",
+          "comment": "この手の記事でめずらしくちゃんとトレンドをとらえてる",
+          "tags": [],
+          "timestamp": "2026/12/07 10:39"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:24.840706+00:00"
+      "fetchedAt": "2026-12-07T07:30:43.363813+00:00"
     },
     {
-      "id": "h_581f5c49",
-      "title": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
-      "url": "https://togetter.com/li/2779472",
-      "domain": "togetter.com",
-      "bookmarkCount": 13,
-      "summary": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2779472",
+      "id": "h_a9a89145",
+      "title": "言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/change-business-premise-before-building",
+      "domain": "tech.speee.jp",
+      "bookmarkCount": 58,
+      "summary": "※この記事は、2026 Speee Advent Calendar7日目の記事です。 昨日の記事はこちら はじめまして。不動産DX事業本部でエンジニアをしている渋谷です。普段は不動産売却を希望する売主様と不動産会社様のマッチングを支援するサービス「すまいステップ」の開発を担当しています。 3年目になり、自身の開発物だけでなくチー...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/change-business-premise-before-building",
       "comments": [
+        {
+          "user": "Baybridge",
+          "comment": "ビジネスプロセス・リエンジニアリング（BPR）って最近は言わなくなったの？",
+          "tags": [
+            "エンジニア",
+            "ネタ"
+          ],
+          "timestamp": "2026/12/07 16:13"
+        },
+        {
+          "user": "yujimi-daifuku-2222",
+          "comment": "DX部署に実質的な権限があるか、とにかく前進するのだという上位者の鶴の一声があるが全て。",
+          "tags": [],
+          "timestamp": "2026/12/07 15:20"
+        },
+        {
+          "user": "miragestlike",
+          "comment": "逆じゃない？言われた解決方法を作ったうえで、業務の前提を変える提案をしないと、「現場のことも知らないで何言ってんだテメエ」ってなっちゃわない？",
+          "tags": [],
+          "timestamp": "2026/12/07 14:48"
+        },
+        {
+          "user": "aarx",
+          "comment": "日の丸DXの悪口はやめるのだ",
+          "tags": [],
+          "timestamp": "2026/12/07 14:14"
+        },
+        {
+          "user": "morimarii",
+          "comment": "業務の前提やオペレーションを変える場合、真の意味でのDXになるのでそうなると社内の権力構造さえ変わる可能性があるからおいそれとはいかなそう。業務側責任者が業務を変えるという強い意志が必要でむにゃむにゃ",
+          "tags": [],
+          "timestamp": "2026/12/07 13:39"
+        },
+        {
+          "user": "daruism",
+          "comment": "要件定義の前の業務分析の重要さが上がりそう。既存のやり方を維持する？！◯ね！",
+          "tags": [],
+          "timestamp": "2026/12/07 12:53"
+        }
+      ],
+      "fetchedAt": "2026-12-07T07:30:39.597035+00:00"
+    },
+    {
+      "id": "h_ffdc8723",
+      "title": "日本を代表するあの和菓子、最新のAndroid 18のコードネームに採用され世界デビューへ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2162388.html",
+      "domain": "internet.watch.impress.co.jp",
+      "bookmarkCount": 48,
+      "summary": "",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2162388.html",
+      "comments": [
+        {
+          "user": "azumi_s",
+          "comment": "コミケとかで法被着て踊ってるアレ(そうじゃない",
+          "tags": [
+            "#|- ω - )……",
+            "食"
+          ],
+          "timestamp": "2026/12/07 16:11"
+        },
+        {
+          "user": "halpica",
+          "comment": "dorayaki？ドラえもんは偉大と思ったら、違った。",
+          "tags": [],
+          "timestamp": "2026/12/07 16:05"
+        },
+        {
+          "user": "Shinwiki",
+          "comment": "“アルファベット順でスイーツの名前をコードネームに” これまだやってたの？ICSあたりで苦し過ぎで止めてたのかと思ってたわ。で見てみたらWXYZが見当たらねえな…。",
+          "tags": [],
+          "timestamp": "2026/12/07 15:35"
+        },
+        {
+          "user": "Karosu",
+          "comment": "oobanyakiだと勘違いした",
+          "tags": [],
+          "timestamp": "2026/12/07 15:30"
+        },
+        {
+          "user": "urtz",
+          "comment": "大福ブーム来るか",
+          "tags": [],
+          "timestamp": "2026/12/07 15:24"
+        },
+        {
+          "user": "Helfard",
+          "comment": "てことは次はEだからEbisenくる？",
+          "tags": [],
+          "timestamp": "2026/12/07 15:20"
+        }
+      ],
+      "fetchedAt": "2026-12-07T07:30:39.284076+00:00"
+    },
+    {
+      "id": "h_78d8a55a",
+      "title": "手動診断でしか見つからない脆弱性の話 - Qiita",
+      "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
+      "domain": "qiita.com",
+      "bookmarkCount": 46,
+      "summary": "こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。 今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。 目次 はじめに 自動スキャンが得意なこと 自動・手動・コードレビューの役割分担 自動スキャンが見落とすもの 1. ビジネ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
+      "comments": [
+        {
+          "user": "oldriver",
+          "comment": "AIにコードと仕様を読ませてバグや脆弱性を探すアプローチを併用するとよいかと。",
+          "tags": [],
+          "timestamp": "2026/12/07 16:20"
+        },
+        {
+          "user": "remonoil",
+          "comment": "ネットワーク経由のスキャンで見つからないだけでソースコードをスキャンさせたらすぐ見つかると思う",
+          "tags": [],
+          "timestamp": "2026/12/07 16:04"
+        },
+        {
+          "user": "ounzy",
+          "comment": "ドメイン知識とビジネスルールを必要十分にインプットできればAIでも余裕だろうけど、その情報を網羅的に集めるのが大変よね。脳みそスキャンシステムが要る。",
+          "tags": [],
+          "timestamp": "2026/12/07 15:07"
+        },
+        {
+          "user": "suka6411144",
+          "comment": "最近の潮流をみるとこういうセキュリティ絡みのロジックは形式証明でガチガチにする設計が良いのではないかと思うことがある",
+          "tags": [],
+          "timestamp": "2026/12/07 14:42"
+        },
+        {
+          "user": "peperon_brain",
+          "comment": "“仕様の正解を知らない” この辺Claude Securityのスキャンはかなり正確に解釈して拾ってくれている。土台になるナレッジが充実してるのはあると思うけど",
+          "tags": [],
+          "timestamp": "2026/12/07 14:28"
+        },
+        {
+          "user": "buriki_gadget",
+          "comment": "専門外だけど広義のテストとして見ると、自動診断を狭く捉えすぎな気もする。全部必要というのは結局正しいですけどね。",
+          "tags": [],
+          "timestamp": "2026/12/07 13:52"
+        }
+      ],
+      "fetchedAt": "2026-12-07T07:30:43.729062+00:00"
+    },
+    {
+      "id": "h_f6765eb1",
+      "title": "AI動画「おっさんしかいないちいかわ」が思った以上にちいかわで、なんかかわいく見えてくる「登場人物をおっさんに入れ替えても魅力が変わらないな」",
+      "url": "https://togetter.com/li/2779718",
+      "domain": "togetter.com",
+      "bookmarkCount": 26,
+      "summary": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2779718",
+      "comments": [
+        {
+          "user": "ChillOut",
+          "comment": "最近バズってて、面白がってたやつだ／本編とは別の世界線のスピンオフとして実写ドラマ化されたら、見てしまうよなぁ。ほとんど『１日外出録ハンチョウ』みたいになってしまうだろうけど（監視役の黒服が鎧さん）",
+          "tags": [
+            "マンガ",
+            "AI",
+            "動画",
+            "ネタ"
+          ],
+          "timestamp": "2026/12/07 15:10"
+        },
+        {
+          "user": "mouseion",
+          "comment": "気持ちおっさんずラブやな。本来気持ち悪いはずが全然気持ち悪くないのがよき。",
+          "tags": [],
+          "timestamp": "2026/12/07 15:00"
+        },
+        {
+          "user": "behuckleberry02",
+          "comment": "これ面白いけど、どうせなら実在人物でやったほうがメリット多そうなんだよな、と思ったけどメリットが薄いからこそパロディが許されるのか？",
+          "tags": [],
+          "timestamp": "2026/12/07 14:49"
+        },
         {
           "user": "gimonfu_usr",
-          "comment": "（　残業代割増で。事実、セキュリティ業界には金が埋まっている。〔土俵か〕）（　そも日本はすでに韓国中国米国より就業時間が短い。韓国中国米国のセキュリティ担当はどうしているのだろう。）",
+          "comment": "\"小さくてかわいい\"  　／　（　スフィンクスは、どっちかっていうと大きくてかわいい　）",
           "tags": [
-            "謎"
+            "視聴覚"
           ],
-          "timestamp": "2026/12/07 01:00"
+          "timestamp": "2026/12/07 14:27"
         },
         {
-          "user": "daketake",
-          "comment": "前提がおかしい、36協定は労働者を守るためにあるんだから、無視してそれ以上働かせてる企業があったならそっちを厳罰にしないと。報酬を上げ人を増える環境を作らないと根本的な解決にはならない",
+          "user": "casm",
+          "comment": "あれってもともとそういう話だったような？「こういう風になってくらしたい」なので。",
           "tags": [],
-          "timestamp": "2026/12/07 00:43"
+          "timestamp": "2026/12/07 14:20"
         },
         {
-          "user": "table",
-          "comment": "GMOの社員に定時帰宅、命の砂時計、残業代、ヘリと別荘、どれが一番大事か聞いてみたい。",
+          "user": "valvelde",
+          "comment": "趣味がカメラ、ギター、料理そしてそのレパートリーがケチャップパスタだのなのはちょっとおっさんすぎるとは思っていた",
           "tags": [],
-          "timestamp": "2026/12/07 00:36"
-        },
-        {
-          "user": "Galaxy42",
-          "comment": "残業代ください",
-          "tags": [
-            "これはこわい"
-          ],
-          "timestamp": "2026/12/06 20:55"
+          "timestamp": "2026/12/07 14:07"
         }
       ],
-      "fetchedAt": "2026-12-06T20:13:27.151432+00:00"
-    },
-    {
-      "id": "h_5bd683d6",
-      "title": "さいきんの文章の書き方や開発方法について",
-      "url": "https://nyosegawa.com/posts/recent-writing-and-development/",
-      "domain": "nyosegawa.com",
-      "bookmarkCount": 12,
-      "summary": "こんにちは！逆瀬川ちゃん (@gyakuse) です！ 今日はCoding Agentと一緒に文章を書いたり開発したりするときにさいきんどうしているのかを共有してみたいと思います。 文章 何を書くか 調べたものをまとめるだけの記事はあんまり書かなくなりました。調べてまとめるところまではAgentがやってくれるので、読むひとも自分...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/nyosegawa.com/posts/recent-writing-and-development/",
-      "comments": [],
-      "fetchedAt": "2026-12-06T20:13:25.717404+00:00"
+      "fetchedAt": "2026-12-07T07:30:42.641669+00:00"
     }
   ],
-  "lastCollection": "2026-12-06T20:13:27.151457+00:00"
+  "lastCollection": "2026-12-07T07:30:43.729086+00:00"
 }
