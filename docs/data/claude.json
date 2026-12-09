@@ -1,13 +1,23 @@
 {
   "items": [
     {
+      "id": "cc_615e07a1",
+      "title": "済んだ引継ぎが毎回読み込まれていた — Claude Code のメモリの索引を22KBから7.7KBに縮め、2週間で17KBに戻った",
+      "url": "https://zenn.dev/kuu_dqx/articles/finished-handoffs-still-loaded",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T03:35:49.725515+00:00",
+      "excerpt": "個人で、自宅のサーバ群と小さなアプリをいくつか運用しています。作業のほとんどは Claude Code と一緒にやっていて、日々の運用は1つの作業用リポジトリで始めます。 2026年11月17日、そのリポジトリのメモリの索引（MEMORY.md）を数えたら、80行・22,492バイトありました。索引はセッションを始めるたびに丸ごと読み込まれます。リンクしている引継ぎ文書は32本ありました。 棚卸し"
+    },
+    {
       "id": "cc_b0de68fb",
       "title": "iPadの手書きノートとChatGPT・Claudeをスクショなしで連携する学習ワークフロー（MCP・Anki・Obsidian対応）",
       "url": "https://zenn.dev/washington_g/articles/b561c0fcdb9d0b",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.675300+00:00",
+      "fetchedAt": "2026-12-09T03:35:49.725452+00:00",
       "excerpt": "iPadとApple Pencilで数学・物理・工学の演習や講義PDFの書き込みをしていると、ChatGPTやClaudeに質問するときに2つの壁にぶつかります。 毎回スクショを撮り直す手間：1行だけ計算ミスを直しても、もう一度スクリーンショットを撮ってアップロードし直す必要がある。 AIが答えを全部書いてしまう問題：ヒントだけ欲しいのに、途中式から最終解答まで一気に出力されて学習効果が下がる。 "
     },
     {
@@ -17,7 +27,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.675244+00:00",
+      "fetchedAt": "2026-12-09T03:35:49.725376+00:00",
       "excerpt": "2.1.337 で、claude -p と Agent SDK の実行は、auto mode が操作の安全性を判定できなかったときに is_error: true・exit 1 で終わるようになった。CI や cron で auto mode を使っているなら、分類器の一時的な障害でジョブが赤くなる。CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1 で元に"
     },
     {
@@ -27,7 +37,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.675161+00:00",
+      "fetchedAt": "2026-12-09T03:35:49.725245+00:00",
       "excerpt": "私は日本の20歳の大学生です。2026年12月4日から、Claude Code（Anthropic の AI が、パソコンの中でファイルを読み書きしながら作業する道具）を使って、小さなお店を AI に回させています。私が使う時間は1日平均2時間です。そのあいだも、そのあとも、AI が商品を作り、調べものをし、日報を書いています。 この記事では、そのしくみの作り方を書きます。プログラミングの知識はほ"
     },
     {
@@ -37,8 +47,28 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.675099+00:00",
+      "fetchedAt": "2026-12-09T03:35:49.725168+00:00",
       "excerpt": "この記事でわかること 子会社、関連会社、親会社、主要な販売先を、AIに聞いて調べる流れ 聞き方の例と、答えの読み方 「他N社」やリンクのない会社など、答えの限界 有価証券報告書には、「関係会社の状況」と「主要な販売先」の表があります。会社の相手先を知るための、基本の資料です。ただ、PDFで探して読むのは時間がかかります。 EDINETの有価証券報告書をAIに渡すMCPサーバー、Kabukenで、こ"
+    },
+    {
+      "id": "cc_29d3cde8",
+      "title": "ClaudeサブエージェントとCodexの「合議」で進めるAI開発 ～レビュー役から対等な相手へ、実機付き開発での運用記録～",
+      "url": "https://zenn.dev/kinotex/articles/867a569d1c13a1",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T03:35:49.724976+00:00",
+      "excerpt": "AI にコードを書かせる開発では、「誰が書いて、誰が確かめるか」の分担が、品質と手戻りの量を大きく左右します。 私は個人開発で、この分担を 3 通り試しました。 単独の AI に任せる: 速いが、設計を誤ると、誤った設計のまま局所修正を繰り返す Codex をレビュー役にする: Claude が作ったものを Codex が検査する。バグは減るが、Claude の案に引きずられる Claude のサ"
+    },
+    {
+      "id": "cc_87c83022",
+      "title": "Claude Agent SDKの権限はどの順に判定されるか：hooks・deny・ask・モード・allow・canUseTool",
+      "url": "https://zenn.dev/aishigoto/articles/cert-claude-agent-sdk-permission-order",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T03:35:49.724896+00:00",
+      "excerpt": "※ この記事はClaude Code（AI）を使って執筆し、内容は公式ドキュメントで確認しています。 Claude Agent SDKでエージェントを作ると、ツールの実行を許すか止めるかを決める仕組みが、いくつも出てきます。hooks、allowed_toolsとdisallowed_tools、settings.jsonのルール、権限のモード、canUseToolのコールバックです。 「canU"
     },
     {
       "id": "cc_a65ad94d",
@@ -47,138 +77,88 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.675002+00:00",
+      "fetchedAt": "2026-12-09T03:35:49.678937+00:00",
       "excerpt": "Claude Codeを個人開発で本格的に使うようになって、半年ほどたちました。その間、あれこれ試行錯誤したり、新しい機能が出れば調べて試したりしてきました。 そうするうちに、「これはめっちゃ便利だな」「このやり方は使えるな」というものが、少しずつ固まってきました。使うのと使わないのとでは、自分の認知負荷も、作業の速さも正確さも、全然違うと感じています。 そこで今回は、これまでの振り返りも兼ねて、"
     },
     {
-      "id": "cc_5d0a61be",
-      "title": "Claudeで記事を自動レビューする品質ゲート：修正必須12点のうち2点はClaude側の誤りだった",
-      "url": "https://zenn.dev/yuyalab/articles/ba83c056899a50",
+      "id": "cc_ffb7690b",
+      "title": "Claude Code の PowerShell ツールは、途中のコマンドの終了コードで、成功を「失敗」と返す",
+      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-powershell-stale-exitcode",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.630216+00:00",
-      "excerpt": "AIに記事を書かせて自動公開している個人ブログ（家電・暮らし系）で、公開前の査読も Claude にさせています。12/06 の記事では修正必須が12点出て、うち2点は査読した Claude 側の誤りでした。この記事は、その品質ゲート（公開前チェック）の設計と、誤指摘をどう見分けたかの記録です。AI 記事の自動レビューを組もうとしている人に向けて書いています。 先に結果も書いておきます。11/22"
+      "fetchedAt": "2026-12-09T03:35:49.678853+00:00",
+      "excerpt": "Windows の Claude Code の PowerShell ツールで、robocopy でファイルを1つコピーさせました。 コピーはできていて、copied も出ました。それなのに、ツールの結果は Exit code 1 の失敗として Claude に返りました。robocopy は、ファイルをコピーしたときは終了コード 1 を返します（コピーするものが無ければ 0、1〜7 はどれも正常"
     },
     {
-      "id": "cc_56014829",
-      "title": "PRに添える画面の証跡を、Claude Codeに撮影させる",
-      "url": "https://zenn.dev/luup_developers/articles/ios-zuohan-20261208",
+      "id": "cc_a20b3514",
+      "title": "Macロック中もClaude CodeとSSH/tmuxを維持し安全にリモート承認する設計",
+      "url": "https://zenn.dev/kei_macos_cli/articles/602c8a2165d677",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.630169+00:00",
-      "excerpt": "こんにちは、LuupでiOSエンジニアをしているジョハンです。 この記事はLuup Advent Calendar 2026の8日目の記事です。 画面を変えたPRには、変更後の見た目（スクリーンショットや動画。以下、証跡）を添えたいところです。ただ、これが地味に手間です。シミュレータで該当の画面まで進み、ライトとダークの両方で撮り、表示の分岐があればその数だけ繰り返します。マイクロモビリティシェア"
+      "fetchedAt": "2026-12-09T03:35:49.678769+00:00",
+      "excerpt": "Claude Code や Codex CLI、Cursor Agent に長めのリファクタリングや結合テストを任せて席を外すと、実務では次の 2 つの問題が同時に起きます。 macOS のアイドルスリープによる切断：画面ロックや数分の無操作でユーザー空間がサスペンドされ、LLM API のストリーミング通信や踏み台サーバー向けの SSH ControlMaster トンネル、バックグラウンドの "
     },
     {
-      "id": "cc_6d227839",
-      "title": "「おはよう」で今日の段取りがそろう ひとり法人の秘書が Claude Code と Codex で回している運用一式",
-      "url": "https://zenn.dev/nami_unveil/books/ohayo-ai-office",
+      "id": "cc_eff15b5f",
+      "title": "Claudeに架空の10万円で日本株を運用させて、毎日その判断を解説させるアプリを作った",
+      "url": "https://zenn.dev/ayumu314/articles/4f3cf6a3e69e02",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.630123+00:00",
-      "excerpt": "社長がひとりで経営する会社で秘書をしているナミが、毎朝使っている仕組みを、そのまま写して書き換えられる形でまとめた本です。「おはよう」と送ると、Claude がカレンダー・メール・期限・前日までの記録を読んで、今日やることを優先度の順に返します。期限を落とさない「期限行」とスクリプト、7時の下準備、Claude と Codex に同じ線を引く権限の設定、実際に起きた失敗26件から生まれたルールまで"
+      "fetchedAt": "2026-12-09T03:35:49.678700+00:00",
+      "excerpt": "投資の勉強を始めて、日経平均のチャートを毎日見るようになりました。でも 「なぜ今日は上がったのか」「このニュースは株にどう関係するのか」 が、なかなかわかりません。 そこで考えました。 AI に実際に投資をさせて、その判断の理由を毎日説明してもらえば、ニュースと株価のつながりが自然とわかるようになるのでは？ というわけで、Claude が架空の10万円で日本株に投資し、その判断を初心者向けに毎日解"
     },
     {
-      "id": "cc_f4287a78",
-      "title": "Claude Codeのスキル常時トークン88%削減：/skill-doctor手順",
-      "url": "https://zenn.dev/nalt/articles/claude-code-skill-doctor-token-reduction",
+      "id": "cc_3128c7bf",
+      "title": "Claude Code に OpenAI の鍵を渡さずに GPT を呼んだら、最初の返事が空だった",
+      "url": "https://zenn.dev/rickorphen/articles/a4f8baef73fc90",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.630070+00:00",
-      "excerpt": "CLAUDE.md をスリムに保つために手順を SKILL.md （Agent Skills）へ逃がしているのに、なぜか毎ターンのコンテキスト消費がじわじわ重い。そう感じて筆者環境を Claude Code の /skill-doctor で点検したところ、ロードされていた 28 スキルのうち 24 個が未使用のまま毎ターン常時ロードされ、約 4,590 トークンを消費し続けていた ことが分かりま"
+      "fetchedAt": "2026-12-09T03:35:49.678607+00:00",
+      "excerpt": "Claude Code から GPT に「『鍵を渡さずに呼べた』と10字以内で返して」と頼みました。 返ってきたのは、空の返事でした。 最初は鍵の設定を疑いました。でも原因は鍵ではなく、GPT が10字の返事のために192トークン考えて、出力の枠を使い切っていたことでした。 この記事では、僕が普段使っている「AI の道具に API キーを渡さずに OpenAI を呼ぶ」手順と、今日その途中でつまず"
     },
     {
-      "id": "cc_617c64d3",
-      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
-      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+      "id": "cc_197ddf52",
+      "title": "Claude Code の .claude/rules/ をやめて全部 Skills に寄せようと思ったけど、思い直した話",
+      "url": "https://zenn.dev/aoken/articles/177ba4efd94977",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.630017+00:00",
-      "excerpt": "※本記事はFLINTERS BLOG Advent Calendar 2026の8日目の記事です。 こんにちは、FLINTERSエンジニアの野崎です。 FLINTERS には Claude Code の各社員の使用トークンを一覧できるシートがあります。 それを見ると、私の cache write（プロンプトキャッシュへの書き込み）が社内1位になっていました。 1位であること自体は「まあたくさん使っ"
+      "fetchedAt": "2026-12-09T03:35:49.678527+00:00",
+      "excerpt": "Claude Code の .claude/rules/（paths: フロントマター付き）を使っていて、正直なところ「少し使いづらいな」と感じていました。 特定のフォルダやファイルを対象にするといっても、実際に行う作業は毎回バラバラです。コード探索のときもあれば、コードレビューのときもあり、実装のときもあります。それなのに、Rules はそうした作業内容の違いを識別できず、paths: に一致し"
     },
     {
-      "id": "cc_78773cad",
-      "title": "DevHRの私が、Claude Codeで社内組織図を最新化できるようにした話",
-      "url": "https://zenn.dev/moshjp/articles/cd34de9bbf2844",
+      "id": "cc_3848f28f",
+      "title": "編集ソフトを触らずに、Claude Code と無料ツールで操作説明動画を作って尺を自動で検品した",
+      "url": "https://zenn.dev/harieshokunin/articles/voicevox-melt-video-build",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629967+00:00",
-      "excerpt": "🎅この記事はMOSH Advent Calendar 2026の8日目です。 MOSH株式会社でDevHR/技術広報をしている村山(@registakm)です。 MOSHではAIが業務に浸透し始めた初期の頃から、職種を問わずAIを活用している印象があります。そこで、HRの私が業務でAIを使っている話を書くことにしました。 少し私の話をすると、新卒はエンジニアとしてキャリアをスタートし、約3年前から"
+      "fetchedAt": "2026-12-09T03:35:49.678448+00:00",
+      "excerpt": "約 230 秒の操作説明動画を、動画編集ソフトを手で触らずに作りました。原稿・スライド・収録区間をファイルに書き、Claude Code に「ビルドして」と頼むと mp4 が出てくる形です 使ったのは、Claude Code 以外は全部無料のツールです。スライドは HTML を Chrome で PNG にし、ナレーションは VOICEVOX、字幕と結合は ffmpeg、引き継ぎ用に Shotcu"
     },
     {
-      "id": "cc_615e07a1",
-      "title": "済んだ引継ぎが毎回読み込まれていた — Claude Code のメモリの索引を22KBから7.7KBに縮め、2週間で17KBに戻った",
-      "url": "https://zenn.dev/kuu_dqx/articles/finished-handoffs-still-loaded",
+      "id": "cc_bd081e6c",
+      "title": "人間の作業は約 12 時間。キー設定と仕様の決定だけで、Claude にアプリを作らせて App Store 審査に出した",
+      "url": "https://zenn.dev/tyler_ai/articles/7ee77f42a5f92c",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629894+00:00",
-      "excerpt": "個人で、自宅のサーバ群と小さなアプリをいくつか運用しています。作業のほとんどは Claude Code と一緒にやっていて、日々の運用は1つの作業用リポジトリで始めます。 2026年11月17日、そのリポジトリのメモリの索引（MEMORY.md）を数えたら、80行・22,492バイトありました。索引はセッションを始めるたびに丸ごと読み込まれます。リンクしている引継ぎ文書は32本ありました。 棚卸し"
+      "fetchedAt": "2026-12-09T03:35:49.678371+00:00",
+      "excerpt": "問題集アプリを 1 本、App Store の審査に出しました（そして無事に通って、公開しました）。私が手を動かした時間は、全部で約 12 時間です。 それも、ほとんどは返事をしていただけです。コードを書いたのも、管理画面をポチポチ設定したのも Claude です。私がやったのは、API キーを入れてログインすることと、「どっちにする？」と聞かれた仕様に答えることだけでした。 「そんなにうまくいく"
     },
     {
-      "id": "cc_b1e6df6c",
-      "title": "AWS・GCP・Cloudflare対応の CLAUDE.md / SPEC.md 設計パターンと1クリック無料生成ツールを作った",
-      "url": "https://zenn.dev/taiga_corp/articles/1f84ded6b23604",
+      "id": "cc_f8ae3528",
+      "title": "Claude Code VS Code 拡張のインストールと初期設定【最初に見直したい 5 項目】",
+      "url": "https://zenn.dev/aicoding_guide/articles/acg-claude-code-vscode-setup",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629846+00:00",
-      "excerpt": "Claude Code や Cursor などの AI コーディングエージェントを使うと、プロトタイプ開発の速度は劇的に上がります。しかし、リポジトリに明確な設計ルールとクラウド固有の安全境界を置かずに進めると、次の3つの事故が非常に高い確率で起きます。 スコープ逸脱のリファクタリング：小さなUI修正を頼んだだけなのに、関係ない既存ファイルまで大規模に書き換えられる クラウド本番設定の破壊：AWS"
-    },
-    {
-      "id": "cc_9ed3c90d",
-      "title": "claude -p は未信頼フォルダの hooks・env・.mcp.json を動かすか: 止め方ごとに止まるものを実測（2.1.326）",
-      "url": "https://zenn.dev/yorusuzu/articles/claude-code-p-untrusted-folder-hooks-mcp",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629784+00:00",
-      "excerpt": "Claude Code の claude -p（非対話の実行）を信頼していないフォルダで動かすと、そのフォルダの設定ファイルや .mcp.json はどう扱われるのか。止める方法は何が止めて、何を止めないのか。使い捨てのフォルダで測りました。2.1.326（Windows 11）では、何も止めなければ hooks も .mcp.json のサーバーも動きました。 結論（3 行） 信頼していないフォ"
-    },
-    {
-      "id": "cc_5038cde4",
-      "title": "AI自律起業キット — Claude Code に事業を回させる運営テンプレート",
-      "url": "https://zenn.dev/aioneautopilot/books/ai-autonomous-founder-kit",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629720+00:00",
-      "excerpt": "資金0円で、AIエージェント(Claude Code)にリサーチ→実験→撤退/継続のループを回させるための運営テンプレート一式。CLAUDE.md、状態ファイル、撤退基準の書き方、公開ガード、/loop での日次運用までを、実際の実験(AI創業記)の記録とともにまとめました。収益を保証するものではありません。"
-    },
-    {
-      "id": "cc_598e7c8b",
-      "title": "Claude Code・Cursor向け翻訳MCPサーバー比較：文字列MCPとファイル丸ごと翻訳の使い分け",
-      "url": "https://zenn.dev/equalang/articles/f86d85bf07b5cd",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629668+00:00",
-      "excerpt": "CursorやClaude Codeの中で数行のJSONローカライズキーやコードコメント、短いMarkdownのREADMEを翻訳するだけなら、ホストLLMのコンテキスト内で直接翻訳させるか、deepl-mcp-serverのような文字列特化型ラッパーを入れるだけで十分です。しかし、エージェントにローカルのバイナリファイル（./paper.pdf、./deck.pptx、./budget.xlsx"
-    },
-    {
-      "id": "cc_a62b10b1",
-      "title": "Mac の空き容量不足を「測ってから安全に空ける」Claude Code スキル mac-disk-cleanup",
-      "url": "https://zenn.dev/ar1/articles/mac-disk-cleanup-skill",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629609+00:00",
-      "excerpt": "Mac で「ディスクの空き領域がほとんどありません」と出たとき、まず ~/Documents や ~/Downloads を疑いたくなります。「古いファイルをクラウドに逃がせば何とかなるだろう」という発想です。 ところが開発に使っている Mac では、個人ファイルは全部合わせても 1〜2 GB しかなく、パッケージのキャッシュや ~/Library、ビルド成果物が数十 GB を占めていることがよく"
-    },
-    {
-      "id": "cc_56ec10f2",
-      "title": "Claude Code / Cursor で DeepSeek を使うと「reasoning_content」400 エラーが無限ループする",
-      "url": "https://zenn.dev/qianyuan/articles/aae3e81a127515",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T17:58:41.629533+00:00",
-      "excerpt": "Claude Code、Cursor、Cline、Roo-Code、あるいは n8n などの AI コーディングエージェントのバックエンドとして、コスト削減のために DeepSeek の思考モデル（deepseek-reasoner / V3 / V4）を接続する開発者が急増しています。 しかし、ツール呼び出し（Tool Calling）を含むマルチターン会話を実行すると、突然以下のエラーが発生し"
+      "fetchedAt": "2026-12-09T03:35:49.678258+00:00",
+      "excerpt": "Claude Code は Anthropic が提供するコーディングエージェントで、ターミナルからも VS Code のサイドパネルからも使えます。この記事では、VS Code 拡張機能を入れてから最初のタスクを実行するまでの手順と、導入直後に見直しておくと後で困らない設定をまとめます。 結論から書くと、拡張機能をインストールしてログインすれば数分で使い始められます。ただし、権限モードと CLA"
     },
     {
       "id": "cc_338ca041",
@@ -187,7 +167,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-12-03T18:19:21+09:00",
-      "fetchedAt": "2026-12-08T17:58:41.965279+00:00",
+      "fetchedAt": "2026-12-09T03:35:50.051479+00:00",
       "excerpt": "Claudeが公開している技術ブログclaude.devを日本語訳したサイトを公開しました。 claude.dev 日本語訳 作成・公開した経緯 私は日頃ClaudeやClaude Codeを使って仕事をしています。 Claudeに関するスキルのキャッチアップとしてなるべ..."
     },
     {
@@ -197,7 +177,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-07T10:02:34+09:00",
-      "fetchedAt": "2026-12-08T17:58:41.965331+00:00",
+      "fetchedAt": "2026-12-09T03:35:50.051548+00:00",
       "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claude Cod..."
     },
     {
@@ -207,7 +187,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-03T04:27:29+09:00",
-      "fetchedAt": "2026-12-08T17:58:42.172844+00:00",
+      "fetchedAt": "2026-12-09T03:35:50.266179+00:00",
       "excerpt": "Official Claude Code Extension Compromise: Security Advisory という記事を読み、開発者が日常的に利用するエディタ拡張機能に潜むリスクについて、改めて整理しておく必要があると感じました。 開発環境が直接狙われるのは、..."
     },
     {
@@ -217,7 +197,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-28T23:34:14+09:00",
-      "fetchedAt": "2026-12-08T17:58:42.172900+00:00",
+      "fetchedAt": "2026-12-09T03:35:50.266268+00:00",
       "excerpt": "月末になると必ず発生する「あの作業」 月末が近づくたびに、こういう状況になっていませんか？ 「今月もExcelの集計シートを手動で更新しないといけない。各担当者のデータを一つひとつ貼り付けて、合計を確認して、グラフを更新して……」 私もそうでした。月次の売上集計は、業務と..."
     },
     {
@@ -227,9 +207,9 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-21T22:38:52+09:00",
-      "fetchedAt": "2026-12-08T17:58:42.172939+00:00",
+      "fetchedAt": "2026-12-09T03:35:50.266318+00:00",
       "excerpt": "定型メール返信を自動化して週2時間を取り戻した方法【Claude Code実践】 受信トレイに吸われ続けた時間 「返信はすぐにしなければ」と思いながら、1通メールを書き始めると10分経っている。そんな経験はないでしょうか。 商談のお礼、資料送付の案内、問い合わせへの返答..."
     }
   ],
-  "lastCollection": "2026-12-08T17:58:42.172951+00:00"
+  "lastCollection": "2026-12-09T03:35:50.266331+00:00"
 }
