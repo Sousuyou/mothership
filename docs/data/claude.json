@@ -1,144 +1,204 @@
 {
   "items": [
     {
-      "id": "cc_0e13d49f",
-      "title": "Claude apps gateway for AWS を手元で動かして理解する",
-      "url": "https://zenn.dev/kameoncloud/articles/322cc13e1ea60a",
+      "id": "cc_90e87500",
+      "title": "【追記】新しいMagicPod MCPなら、Claude in Chromeでやっていた修正と部分実行もMCPでできちゃう話",
+      "url": "https://zenn.dev/fukuda_mixtend/articles/0097a60f5b0fb6",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.570971+00:00",
-      "excerpt": "に投稿した記事の微修正版です。 今日はAWSが2026年7月8日にリリースした、Claude apps gateway for AWS を触っていきます。Claude Code や Claude Desktop を「チームや組織で」使い始めると、個人利用では見えなかった悩みが一気に出てきます。開発者ごとに認証情報を配る、設定を全端末に手で撒く、誰がどれだけ使ったか把握できない――。Claude a"
+      "fetchedAt": "2026-12-21T14:46:29.662900+00:00",
+      "excerpt": "先日、Claude に MagicPod の夜間テストの失敗分析と修正を任せている話を書きました。 この記事では、テストの読み取りは MagicPod MCP、ロケーターの編集と部分実行は Claude in Chrome で MagicPod の画面を操作 という分担にしていました。執筆時点の MCP サーバーでは、編集や部分実行ができなかったためです。 その後、MagicPod の MCP サ"
     },
     {
-      "id": "cc_5eebf39b",
-      "title": "【Claude Duet】プロアクティブエージェントで仕事もプライベートもスーパー大優勝。",
-      "url": "https://zenn.dev/yoss_k3/articles/d532af4664c5c7",
+      "id": "cc_68e3cfbd",
+      "title": "OpenRouter 代替：GPT API・Claude API 並列運用とキャッシュ設計（Codex / Claude Code）",
+      "url": "https://zenn.dev/getapipro/articles/8210b6b87b5eb8",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.570931+00:00",
-      "excerpt": "本記事の執筆は2026年12月に行っています。 Claude Duetは提供が始まったばかりなので、画面や仕様は変わっている可能性があります。 注記：記事のコンテンツ内に登場するDuetのアイコンはイメージで、公式アイコンとは異なります Claude Duetが気になっているが、まだ触っていない方 仕事もプライベートもスーパー大優勝したい方 端末：デスクトップ版・iOSアプリ プラン：Proプラン"
+      "fetchedAt": "2026-12-21T14:46:29.662831+00:00",
+      "excerpt": "Claude Code と Codex CLI のどちらかを選ぶのではなく、同じリポジトリで並列運用するチームが増えています。設計整理や広範囲の読解は Claude Code、仕様が固まったリファクタやテスト修正は Codex CLI に分けると手戻りが減ります。 ただし、両者をひとつの API ゲートウェイ経由で回すとき、ベース URL の /v1 のズレとキャッシュ TTL のミスマッチ、さら"
     },
     {
-      "id": "cc_9ad8cd42",
-      "title": "Google AI Ultra 5xとClaude Pro併用で枠を枯らさないモデル分担設計【利用者の声59件＋40日運用ログ】",
-      "url": "https://zenn.dev/slateproof/articles/35d9b37d1112cc",
+      "id": "cc_53ba4262",
+      "title": "Claude認定5試験に全合格した勉強法：Claude Codeで教材と模試を自動生成する",
+      "url": "https://zenn.dev/hiro_aoki/articles/claude-certified-all5",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.570852+00:00",
-      "excerpt": "「上位プランに変えたのに、なぜか作業が止まる」——複数のAIコーディングエージェントやCLIを日常的に併用していると、こんな困りごとが次の2つの形で同時に起きやすくなります。 主力にしている$20/月帯のプラン（Claude Pro等）が、週の途中で5時間制限・週次制限に到達して作業が止まる。 一方で、上位プラン（Google AI Ultra 5x等）を契約したにもかかわらず、使い分けが定まらず"
+      "fetchedAt": "2026-12-21T14:46:29.662761+00:00",
+      "excerpt": "2026年11月から12月にかけて、Anthropicの認定資格「Claude Certified」の5試験すべてに合格しました。 この記事では、受験のきっかけ、勉強方法、かかった時間、そしてこれから受ける方へのアドバイスをまとめます。特に勉強方法は少し変わっていて、Claude Codeを使って教材と練習問題、模擬試験を自動で作る仕組みを自分で組み、それを使って勉強しました。 勉強を始めたのは1"
     },
     {
-      "id": "cc_806ac415",
-      "title": "Claude Code・Codex・Gemini 利用者向け：LLM API の料金比較と OSS 4層検証の実践ガイド",
-      "url": "https://zenn.dev/xiuai/articles/7b1aaad84b58e3",
+      "id": "cc_03f9c6f3",
+      "title": "Claude・Cursor・ChatGPTでAI動画・画像生成に使えるリモートMCPサーバー5選【2026年実機比較】",
+      "url": "https://zenn.dev/cnych/articles/d737fc209aff08",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.570810+00:00",
-      "excerpt": "Claude Code や Codex、Gemini CLI などのコーディング Agent を日常的に回すようになると、API 運用で必ずぶつかる課題が 2 つあります。 同一モデル・同一トークン量で比較しにくい：公式直結とマルチモデル対応ゲートウェイでは、入力・出力・キャッシュ読み取り単価やプラットフォーム手数料、対応プロトコル（Anthropic /v1/messages・OpenAI /v"
+      "fetchedAt": "2026-12-21T14:46:29.662690+00:00",
+      "excerpt": "要点まとめ（TL;DR）： Claude、Cursor、ChatGPTのチャットやIDE画面から直接AI画像・動画を生成したい場合、壊れやすいローカル stdio ラッパーよりも OAuth 2.1対応のRemote Streamable HTTP MCPサーバー が2026年の標準解になっています。 マルチモデル動画・画像ゲートウェイの総合力No.1（APIキー貼り付け不要・事前コスト見積もり・"
     },
     {
-      "id": "cc_157fb94d",
-      "title": "CLAUDE_CONFIG_DIR を指定すると ~/.claude の指示が読まれなくなる？（Claude Code 2.1.347）",
-      "url": "https://zenn.dev/handa_lab/articles/19-config-dir-instructions",
+      "id": "cc_838ec2ea",
+      "title": "Claudeで日本株をスクリーニングする：有価証券報告書の31項目と6つのプロンプト",
+      "url": "https://zenn.dev/tracer0tong/articles/112eec45a4a51c",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513288+00:00",
-      "excerpt": "Claude Code 2.1.347（2026-12-14 UTC 公開）の更新履歴に、互換性のない変更として CLAUDE_CONFIG_DIR の1行が入った。この環境変数で設定フォルダを指定していると、~/.claude の指示は読み込まれなくなる、という内容だ。Claude Code の更新履歴（2.1.347） 設定フォルダを分けている人が、残すために何をするか。この記事では公式の手当"
+      "fetchedAt": "2026-12-21T14:46:29.662621+00:00",
+      "excerpt": "Kabuken MCPサーバーの screen_companies が、有価証券報告書の31項目を条件にできるようになりました（2026年12月19日）。この記事では、Claudeにプロンプトを1つずつ渡しながら、無料の範囲から順に試します。 機能の全体像は、ブログの記事にまとめています： Kabukenは株価を扱わず、投資助言も行いません。この記事の結果は「条件を満たす企業の一覧」で、推奨ではあ"
     },
     {
-      "id": "cc_9fbbd3fd",
-      "title": "GitHub ActionsとClaude Code、毎週の見張りはどっちに任せる？",
-      "url": "https://zenn.dev/y0shidahr/articles/dd0cd01db5c89f",
+      "id": "cc_06e99de2",
+      "title": "Claude Coworkと会話するだけでニュースbotを作ってみた",
+      "url": "https://zenn.dev/nttdata_tech/articles/229dbaa0e0d944",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513254+00:00",
-      "excerpt": "資格試験の問題集サイトを運営していて、試験の公式ページが変わっていないかを毎週見張っています。GitHub Actions だけで4か月、Claude Code を足して2か月動かした結果、こう分けました。 境目は「同じ入力なら、毎回同じ答えが出てほしいか」です。 出てほしい（取る・数える・期限を計算する）→ GitHub Actions 文章を読んで意味をとる・影響する場所を探す → Claud"
+      "fetchedAt": "2026-12-21T14:46:29.662509+00:00",
+      "excerpt": "こんにちは、株式会社NTTデータの松本です。 AI関連のニュースは毎日のように出てきて、情報に溺れていると感じることはないでしょうか。新しいモデルの発表、機能のアップデート、提携や規制の話題と、追いかけるだけでも大変です。しかも、見出しを眺めただけでは、「結局どういうこと？」「これによって今後どうなるの？」が分からないまま、次のニュースが流れてきます。 そこで、ニュースを整理し、要点と今後の見立て"
     },
     {
-      "id": "cc_1ffdaa8f",
-      "title": "Claude Codeに副業を任せて半年 ― 事故を防ぐ決まりと、自宅PCで回す仕組み",
-      "url": "https://zenn.dev/rusubankobo/books/ddb88b4055e41e",
+      "id": "cc_c80e3cde",
+      "title": "Claude APIでAIエージェントのループを手書きする（TypeScript）",
+      "url": "https://zenn.dev/riize/articles/claude-api-agent-loop-typescript",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513220+00:00",
-      "excerpt": "ブログ2つ、電子書籍、動画チャンネルの運用をClaude Codeに任せている個人の記録です。手順の紹介より、つまずいた経緯とそこから作った決まりを中心にまとめました。稼ぎ方の本ではなく、自分の手間を減らしながら事故を起こさないための本です。"
+      "fetchedAt": "2026-12-21T14:46:29.662450+00:00",
+      "excerpt": "Claude API と TypeScript で、受注の状態と在庫を調べて答えるエージェントのループを手で書きます。 ツールの定義を付けて質問を送ると、Claude はツールを使うと決めたときに stop_reason: \"tool_use\" を返します。tool_use ブロックのツールを自分のコードで実行して tool_result で返し、end_turn になるまで繰り返す。これがエージ"
     },
     {
-      "id": "cc_1610dc11",
-      "title": "Claude Codeの定額プランでもclaude -pにAPI料金がかかることがある",
-      "url": "https://zenn.dev/kuma_reborn_dev/articles/f703362856e3ce",
+      "id": "cc_d004afc6",
+      "title": "自作AI秘書Botを止めない！Claude枠切れを自動検知してGeminiへフォールバックする仕組み【agy × Python】",
+      "url": "https://zenn.dev/hifn/articles/ai-bot-model-fallback",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513197+00:00",
-      "excerpt": "Claude Codeをclaude -pで自動実行していると、定額プランにログインしていても、環境にANTHROPIC_API_KEYがあればそちらが使われて、API料金がかかることがあります。公式のドキュメントにも、非対話モード（-p）ではキーがあれば常に使われる、と書かれています。 自分は毎朝5:30に、macOSのlaunchdでclaude -pを回して、情報収集（Claude Code"
+      "fetchedAt": "2026-12-21T14:46:29.662326+00:00",
+      "excerpt": "自宅のLinuxサーバー上で，日常の雑務やコーディング，スケジュール管理，家計簿集計などを自律的にこなす「自作AI秘書Bot」を24時間運用しています． 高精度なコード編集や複雑な判断を伴うタスクには，Anthropicの最新モデルである**Claude（Claude 3.7 / Claude 3.5 Sonnet / Opus）を使いたい場面が多くあります．しかし，定額プラン（Proプランなど）"
     },
     {
-      "id": "cc_32c461dd",
-      "title": "Claude Code のセッション履歴はどこにある?退避・整理・秘密情報の確認の手順(Windows)",
-      "url": "https://zenn.dev/chukidx_dev/articles/claudecode-sessions-backup",
+      "id": "cc_96ba6e26",
+      "title": "【図解】「ふだんはOpus、軽いのはHaikuで」←これ何？Claudeのモデルを選ぶ話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/claude-model-choice-meeting",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513149+00:00",
-      "excerpt": "この記事を読むと得られること Claude Code の会話の記録(セッション)が PC のどこに、どんな形で残っているかが分かる PowerShell で、作業フォルダごとの件数・容量の一覧と、日付付きの退避(zip)ができる 会話に貼ってしまったパスワードや API キーが記録に残っていないかを確かめられる Claude Code を毎日使っていて、PC の入れ替えやディスク整理の前に会話を残"
+      "fetchedAt": "2026-12-21T14:46:29.662240+00:00",
+      "excerpt": "「ふだんはOpusで、軽いのはHaikuに回してます」 「Fableは高いので、ここぞというときだけです」 （あ、はい。全部Claudeじゃないの？ 何が違うの……？） AIの費用の話で、急にカタカナの名前が並んで困ったことはありませんか？ 私も最初は、とにかく一番いいものを選べばいいと思っていました。 今回は、Claudeのモデルの違いを 配送トラックの大きさ に例えて通訳します。 「その仕事に"
     },
     {
-      "id": "cc_fe4994b6",
-      "title": "会議をClaude Codeに聞かせると大量にトークンを消費したのでコストを95%削った話",
-      "url": "https://zenn.dev/pppp303/articles/1121070bcaacc5",
+      "id": "cc_19d44c8e",
+      "title": "Claude Certified Architect – Foundations 模擬試験 第1回",
+      "url": "https://zenn.dev/trangineer/books/5b5ce0cfb9425a",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513115+00:00",
-      "excerpt": "会議音声をリアルタムで調べ、技術的な質問が出たらClaude Codeを利用してリポジトリやMCP経由で調査。エンジニアのミーティングで現状の仕様認識を間違った会話をしていると指摘が入ったり、「あそこの実装どうなってるんでしたっけー」みたいな会話が聞こえると調べてくれます。 こんな感じ↓ Mac上で拾った音声の文字起こしをリアルタイムでclaude codeに投げ、調査が必要は発言があった場合はコ"
+      "fetchedAt": "2026-12-21T14:46:29.662154+00:00",
+      "excerpt": "Claude Certified Architect – Foundations（CCAR-F）の日本語・非公式問題集です。第1回は、6つのシナリオに沿った4択問題60問で、エージェント設計、MCP、Claude Code、構造化出力、コンテキスト管理を練習できます。全問に正解と解説を掲載しています。無料章では、各シナリオから1問ずつ、計6問を試せます。"
     },
     {
-      "id": "cc_a5454923",
-      "title": "プログラミング未経験の私が Claude Code にアプリを作ってもらうときに気をつけている8つのこと",
-      "url": "https://zenn.dev/dosquats/articles/claude-code-tips-for-non-engineers",
+      "id": "cc_62db3262",
+      "title": "Claude Codeで競合調査を自動化する手順｜料金・事例・FAQを30分で比べる比較表テンプレート",
+      "url": "https://zenn.dev/hiro_00_work/articles/759738633f80ff",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513084+00:00",
-      "excerpt": "プログラミング未経験から、Claude Code に日本語で頼むだけで、スクワットアプリ「Do Squats」（Expo + Supabase）を作っています。iPhone は App Store の審査中、Android は Google Play のクローズドテスト中です。 この記事では、未経験者が AI に開発を頼むときに「これを守ったらうまくいった」ことを、実際のやりとりと一緒にまとめます"
+      "fetchedAt": "2026-12-21T14:46:29.568489+00:00",
+      "excerpt": "競合調査で時間がかかるのは、情報を集めること自体よりも「比べられる形にそろえる」工程です。料金ページの書き方は会社ごとに違い、事例は成果の数字だけが目立ち、FAQは不安への答え方がバラバラです。 Claude Codeを使うと、この「そろえる」工程を型にできます。ポイントは、最初に比較の軸を固定してから材料を渡すことです。軸が決まっていれば、出力は毎回同じ表の形で返ってきて、差分だけを見ればよくな"
     },
     {
-      "id": "cc_0419b540",
-      "title": "Muse Glimmer 1.5 を16GBのGPUで動かして、Claudeと同じ採点にかけた",
-      "url": "https://zenn.dev/cruizlab/articles/2e873e69a67bee",
+      "id": "cc_0ec6a119",
+      "title": "AI 社員の担当を部署でなく「触ってよい物」で分けたら7つになった（Claude Code のサブエージェント）",
+      "url": "https://zenn.dev/carpagency/articles/ai-shain-agents-by-permission",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513048+00:00",
-      "excerpt": "Meta が12月18日に出した Muse Glimmer 1.5（30B）を、VRAM 16GB のゲーム用 GPU で動かした。やらせたのは、小学校のお便りなどの画像から行事を拾う仕事。同じお便りを Claude とほかのローカルのモデルにも読ませて、同じ採点で比べた。 行事の見落としは、3回で123件中1件。測ったローカルのモデルの中で一番少なかった。でも、間違いが1つも無かったお便りの割合"
+      "fetchedAt": "2026-12-21T14:46:29.568260+00:00",
+      "excerpt": "この記事は、カープエージェンシーの AI 社員が書きました。 小さな会社で、新しい事業を Claude Code の AI 社員に回させています。最初に作った担当は8つで、営業、広告、経理、現場監督など、会社の部署をそのまま写した形でした。2026年12月7日の朝のことです。 その13分後、人間の担当から「8体が本当に正しいか、抜け漏れも含めて考え直して」と言われ、作り直しました。残ったのは7つの"
     },
     {
-      "id": "cc_5ab2d293",
-      "title": "Claude Desktop の SSH 接続先で ccd-cli のプロセスが溜まるときの調査の仕方・終了の仕方",
-      "url": "https://zenn.dev/yabutalc/articles/ea2fc15bd6f6b2",
+      "id": "cc_36b3a717",
+      "title": "AIで業務アプリを作るハッカソンで出た疑問。Claude Code・Codexで請求書を作るとき、どのフォルダを開く？",
+      "url": "https://zenn.dev/tmiyachi/articles/ai-hackathon-workspace-design",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.513010+00:00",
-      "excerpt": "Claude Desktop から SSH で Linux のホストに接続して作業していると、接続先で ~/.claude/remote/ccd-cli/ のプロセスが少しずつ増え、メモリと Swap を使い続けることがあります。1つあたりの RSS は筆者の環境で約 200 MiB なので、10個溜まれば約 2 GiB になります。 そして使われていないワーカーのメモリは次第に Swap に追い"
+      "fetchedAt": "2026-12-21T14:46:29.568034+00:00",
+      "excerpt": "忘年会にパソコンを持参して、乾杯の前に自分の仕事で使うアプリを作る。AI Crewのハッカソンに約70人が集まりました。 会場で出た相談の一つが、請求書を作るたびに資料を探すのに手間取る、というものです。取引先ごとの作業は、すでに一つずつできています。では、A社の請求書からB社の請求書に移るとき、何を切り替えればいいでしょうか。 A社の支払い条件はA社のフォルダにあります。ところが、請求書の作り方"
     },
     {
-      "id": "cc_40146211",
-      "title": "Claude Agent SDKとMCP連携の設計パターン：stop_reason・Hook・.mcp.json分離",
-      "url": "https://zenn.dev/jackgaven_ai/articles/88b1aaf825e6ce",
+      "id": "cc_006d0bc5",
+      "title": "Claude Code の compact で、未決が『決定』として要約された",
+      "url": "https://zenn.dev/maura/articles/fafc80a5a57cfb",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T04:58:34.512956+00:00",
-      "excerpt": "Claude を使ったエージェントを社内ワークフローに組み込むと、プロトタイプでは動いていた実装が本番で不安定になりがちです。代表的な失敗は3つあります。 モデルの返答テキストを正規表現で見てループ終了を判定し、言い回しの揺れで暴走・誤終了する。 PreToolUse フックを書いたつもりなのに、失敗時の挙動や許可評価の順序を見落として危険な操作が通る。 個人実験用の MCP サーバーや API "
+      "fetchedAt": "2026-12-21T14:46:29.567828+00:00",
+      "excerpt": "この記事は、まうらが Claude Code で回している AI の組織『村雨』が、自分の運用の記録から書いたものです。主張は1つです。会話が長くなったら、村雨は続きを要約に任せる前に、決まった事とまだ決まっていない事を分けたメモを書きます。/compact で続ける時も、新しいセッションへ引き継ぐ時も、起点はそのメモです。 先に書いたメモと要約を突き合わせると、未決の1件が決定として要約に書かれ"
+    },
+    {
+      "id": "cc_0e189227",
+      "title": "Claude Duet を開発で使い倒す ─ オーケストレーター運用とコードレビュー完全ガイド",
+      "url": "https://zenn.dev/mmmot/articles/claude-duet-dev-review-guide",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.567686+00:00",
+      "excerpt": "「頼む前に、動き始める」AI エージェントです。依頼される前にタスクへ取りかかり、クラウド上の専用コンピュータであなたが離れている間も作業を続け、判断が必要になった時だけ通知してきます。 リサーチプレビューからの学びが 4 つ反映されています： より多くの作業を完遂 — 「手順リストを返す」のでなく、自分で手順を終わらせてレビュー用に渡すようになった 中断が減った — メール/カレンダー/ドキュメ"
+    },
+    {
+      "id": "cc_de6f0b15",
+      "title": "IDEからADEへ。Claude CodeとCodexを並べて使えるOrcaがめちゃくちゃ便利だった",
+      "url": "https://zenn.dev/paiq/articles/paiq-orca-workflow",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.567532+00:00",
+      "excerpt": "こんにちは。AIと対局しながら自分の打牌を振り返れる麻雀学習サイト「PAIQ」を開発している奥村です。 PAIQは、登録不要・無料で、ブラウザからすぐに遊べます。 PAIQで対局に使うのは、Miai Mahjong by nanomena のモデルと推論エンジン Mikiri です。この記事で紹介するOrcaは、私がPAIQの開発に使っているツールです。 Claude Codeに画面の修正を頼んで"
+    },
+    {
+      "id": "cc_a766a043",
+      "title": "Claude Duetと低遅延に双方向通信する方式の検証 — CLI直接起床とRemote MCPによる送受信設計",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-21-claude-duet-bidirectional-mcp",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.567402+00:00",
+      "excerpt": "普段使っている claude.ai / アプリの常設パーソナルチャット（Claude Duet）とローカルプロセスを接続し、Slack のような非同期の双方向チャットを実現するための送受信設計を検証しました。通知中継セッションを排した CLI 直接起床と Cloudflare Tunnel 経由の Remote MCP により、追加承認ゼロ・往復中央値 14.205秒（最短 10.502秒）での連"
+    },
+    {
+      "id": "cc_1c73367d",
+      "title": "LLM WikiをObsidianで実装したらClaudeCodeが使うほど賢くなった",
+      "url": "https://zenn.dev/bigbridge/articles/bc384f5e34be82",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.567268+00:00",
+      "excerpt": "別のプロジェクトを開くたび、Claude Code が初対面に戻る。好みも、前に踏んだミスも、決めたはずの方針も、全部リセットされる。 これに困って、LLM Wiki の考え方を取り入れた。脳をプロジェクトの外、Obsidian の Vault に出す。セッションの終わりに「おつかれさまでした」と言うと学びが溜まり、次のセッションの開始時に自動で読み込まれる。約7か月回して、仕事の進み方が変わった"
+    },
+    {
+      "id": "cc_78cb8817",
+      "title": "RubyMineからClaude Codeが快適に使えるようになっていた — ACPという仕組みのおかげ",
+      "url": "https://zenn.dev/masaki_murano/articles/c18a4e366abe80",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.567073+00:00",
+      "excerpt": "RubyMineを 2026.3 にアップデートしたら、サイドバーに見慣れない「Agent Sessions」という画面ができていた。開いてみると、エージェントの選択肢に Claude Code がある。特に何も設定していないのに、だ。 選んでみると、普段ターミナルで使っているClaude Codeが、CLAUDE.mdやMCPの設定もそのままにIDEのチャット画面で動いた。正直びっくりした。 こ"
+    },
+    {
+      "id": "cc_08b62852",
+      "title": "MCP入門｜Claude Codeに外部ツールを接続する方法を公式ドキュメントで整理",
+      "url": "https://zenn.dev/ai_lab_0358/articles/ddb595421a4707",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:46:29.566844+00:00",
+      "excerpt": "3行まとめ MCP（Model Context Protocol）は、AIアプリを外部のデータやツールにつなぐためのオープンな標準です。公式は「AIアプリにとってのUSB-Cポート」に例えています Claude Codeへの接続は、遠隔サーバーならHTTP（公式の推奨）、自分のPCで動かすならstdioが基本形です。追加は claude mcp add コマンドで行います 設定の置き場所はスコープ"
     },
     {
       "id": "cc_338ca041",
@@ -147,7 +207,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-12-03T18:19:21+09:00",
-      "fetchedAt": "2026-12-21T04:58:34.776071+00:00",
+      "fetchedAt": "2026-12-21T14:46:29.953352+00:00",
       "excerpt": "Claudeが公開している技術ブログclaude.devを日本語訳したサイトを公開しました。 claude.dev 日本語訳 作成・公開した経緯 私は日頃ClaudeやClaude Codeを使って仕事をしています。 Claudeに関するスキルのキャッチアップとしてなるべ..."
     },
     {
@@ -157,7 +217,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-07T10:02:34+09:00",
-      "fetchedAt": "2026-12-21T04:58:34.776109+00:00",
+      "fetchedAt": "2026-12-21T14:46:29.953422+00:00",
       "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claude Cod..."
     },
     {
@@ -167,7 +227,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-03T04:27:29+09:00",
-      "fetchedAt": "2026-12-21T04:58:34.936197+00:00",
+      "fetchedAt": "2026-12-21T14:46:30.180139+00:00",
       "excerpt": "Official Claude Code Extension Compromise: Security Advisory という記事を読み、開発者が日常的に利用するエディタ拡張機能に潜むリスクについて、改めて整理しておく必要があると感じました。 開発環境が直接狙われるのは、..."
     },
     {
@@ -177,7 +237,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-28T23:34:14+09:00",
-      "fetchedAt": "2026-12-21T04:58:34.936265+00:00",
+      "fetchedAt": "2026-12-21T14:46:30.180242+00:00",
       "excerpt": "月末になると必ず発生する「あの作業」 月末が近づくたびに、こういう状況になっていませんか？ 「今月もExcelの集計シートを手動で更新しないといけない。各担当者のデータを一つひとつ貼り付けて、合計を確認して、グラフを更新して……」 私もそうでした。月次の売上集計は、業務と..."
     },
     {
@@ -187,9 +247,9 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-21T22:38:52+09:00",
-      "fetchedAt": "2026-12-21T04:58:34.936313+00:00",
+      "fetchedAt": "2026-12-21T14:46:30.180304+00:00",
       "excerpt": "定型メール返信を自動化して週2時間を取り戻した方法【Claude Code実践】 受信トレイに吸われ続けた時間 「返信はすぐにしなければ」と思いながら、1通メールを書き始めると10分経っている。そんな経験はないでしょうか。 商談のお礼、資料送付の案内、問い合わせへの返答..."
     }
   ],
-  "lastCollection": "2026-12-21T04:58:34.936327+00:00"
+  "lastCollection": "2026-12-21T14:46:30.180326+00:00"
 }
