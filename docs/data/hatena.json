@@ -1,493 +1,583 @@
 {
   "entries": [
     {
-      "id": "h_4a5f678d",
-      "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
-      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
-      "domain": "engineers.ntt-west.co.jp",
-      "bookmarkCount": 205,
-      "summary": "この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AW...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+      "id": "h_495b1c10",
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_999/",
+      "domain": "levtech.jp",
+      "bookmarkCount": 224,
+      "summary": "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_999/",
       "comments": [
         {
-          "user": "FreeCatWork",
-          "comment": "DNSで悪さをするなんて悪い子だにゃ！ボクの猫パンチで退治しちゃうにゃ！",
-          "tags": [],
-          "timestamp": "2026/12/24 11:17"
-        },
-        {
-          "user": "y-pak",
-          "comment": "認証まわり43回に分けて1秒で外へ、て聞くと背筋冷えるわ。全部引っかかってたのが救いやけど（許可リスト運用は大変そう）",
-          "tags": [],
-          "timestamp": "2026/12/24 10:58"
-        },
-        {
-          "user": "sdotdevjp",
-          "comment": "SGで塞いでもDNSでIMDSの認証情報をBase32で60字刻みに43回で持ち出せる点が刺さった。Firewallの全件検出まで実務的だった",
-          "tags": [],
-          "timestamp": "2026/12/24 10:53"
-        },
-        {
-          "user": "yagari",
-          "comment": "コバートチャネルってヤツか。DNSでもやれるよなぁ。",
+          "user": "abortion",
+          "comment": "“「萌え萌えしたもの」も好きでして”だとは思っていた（笑）。ちなみに標準版しか使ったことはない。これはマジ。",
           "tags": [
-            "セキュリティ",
-            "技術",
-            "言葉"
+            "PC"
           ],
-          "timestamp": "2026/12/24 10:14"
+          "timestamp": "2026/12/24 21:34"
         },
         {
-          "user": "kanikanidokokani",
-          "comment": "GoogleCloudを使うようになって実感するけどAWSのSGは本当に使いづらくてフレンドリーじゃないって思うよ",
-          "tags": [],
-          "timestamp": "2026/12/24 10:12"
+          "user": "iinalabkojocho",
+          "comment": "正直ベース。法人設立は当初は有償サポートのため…だんだん追い込んでいくインタビュアー。開き直る社長。オタクなんです。萌え萌え。IP保有企業とコラボするには法人でないと。参りました。",
+          "tags": [
+            "企業",
+            "考える",
+            "cpu",
+            "pc",
+            "開発"
+          ],
+          "timestamp": "2026/12/24 21:13"
         },
         {
-          "user": "circled",
-          "comment": "新卒で出来る奴は中高生の頃からできる奴だから、実は年季がちがう",
+          "user": "a-know",
+          "comment": "“もう、どういう記事になるかわからないですけど、この際言ってしまいます。” めちゃくちゃ良い",
           "tags": [],
-          "timestamp": "2026/12/24 10:12"
+          "timestamp": "2026/12/24 20:50"
+        },
+        {
+          "user": "hylom",
+          "comment": "所属企業のルールで副業に制約があって活動に制約があるという話は以前聞いたことがあるのだけどそのルールが変わったのか",
+          "tags": [],
+          "timestamp": "2026/12/24 20:09"
+        },
+        {
+          "user": "Akech_ergo",
+          "comment": "『「CrystalMark Retro」をリリースした際、数十名ほど、35〜40年前の実機でベンチマークを測定してくれた愛好家が世界中にいたんです。』　すごいな。",
+          "tags": [],
+          "timestamp": "2026/12/24 20:05"
+        },
+        {
+          "user": "srng",
+          "comment": "ストレージが進化する限りは需要が尽きない良いジャンルだよなあ",
+          "tags": [],
+          "timestamp": "2026/12/24 19:45"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.780096+00:00"
+      "fetchedAt": "2026-12-24T13:36:14.221334+00:00"
     },
     {
-      "id": "h_fb08e41e",
-      "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
-      "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
-      "domain": "tech-blog.optim.co.jp",
-      "bookmarkCount": 155,
-      "summary": "🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&A（プラットフォーム&アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar で...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.optim.co.jp/entry/2026/12/23/100000",
+      "id": "h_33809ed4",
+      "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
+      "domain": "k-tai.watch.impress.co.jp",
+      "bookmarkCount": 143,
+      "summary": "",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167704.html",
       "comments": [
         {
-          "user": "y-pak",
-          "comment": "18画面分を1人で見比べるのは無理やもんな。描き終わりがDOMに出えへん所の待ち方、現場の知恵やわ",
-          "tags": [
-            "開発",
-            "AI"
-          ],
-          "timestamp": "2026/12/24 11:00"
-        },
-        {
-          "user": "syu-m-5151",
-          "comment": "地図をドラッグしたあと、中心の座標が一度同じになっても、描画が一瞬止まっただけかもしれない。そこで3回続けて一致するまで待つ。地図が止まったとはどういうことか、テストを書くと途端に難しくなる。",
-          "tags": [
-            "#nwiizoがいいぞと思った"
-          ],
-          "timestamp": "2026/12/24 09:22"
-        },
-        {
-          "user": "t-wada",
-          "comment": "\"改めて大切だと感じたのは、AI に任せる前に、まず検証の土台を作り、信頼できるコードベースにしていくことです\"",
+          "user": "psne",
+          "comment": "感覚として、容量オーバーや使い勝手が変わるという理由でアップデートしないiPhoneユーザーが多かったので、古いままはダメという認識になって欲しいと思うやつ。",
           "tags": [],
-          "timestamp": "2026/12/24 08:55"
+          "timestamp": "2026/12/24 21:59"
         },
         {
-          "user": "nguyen-oi",
-          "comment": "AIに規約読ませても無視するからESLintのローカルルールで止めるのめっちゃわかる。直し方までエラーに出すの賢いな",
+          "user": "minamihiroharu",
+          "comment": "androidの方はどうなんだろうな。　まあサポート切れなら同様にヤバいのであろうが。",
           "tags": [],
-          "timestamp": "2026/12/24 07:07"
+          "timestamp": "2026/12/24 21:54"
+        },
+        {
+          "user": "yosiro",
+          "comment": "まあでも広告代理店を規制するしかなくなっちゃうんじゃない？ここまでおかしな広告が出ちゃうのはやばいよ。",
+          "tags": [],
+          "timestamp": "2026/12/24 21:48"
+        },
+        {
+          "user": "hiro7373",
+          "comment": "少なくともOSの自動アップデートはオンにしましょう。古すぎるOSはともかく。",
+          "tags": [
+            "コメント"
+          ],
+          "timestamp": "2026/12/24 21:29"
+        },
+        {
+          "user": "akiat",
+          "comment": "iPhone「新しいiOSで、Safariを使えばはてなブックマークをダークモードにできる」",
+          "tags": [],
+          "timestamp": "2026/12/24 21:29"
+        },
+        {
+          "user": "netafull",
+          "comment": "“古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。”",
+          "tags": [],
+          "timestamp": "2026/12/24 21:28"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.882650+00:00"
-    },
-    {
-      "id": "h_3e236112",
-      "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
-      "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
-      "domain": "eisbahn.jp",
-      "bookmarkCount": 120,
-      "summary": "2025年から2026年にかけて「ウェブは死んだ」「ウェブ技術はもう学ばなくていい」といった極端な言説が広がりましたが、実態は「検索トラフィック前提の経済モデルの揺らぎ」と「AIエージェント時代への再定義」です。 企業と人間の取引（BtoB / BtoC）の間にAIエージェント（A）が介在する BtoA の4形態が広がるなか、W...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
-      "comments": [
-        {
-          "user": "eagleyama",
-          "comment": "“Webプラットフォームの原理を学ぶ価値は、むしろ過去最高レベルに高まっています”",
-          "tags": [],
-          "timestamp": "2026/12/24 12:35"
-        },
-        {
-          "user": "mkusaka",
-          "comment": "検索流入モデルの揺らぎを踏まえ、WebMCPやOAuth、MCP Appsなどを軸に、AI時代も進化するWebの役割とブラウザサンドボックスの価値を論じます。",
-          "tags": [
-            "AI要約",
-            "生成AI",
-            "AIエージェント",
-            "MCP",
-            "ブラウザ",
-            "論考"
-          ],
-          "timestamp": "2026/12/24 11:47"
-        },
-        {
-          "user": "Shinwiki",
-          "comment": "レイヤーを下へ下へ追い詰められてくだけで、そんなのこれまでもあらゆる抽象化で発生してるじゃん。",
-          "tags": [],
-          "timestamp": "2026/12/24 11:22"
-        },
-        {
-          "user": "mcddx30",
-          "comment": "https://x.com/adamrocker/status/2135674018740978063",
-          "tags": [],
-          "timestamp": "2026/12/24 11:17"
-        },
-        {
-          "user": "gcyn",
-          "comment": "『ハードウェア非依存かつOS非依存で、最も安全にアプリケーションをデリバリーできる基盤は、世界中でウェブだけ』",
-          "tags": [],
-          "timestamp": "2026/12/24 11:11"
-        },
-        {
-          "user": "sezemi",
-          "comment": "詳細がありがたすぎる",
-          "tags": [],
-          "timestamp": "2026/12/24 11:03"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.911965+00:00"
+      "fetchedAt": "2026-12-24T13:36:14.171654+00:00"
     },
     {
       "id": "h_a2797607",
       "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
       "url": "https://tech.iimon.co.jp/entry/2026/12/24",
       "domain": "tech.iimon.co.jp",
-      "bookmarkCount": 85,
+      "bookmarkCount": 142,
       "summary": "こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/24",
       "comments": [
         {
-          "user": "MiUPa",
-          "comment": "1年でも浦島太郎状態になるほど激動の昨今なので3年ぶりに復帰した時の衝撃たるや心中お察しでヒートショックの心配まである。",
+          "user": "Goldenduck",
+          "comment": "要件さえ固まっていて背景含めて伝えさえすれば何やかんややり取りしてるうちに仕様ができて完成してしまう。要件さえ確かであれば",
           "tags": [],
-          "timestamp": "2026/12/24 11:47"
+          "timestamp": "2026/12/24 19:11"
+        },
+        {
+          "user": "DropOutSurf_JOY",
+          "comment": "現場でよく聞こえる声　「その席もうないよ」「次の生贄君だから」「ほら新しい顔よ」",
+          "tags": [
+            "ブコメ"
+          ],
+          "timestamp": "2026/12/24 17:44"
+        },
+        {
+          "user": "y-pak",
+          "comment": "育児で離れてる間にClaude Codeが相棒になってて、Example Mappingで仕様を詰める側に回るんや。浦島太郎どころやないな",
+          "tags": [
+            "育児"
+          ],
+          "timestamp": "2026/12/24 17:24"
+        },
+        {
+          "user": "ajakan",
+          "comment": "見出しから、こち亀の日暮熟睡男を見たくなってしまった。このAIの時代に特別編見たいな。ちなみに、日暮熟睡男の名前忘れたから「こち亀の4年に一度起きてくるキャラ」でGeminiに教えてもらうという…",
+          "tags": [],
+          "timestamp": "2026/12/24 13:56"
+        },
+        {
+          "user": "yarumato",
+          "comment": "“同じ賃貸部屋を2つのサイトに掲載すると物件番号は別々です。これを「同じ物件」と扱うのは、依頼した人間の側が同じの定義を決めていなかったせい。Example MappingでAIは「同じ物件」の判定方法を質問してくる”",
+          "tags": [],
+          "timestamp": "2026/12/24 12:45"
+        },
+        {
+          "user": "jackson24",
+          "comment": "ずっとWebコーダーやってきてAI使い始めて進化にびびってる…Pythonをこんなに使いこなすことになるとは…。",
+          "tags": [],
+          "timestamp": "2026/12/24 12:34"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.841480+00:00"
-    },
-    {
-      "id": "h_b64d6479",
-      "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
-      "url": "https://japan.cnet.com/article/35256868/",
-      "domain": "japan.cnet.com",
-      "bookmarkCount": 85,
-      "summary": "米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256868/",
-      "comments": [
-        {
-          "user": "unknownlabel",
-          "comment": "人型ロボットが食洗機に食器をセットすればOK",
-          "tags": [],
-          "timestamp": "2026/12/24 12:25"
-        },
-        {
-          "user": "hhungry",
-          "comment": "ヒント:食洗機",
-          "tags": [],
-          "timestamp": "2026/12/24 12:08"
-        },
-        {
-          "user": "nguyen-oi",
-          "comment": "ブコメもAIが書いてたりして",
-          "tags": [],
-          "timestamp": "2026/12/24 12:00"
-        },
-        {
-          "user": "mugi-yama",
-          "comment": "ウィル・スミスの『アイ、ロボット』ぽい／どうせ人型にするんだったらちゃんと顔もつけてもらって、1体だけニヤリと笑ったりしてくんないと",
-          "tags": [
-            "なんでやねん"
-          ],
-          "timestamp": "2026/12/24 11:54"
-        },
-        {
-          "user": "asada_bao",
-          "comment": "人類の歴史ってインクリメンタルゲームみたいなもんだよな",
-          "tags": [],
-          "timestamp": "2026/12/24 11:52"
-        },
-        {
-          "user": "birisuken8574",
-          "comment": "ブコメもAIが書いてたりして。",
-          "tags": [],
-          "timestamp": "2026/12/24 11:44"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.941982+00:00"
-    },
-    {
-      "id": "h_495b1c10",
-      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
-      "url": "https://levtech.jp/media/detail_999/",
-      "domain": "levtech.jp",
-      "bookmarkCount": 82,
-      "summary": "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_999/",
-      "comments": [
-        {
-          "user": "longyang",
-          "comment": "分かり易くて良い",
-          "tags": [],
-          "timestamp": "2026/12/24 12:59"
-        },
-        {
-          "user": "nmcli",
-          "comment": "インタビュアーの勝ち",
-          "tags": [
-            "技術"
-          ],
-          "timestamp": "2026/12/24 12:47"
-        },
-        {
-          "user": "ISADOK",
-          "comment": "CrystalDiskInfoにはいまだにめちゃくちゃお世話になってるけど、あのキャラ付きエディション見る限りやっぱりそうだよねと納得の行く本音だった。良いインタビュー。",
-          "tags": [
-            "PC",
-            "フリーソフト",
-            "ソフトウェア"
-          ],
-          "timestamp": "2026/12/24 12:41"
-        },
-        {
-          "user": "mapiro",
-          "comment": "良いものを見た。これを引き出したインタビュアーに賞賛を贈りたい。",
-          "tags": [],
-          "timestamp": "2026/12/24 12:23"
-        },
-        {
-          "user": "l_etranger",
-          "comment": "推しの萌え系イラストのクリエイターさんやIP企業とのコラボのために会社を作った，と。正直で強い原動力だ。インタビュアーが何回も掘り下げた結果出てきた本音で，インタビュアー強い⋯⋯",
-          "tags": [],
-          "timestamp": "2026/12/24 12:04"
-        },
-        {
-          "user": "timetrain",
-          "comment": "なんて壮大な夢の話だ。そんな世界の目指し方があると。後半が最高／「海外企業から「社内規定でサポートのない無料ソフトは使えないため、有償ライセンスが欲しい」と要望」これは時々聞くなあ",
-          "tags": [
-            "フリーソフト"
-          ],
-          "timestamp": "2026/12/24 11:41"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.820347+00:00"
+      "fetchedAt": "2026-12-24T13:36:15.457875+00:00"
     },
     {
       "id": "h_d0817eb6",
       "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
       "url": "https://japan.cnet.com/article/35256902/",
       "domain": "japan.cnet.com",
-      "bookmarkCount": 69,
+      "bookmarkCount": 117,
       "summary": "流出した恐れがあるのは、氏名、住所、生年月日、電話番号、メールアドレス、会員番号、銀行口座情報、見積もりや購入に関する情報など。法人の場合は法人名や部署名なども含まれる。具体的な項目は利用したサービスや登録内容によって異なる。 一方、クレジットカード情報や会員のログインパスワード、本人確認書類は含...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256902/",
       "comments": [
         {
-          "user": "ticokuma",
-          "comment": "2003年にパーツを色々買って以来、一度もドスパラ使ってないんだけど、今だにメールが来てる。この前、自分の会員情報確認したら、引越し4回分前の住所だった。",
-          "tags": [],
-          "timestamp": "2026/12/24 12:52"
-        },
-        {
-          "user": "atsushieno",
-          "comment": "まあいかにもやらかしそうな会社ではある",
-          "tags": [],
-          "timestamp": "2026/12/24 12:47"
-        },
-        {
-          "user": "tohokuaiki",
-          "comment": "ドスパラって700万人も顧客いるんだ！？って思ったら、26年分の延べ人数か…",
-          "tags": [],
-          "timestamp": "2026/12/24 12:41"
-        },
-        {
-          "user": "henno",
-          "comment": "ドスパラの会員数が727万もいることにびっくり。",
-          "tags": [],
-          "timestamp": "2026/12/24 12:39"
-        },
-        {
-          "user": "agricola",
-          "comment": "うわぁん",
-          "tags": [],
-          "timestamp": "2026/12/24 12:22"
-        },
-        {
-          "user": "straychef",
-          "comment": "じゃんぱらとはもう別資本という　でも漏らすのは一緒かよ",
-          "tags": [],
-          "timestamp": "2026/12/24 12:18"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.866413+00:00"
-    },
-    {
-      "id": "h_b717b74d",
-      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
-      "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
-      "domain": "tech.kickflow.co.jp",
-      "bookmarkCount": 51,
-      "summary": "こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.kickflow.co.jp/entry/2026/12/24/100000",
-      "comments": [
-        {
-          "user": "hasiduki",
-          "comment": "awsにそんなサービスあったような！！！！！！！",
-          "tags": [],
-          "timestamp": "2026/12/24 12:10"
-        },
-        {
-          "user": "y-pak",
-          "comment": "57件さばいて初動中央値5分て、かなり頼れる相棒やん。最終判断は人が握ってるのも安心感あるわ",
+          "user": "BUNTEN",
+          "comment": "数年前から通販の決済は手数料がかかるのを承知の上でコンビニ決済一本に絞っているがたぶん無駄というか手遅れなんだろうな。",
           "tags": [
-            "AI"
+            "犯罪"
           ],
-          "timestamp": "2026/12/24 11:04"
+          "timestamp": "2026/12/24 18:47"
         },
         {
-          "user": "nguyen-oi",
-          "comment": "「自分が分からない」を自覚できないAIに丸投げせず、根拠のパーマリンクとログURLだけ揃えさせて人間が判断する設計、マジで現実的だな",
+          "user": "BigWhiteDog",
+          "comment": "詫びSSDはよ",
           "tags": [],
-          "timestamp": "2026/12/24 10:32"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.960633+00:00"
-    },
-    {
-      "id": "h_c21d6d56",
-      "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
-      "domain": "tech.speee.jp",
-      "bookmarkCount": 45,
-      "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じ...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/keep-understanding-and-judgment",
-      "comments": [
+          "timestamp": "2026/12/24 18:22"
+        },
         {
-          "user": "nguyen-oi",
-          "comment": "AIに丸投げして要件確認や仮説検証をサボると結局手戻りで詰むっていう普遍的な教訓だな",
+          "user": "mugimugigohan",
+          "comment": "26年…使ったことがあるような気がしなくもない",
           "tags": [],
-          "timestamp": "2026/12/24 12:07"
+          "timestamp": "2026/12/24 18:18"
+        },
+        {
+          "user": "hardt",
+          "comment": "遂に直撃した",
+          "tags": [],
+          "timestamp": "2026/12/24 18:17"
+        },
+        {
+          "user": "nori__3",
+          "comment": "昔PC買ったと思うな…",
+          "tags": [],
+          "timestamp": "2026/12/24 17:47"
+        },
+        {
+          "user": "UhoNiceGuy",
+          "comment": "BTO1機買っただけなんだけど、俺の情報も入っているのかなぁ",
+          "tags": [
+            "セキュリティ"
+          ],
+          "timestamp": "2026/12/24 17:38"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.927993+00:00"
+      "fetchedAt": "2026-12-24T13:36:16.474675+00:00"
     },
     {
       "id": "h_8a2121c8",
       "title": "なぜ正本という表現は好ましくないか",
       "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
       "domain": "zenn.dev",
-      "bookmarkCount": 41,
+      "bookmarkCount": 112,
       "summary": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えて...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
       "comments": [
         {
-          "user": "nguyen-oi",
-          "comment": "LLMがSSOTの直訳で安易に使いがちな正本という言葉、ユビキタス言語を破壊するし仕様の曖昧さをごまかす罠としてめちゃくちゃ共感できる",
+          "user": "yorkfield",
+          "comment": "AIに開発フロー構築の相談しているときに、AIが起点になる要求仕様書を正本(SSOT)扱いしたから、AIに指示するのにSSOT便利そうと思って使ったな。／ \"「正本」という代名詞に\" これは代名詞ではなくて、文書の属性では？",
           "tags": [],
-          "timestamp": "2026/12/24 13:03"
+          "timestamp": "2026/12/24 21:42"
         },
         {
-          "user": "kyahi227",
-          "comment": "大規模言語モデルは日本語ネイティブじゃない定期",
+          "user": "iamamachine",
+          "comment": "自分のAIの過去ログを検索したが「正本」という表現は包丁の話をしているときしか出てきていない。好ましくないも何も店の固有名詞はそのまま使うしかないだろ。",
           "tags": [],
-          "timestamp": "2026/12/24 12:53"
-        },
-        {
-          "user": "mcddx30",
-          "comment": "https://x.com/nuits_jp/status/2135849783365660851",
-          "tags": [],
-          "timestamp": "2026/12/24 12:52"
-        },
-        {
-          "user": "otoan52",
-          "comment": "Source of Truthを訳すな、と指示当ててる。",
-          "tags": [],
-          "timestamp": "2026/12/24 12:47"
-        },
-        {
-          "user": "daruyanagi",
-          "comment": "あんまり聞いたことないな ( ˘ω˘ )　気を付けてみよう",
-          "tags": [],
-          "timestamp": "2026/12/24 12:34"
-        }
-      ],
-      "fetchedAt": "2026-12-24T05:41:13.897690+00:00"
-    },
-    {
-      "id": "h_47414054",
-      "title": "「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/24/6128.html",
-      "domain": "techno-edge.net",
-      "bookmarkCount": 36,
-      "summary": "Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシ...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/24/6128.html",
-      "comments": [
-        {
-          "user": "adliblogger",
-          "comment": "Macの仕様変更で詰みそう",
-          "tags": [],
-          "timestamp": "2026/12/24 12:56"
+          "timestamp": "2026/12/24 21:15"
         },
         {
           "user": "atsushieno",
-          "comment": "さすがにUbuntu TouchとかSailfishOSのほうが現実的な気がする",
+          "comment": "AIエージェント、どれも英語で使ってるからそんなの初めて見た。日本語圏には独特の問題があるんだなあ。",
           "tags": [],
-          "timestamp": "2026/12/24 12:49"
+          "timestamp": "2026/12/24 21:06"
         },
         {
-          "user": "peketamin",
-          "comment": "ちゃんとしたアプリ作るのいまだに結構難しいが、それができる人たちには売れるんやろか",
+          "user": "amatou310",
+          "comment": "わからんでもないが大げさ過ぎない？",
           "tags": [],
-          "timestamp": "2026/12/24 12:14"
+          "timestamp": "2026/12/24 20:59"
         },
         {
-          "user": "hhungry",
-          "comment": "自由と見せかけてマック縛り",
-          "tags": [
-            "IT"
-          ],
-          "timestamp": "2026/12/24 11:54"
+          "user": "mrnns",
+          "comment": "最近、ちょっと法務局に行ったりする用事が増えて、謄本はよく聞くし正本もあんまり違和感ないんだよね。",
+          "tags": [],
+          "timestamp": "2026/12/24 20:56"
         },
         {
-          "user": "MiUPa",
-          "comment": "日本語で記事載せるならFelicaに対応したものだけにしてくれ。",
+          "user": "Anonymous2000",
+          "comment": "？？？。ちとなにっ言ってるかすまん、わからん。正本を各ドキュメントのマスター版・原本、と呼びかえたらイメージつきやすいのでは？（追記）Source of Truthのことか！なるほど",
           "tags": [],
-          "timestamp": "2026/12/24 11:50"
-        },
-        {
-          "user": "kenjou",
-          "comment": "セキュリティとかぐだぐだになって使い物にならないのでは。",
-          "tags": [],
-          "timestamp": "2026/12/24 11:35"
+          "timestamp": "2026/12/24 20:18"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.993383+00:00"
+      "fetchedAt": "2026-12-24T13:36:15.246173+00:00"
     },
     {
-      "id": "h_65869b2d",
-      "title": "負荷試験って何やればいいの？ - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
-      "domain": "developers.freee.co.jp",
-      "bookmarkCount": 33,
-      "summary": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei です。クリスマスイブですが、今日は負荷試験の話をします。 「負荷試験をやることになったけど、何をやればいいの？」 初めて負荷試験を担当したとき、私はまさにこの状態でした...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/developers.freee.co.jp/entry/what-to-do-for-load-testing",
+      "id": "h_e8e7b37b",
+      "title": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在",
+      "url": "https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
+      "domain": "security-community.jp",
+      "bookmarkCount": 88,
+      "summary": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のも...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
       "comments": [
         {
-          "user": "syu-m-5151",
-          "comment": "新旧の権限判定を並走させるなら、新しい方が速いだけでは移行を始められない。古い方を遅くしていないかも測る。比較のために旧系だけの試験を先に入れる、という一手で「性能を劣化させない」を判定できる。",
+          "user": "lli",
+          "comment": "セキュリティアップデートが提供されるタイミングに3年も差があったら事実上無いのと大きく変わらない。もちろんユーザーがアップデートしないのは論外だが。",
+          "tags": [],
+          "timestamp": "2026/12/24 19:42"
+        },
+        {
+          "user": "sato0427",
+          "comment": "ひぇ…こんな情報公開があったのに大して騒ぎになった記憶がないぞ。",
+          "tags": [],
+          "timestamp": "2026/12/24 19:22"
+        },
+        {
+          "user": "kiki-maru",
+          "comment": "Apple側の問題だとして訴訟リスクを避ける為にしてもあれだけ混乱させたのに公式告知もなく今回の対応は以前から予定してたもの関係ありませんってのはどうなの。",
+          "tags": [],
+          "timestamp": "2026/12/24 18:49"
+        },
+        {
+          "user": "umaemong",
+          "comment": "詳細は未だ不明ではあるものの。パッチ提供済とはいえ、Web閲覧だけでRCEされちゃうのは相当ヤバいのに、いまいち世間の反応が鈍いな。iOSの容量キツキツで自動アプデ失敗してる端末いっぱいあると思うのだけど。",
+          "tags": [],
+          "timestamp": "2026/12/24 18:27"
+        },
+        {
+          "user": "oBh4dUy0rNjk",
+          "comment": "実質古いスマホではもう認証に使えない。税金とか給料振込にスマホ使った追加認証が必要なんだよね。スマホの買替サイクルが義務化される様なもんじゃんか。SIMスワップ気にしないで良い分ドングル使う方がマシ",
+          "tags": [],
+          "timestamp": "2026/12/24 18:24"
+        },
+        {
+          "user": "s_rsak",
+          "comment": "アプリの更新はただの偶然でミスリードだったか",
+          "tags": [],
+          "timestamp": "2026/12/24 17:14"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:15.744195+00:00"
+    },
+    {
+      "id": "h_099b2d67",
+      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "domain": "gigazine.net",
+      "bookmarkCount": 43,
+      "summary": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singing-verbatim-lyrics-to-elvis-songs ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261224-claude-generate-lyrics/",
+      "comments": [
+        {
+          "user": "urtz",
+          "comment": "人間にも有効",
+          "tags": [],
+          "timestamp": "2026/12/24 19:48"
+        },
+        {
+          "user": "wei_wei_weeei",
+          "comment": "100年後くらいに「無能がいかに社会に悪影響を及ぼすかということの風刺」としてことわざになってそう",
+          "tags": [],
+          "timestamp": "2026/12/24 18:17"
+        },
+        {
+          "user": "gogatsu26",
+          "comment": "“氏によると、場合によっては疑問符を3つ並べるだけで理解できないふりをすることができたそう”",
+          "tags": [],
+          "timestamp": "2026/12/24 18:00"
+        },
+        {
+          "user": "kazyee",
+          "comment": "AIから、「あなたの直前のプロンプトはカスタマーハラスメントに該当する可能性があるため、開発元である✕✕へ通報しました」とか言われる未来はありそう。",
           "tags": [
-            "#nwiizoがいいぞと思った"
+            "ネタ",
+            "IT"
           ],
-          "timestamp": "2026/12/24 12:27"
+          "timestamp": "2026/12/24 17:56"
+        },
+        {
+          "user": "y-pak",
+          "comment": "知らん顔して1行ずつ出させる手口、悪知恵だけは回るんやなあ😂",
+          "tags": [
+            "AI"
+          ],
+          "timestamp": "2026/12/24 17:31"
+        },
+        {
+          "user": "timetosay",
+          "comment": "煽り耐性ないんか………あわれ……",
+          "tags": [],
+          "timestamp": "2026/12/24 16:59"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:16.362795+00:00"
+    },
+    {
+      "id": "h_82b40614",
+      "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
+      "url": "https://www.onamae.com/news/article/11744/",
+      "domain": "onamae.com",
+      "bookmarkCount": 22,
+      "summary": "このたびは、「お名前.com デスクトップクラウド」への不正アクセスにより、 お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 当社は、本サービスの再開に向けて検討を重ねてまいりました。 その結果、お客様の安全を最優先とする観点から 「お名前.com デスクトップクラ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.onamae.com/news/article/11744/",
+      "comments": [
+        {
+          "user": "kenzy_n",
+          "comment": "余りにもセキュリティが危うい状態。",
+          "tags": [
+            "サーバ",
+            "セキュリティ",
+            "webサービス"
+          ],
+          "timestamp": "2026/12/24 22:18"
+        },
+        {
+          "user": "pqw",
+          "comment": "その調子でバリュードメインを再独立させてほしい",
+          "tags": [],
+          "timestamp": "2026/12/24 22:11"
+        },
+        {
+          "user": "tobineko100",
+          "comment": "お名前.comから、おしまい.comへ。命の砂時計、ついに砂が落ち切った模様。",
+          "tags": [],
+          "timestamp": "2026/12/24 21:48"
         },
         {
           "user": "nguyen-oi",
-          "comment": "目的と合格ラインを決めずに負荷試験やるとただのサーバー代燃焼イベントになるからな、まず目標設定ってのはほんとそれ",
+          "comment": "不正プログラム置かれてデータ返却不可でサ終はエグいな…バックアップ取ってなかった勢はクリスマスに詰むやつ",
           "tags": [],
-          "timestamp": "2026/12/24 11:42"
+          "timestamp": "2026/12/24 21:39"
+        },
+        {
+          "user": "ykhmfst2012",
+          "comment": "至極真っ当な判断を下し、妖怪砂時計をも説得できる人物がGMOに存在したとは。それが出来るならお名前.com本体も閉鎖しよう。",
+          "tags": [
+            "組織：GMO",
+            "セキュリティ"
+          ],
+          "timestamp": "2026/12/24 21:35"
         }
       ],
-      "fetchedAt": "2026-12-24T05:41:13.974405+00:00"
+      "fetchedAt": "2026-12-24T13:36:14.903602+00:00"
+    },
+    {
+      "id": "h_f489d674",
+      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
+      "domain": "k-tai.watch.impress.co.jp",
+      "bookmarkCount": 19,
+      "summary": "",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167794.html",
+      "comments": [
+        {
+          "user": "straychef",
+          "comment": "てっきりどこぞか気象庁のそのままだと思ったら独自予報やっていたのか",
+          "tags": [],
+          "timestamp": "2026/12/24 22:34"
+        },
+        {
+          "user": "pendamadura",
+          "comment": "マイクロソフトがアップル子会社に！？",
+          "tags": [],
+          "timestamp": "2026/12/24 22:32"
+        },
+        {
+          "user": "wapa",
+          "comment": "“気象庁としての認識は「許可取得に向けた手続きを進めていた状態だった」という” なんで気象庁がAppleやMicrosoftの代弁してるのだろう",
+          "tags": [],
+          "timestamp": "2026/12/24 21:57"
+        },
+        {
+          "user": "nakex1",
+          "comment": "「許可が必要な状態」であることを把握していても許可が下りるまでやめろとは言わないんだな。",
+          "tags": [
+            "気象",
+            "行政",
+            "コンプライアンス"
+          ],
+          "timestamp": "2026/12/24 21:47"
+        },
+        {
+          "user": "punychan",
+          "comment": "やっぱりマイクロソフトもだったのかよ。bingが大嘘つかないかしばらく監視する。",
+          "tags": [],
+          "timestamp": "2026/12/24 21:42"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "ずっと無許可スルーだったのがやっとお墨付きもらえた感じか、担当者が外資相手にめちゃくちゃ苦労してそう",
+          "tags": [],
+          "timestamp": "2026/12/24 21:39"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:14.540438+00:00"
+    },
+    {
+      "id": "h_0f4de3ae",
+      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "domain": "tubone-project24.xyz",
+      "bookmarkCount": 19,
+      "summary": "なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になりだした これって面白いのか...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "comments": [
+        {
+          "user": "nguyen-oi",
+          "comment": "育休半年で浦島太郎は草、でもコード書く脳汁を奪われて仕様書レビューと品質保証係にシフトする流れはマジで胃が痛い",
+          "tags": [],
+          "timestamp": "2026/12/24 22:32"
+        },
+        {
+          "user": "amd64x64",
+          "comment": "面白がり力が問われる。新しい何かができないかと試行錯誤する過程とかを。",
+          "tags": [],
+          "timestamp": "2026/12/24 22:21"
+        },
+        {
+          "user": "kenzy_n",
+          "comment": "そこにアイはあるんですか。",
+          "tags": [
+            "AI",
+            "エンジニア",
+            "仕様",
+            "イメージ"
+          ],
+          "timestamp": "2026/12/24 22:16"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:15.159674+00:00"
+    },
+    {
+      "id": "h_67828128",
+      "title": "GMO、不正アクセス受けたクラウドサービス終了 データは返却せず：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
+      "domain": "asahi.com",
+      "bookmarkCount": 19,
+      "summary": "GMOインターネットグループ傘下のGMOインターネットは24日、大規模な不正アクセスを受けて10月から停止していたクラウドサービス「お名前.comデスクトップクラウド」を同日付で終了したと発表した。…",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
+      "comments": [
+        {
+          "user": "shaokuz",
+          "comment": "\"希望者には代替サービスを6カ月間無料で提供するが、従来のサーバー内のデータを移すことはできないという。\"",
+          "tags": [],
+          "timestamp": "2026/12/24 22:21"
+        },
+        {
+          "user": "kitone",
+          "comment": "“利用者のデータ保存領域に不正なプログラムが置かれていた形跡があり、サーバー内に保存していたデータは原則、返却できないという。”",
+          "tags": [],
+          "timestamp": "2026/12/24 21:29"
+        },
+        {
+          "user": "versatile",
+          "comment": "グモった",
+          "tags": [],
+          "timestamp": "2026/12/24 21:26"
+        },
+        {
+          "user": "hunglysheep1",
+          "comment": "不正データの解析は諦めた、と読めるが…",
+          "tags": [],
+          "timestamp": "2026/12/24 21:11"
+        },
+        {
+          "user": "nilab",
+          "comment": "「GMOインターネットはサービスの再開を検討してきたが、安全性を優先して終了を決めた。希望者には代替サービスを6カ月間無料で提供するが、従来のサーバー内のデータを移すことはできないという」",
+          "tags": [],
+          "timestamp": "2026/12/24 21:05"
+        },
+        {
+          "user": "toya",
+          "comment": "「GMOインターネットグループ傘下のGMOインターネットは24日、大規模な不正アクセスを受けて10月から停止していたクラウドサービス「お名前.comデスクトップクラウド」を同日付で終了したと発表した」",
+          "tags": [
+            "セキュリティ"
+          ],
+          "timestamp": "2026/12/24 19:34"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:15.684369+00:00"
+    },
+    {
+      "id": "h_a0c547a1",
+      "title": "設計の重要性、むしろ高まっていませんか？ - Qiita",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "domain": "qiita.com",
+      "bookmarkCount": 10,
+      "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くよ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "comments": [
+        {
+          "user": "lycolia",
+          "comment": "一つの状態変数で管理したらいいものを複数で管理するなどのアンチパターンが挙げられている",
+          "tags": [
+            "設計",
+            "開発"
+          ],
+          "timestamp": "2026/12/24 22:35"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "フラグ地獄でゾンビ注文作れるの分かりみ深すぎる、AIに爆速でコード吐かせる時代ほど型と境界設計で殴り合う基本が効くんだよな",
+          "tags": [],
+          "timestamp": "2026/12/24 22:32"
+        },
+        {
+          "user": "mcddx30",
+          "comment": "https://x.com/sonicair/status/2135993025096724733",
+          "tags": [],
+          "timestamp": "2026/12/24 17:56"
+        }
+      ],
+      "fetchedAt": "2026-12-24T13:36:16.143868+00:00"
     }
   ],
-  "lastCollection": "2026-12-24T05:41:13.993398+00:00"
+  "lastCollection": "2026-12-24T13:36:16.474696+00:00"
 }
