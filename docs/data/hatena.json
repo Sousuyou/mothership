@@ -1,539 +1,521 @@
 {
   "entries": [
     {
-      "id": "h_4b35651f",
-      "title": "2026年末、AI コーディング環境の現在地",
-      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "domain": "zenn.dev",
-      "bookmarkCount": 367,
-      "summary": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をア...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/route06/articles/ada3490bde22a4",
-      "comments": [
-        {
-          "user": "mirakux",
-          "comment": "音声認識はもうアクアボイスとかそういうの全然いらないよ。めちゃくちゃ音声認識の性能が上がってるから普通にいらない。Geminiのやつとか、Googleが出すやつで十分だよ。これ音声認識そのまま。今月で一段性能変わった",
-          "tags": [
-            "あとで読む"
-          ],
-          "timestamp": "2026/12/25 14:13"
-        },
-        {
-          "user": "pmint",
-          "comment": "ターミナル（笑。バイブコーダーは何年経っても低品質なんだろうな。画面自体をCodexと共有しなよ。「誤変換」なんて概念がある時点で2026年の話ではない。",
-          "tags": [
-            "*",
-            "なんだこれ"
-          ],
-          "timestamp": "2026/12/25 14:12"
-        },
-        {
-          "user": "kachikachidangomushi",
-          "comment": "「 車乗ってるときは音声でやってるが〜」って人いるけど、「運転中にAIコーティングしているのか？」って思った。 （カーナビ操作でもAIコーティングでも）運転中は運転に集中した方が良いよ。危ないから",
-          "tags": [],
-          "timestamp": "2026/12/25 13:57"
-        },
-        {
-          "user": "yoiIT",
-          "comment": "音声入力が下手な人は、いきなりAIが動き出すように指示してるんだと思う。音声入力する場合は、AIへ正確にインプットするための情報をAIと一緒に詰めるところから始めるようにすれば良いだけかと。",
-          "tags": [],
-          "timestamp": "2026/12/25 12:38"
-        },
-        {
-          "user": "magi00",
-          "comment": "音声入力は頭の中で声が響かないタイプの喋らないとうまく考えをまとめられない認知の人が求めるのだと思うよ。",
-          "tags": [],
-          "timestamp": "2026/12/25 12:38"
-        },
-        {
-          "user": "puruhime",
-          "comment": "typoしても割となんとかなるから音声入力もありなのかな / Rexのドキュメントは読んでみよう",
-          "tags": [],
-          "timestamp": "2026/12/25 12:16"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:02.001908+00:00"
-    },
-    {
-      "id": "h_cf93dec5",
-      "title": "3Dモデリングの用語と手法",
-      "url": "https://kotokata.makery.co.jp/modeling",
-      "domain": "kotokata.makery.co.jp",
-      "bookmarkCount": 225,
-      "summary": "基礎どの手法にも出てくる、形の部品と状態を表す言葉。 頂点・辺・面Vertex / Edge / FaceエッジループとエッジリングEdge Loop / Edge RingプリミティブPrimitive法線Normal四角形ポリゴンとNゴンQuads & N-gonsポリゴン数Polygon Count (Low Poly / High Poly)多様体（閉じたメッシュ）Manifold / Watertightブロック...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/kotokata.makery.co.jp/modeling",
-      "comments": [
-        {
-          "user": "underhill",
-          "comment": "ふ～やっとモデリングできたぜ…アッ面が裏返ってる！Nゴンが！！Apply All忘れててスケールが変になった！！！（泣）←Blender初心者あるあるだけどAIで作ってる人はこのへんの失敗はあるんだろうか",
-          "tags": [],
-          "timestamp": "2026/12/25 13:51"
-        },
-        {
-          "user": "natu3kan",
-          "comment": "左右対称の図形は左右半分だけ作ってミラーするみたいなのは3Dモデリングって感じある。単純な図形から始めて凹凸が増えていったり図形同士の結合とかもだけど。",
-          "tags": [
-            "3DCG"
-          ],
-          "timestamp": "2026/12/25 13:35"
-        },
-        {
-          "user": "BigWhiteDog",
-          "comment": "3DCGモデルの指示にはこれくらいの語彙が必要なのだから、2Dイラストにも同じくらいの語彙が必要なのでは？誰か作って",
-          "tags": [],
-          "timestamp": "2026/12/25 11:56"
-        },
-        {
-          "user": "monacal",
-          "comment": "専門用語を動作つきで説明してくれるのありがたい。あらかじめ用語を認識していないと「テフをオフチョベットしたものをマブガッドしてリットを作る」みたいに聞こえて思考停止してしまうので……",
-          "tags": [],
-          "timestamp": "2026/12/25 09:52"
-        },
-        {
-          "user": "masatomo-m",
-          "comment": "適切な用語辞書が脳内にあるのとないので指示の解像度が全然違うので、とてもありがたい",
-          "tags": [],
-          "timestamp": "2026/12/25 09:22"
-        },
-        {
-          "user": "phillies_rocks",
-          "comment": "AIで気軽に3D作品を作れるようになった一方、クオリティを上げるためには人間にも知識が必要。AI時代の人間の役割を考える上で重要な示唆になる。",
-          "tags": [],
-          "timestamp": "2026/12/25 09:17"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:03.302933+00:00"
-    },
-    {
-      "id": "h_e0e43aa9",
-      "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ",
-      "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
-      "domain": "techblog.whitehealthcare.co.jp",
-      "bookmarkCount": 152,
-      "summary": "こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
-      "comments": [
-        {
-          "user": "fusionstar",
-          "comment": "プロジェクト使い始めたけど、終わったワークツリー片付けてくれないのはこっちの不備なんかな。 とりあえずスケジュールに片付けタスク入れてみた。",
-          "tags": [],
-          "timestamp": "2026/12/25 12:28"
-        },
-        {
-          "user": "sionsou",
-          "comment": "あんま作り込まなくなったなぁ。本当に致命的な対処のみで基本は公式準拠させてる。後は他のAIツールも使ってるのでそっちとの整合性とかプロジェクト単位でゴニョゴニョする。3ヶ月前のがすぐに陳腐化するからな",
-          "tags": [],
-          "timestamp": "2026/12/25 11:47"
-        },
-        {
-          "user": "yarumato",
-          "comment": "“2 派に分かれるんですよね。1. 作り込むのは無駄。最初から公式に寄せたほうがいい。　2. ロックインは避けるべき。自前で作り込んだほうがいい”",
-          "tags": [],
-          "timestamp": "2026/12/25 11:30"
-        },
-        {
-          "user": "y-pak",
-          "comment": "書きかけの文に通知がくっついて消えるやつ、地味に一番キツい😂 そら見に行く形に変えるわな",
-          "tags": [
-            "AI"
-          ],
-          "timestamp": "2026/12/25 10:59"
-        },
-        {
-          "user": "ishn",
-          "comment": "グエンもAIコーディングしてんのかよ",
-          "tags": [],
-          "timestamp": "2026/12/25 10:03"
-        },
-        {
-          "user": "doko",
-          "comment": "Codex間・Claude間・CodexとClaudeの相互間の通信のツールを作ると便利",
-          "tags": [],
-          "timestamp": "2026/12/25 10:02"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:02.782193+00:00"
-    },
-    {
       "id": "h_e59e8a11",
-      "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか | NHKニュース",
+      "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
       "domain": "news.web.nhk",
-      "bookmarkCount": 88,
-      "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、マイナンバーを含むおよそ30万人分の個人情報が漏えいした可能性があると明らかにしました。…",
+      "bookmarkCount": 545,
+      "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261225de97443",
       "comments": [
         {
-          "user": "nicoyou",
-          "comment": "まあ来ますよね。ひどいクリスマスプレゼントをありがとう",
-          "tags": [
-            "行政",
-            "NHK"
-          ],
-          "timestamp": "2026/12/25 14:29"
-        },
-        {
-          "user": "k318",
-          "comment": "どれだけ杜撰な情報管理をしているのだ　VISA や MASTERCARD を 見ろ　頭の能力が足りないのなら こうなる前に なぜ 停止しないのだ",
+          "user": "hatahata_chan",
+          "comment": "今回の件はマイナンバーの仕組み自体はハックされていない（年金などの情報は取れない）けど、周辺システムレベルでも流出してしまったかというガックリ案件だな。",
           "tags": [],
-          "timestamp": "2026/12/25 14:29"
+          "timestamp": "2026/12/25 21:53"
         },
         {
-          "user": "sny22015",
-          "comment": "「あなたのマイナンバーが漏洩してないか確認します」って詐欺サイトが乱立しそう",
+          "user": "HiddenList",
+          "comment": "THE END",
           "tags": [],
-          "timestamp": "2026/12/25 14:26"
+          "timestamp": "2026/12/25 21:38"
         },
         {
-          "user": "diabah_blue",
-          "comment": "詫び国債くるか！",
+          "user": "srng",
+          "comment": "ポンコツ大国日本",
           "tags": [],
-          "timestamp": "2026/12/25 14:26"
+          "timestamp": "2026/12/25 21:36"
         },
         {
-          "user": "ET777",
-          "comment": "大本命きたね",
-          "tags": [
-            "あとで読む"
-          ],
-          "timestamp": "2026/12/25 14:26"
-        },
-        {
-          "user": "versatile",
-          "comment": "氏名と住所と銀行口座かぁ。もう個人情報.com をつくってそこにみんなで登録して全員分を検索できるようにしたら便利だね",
+          "user": "equilibrista",
+          "comment": "シビれるな",
           "tags": [],
-          "timestamp": "2026/12/25 14:22"
+          "timestamp": "2026/12/25 21:36"
+        },
+        {
+          "user": "hiby",
+          "comment": "完全にネットから切断されていた住基データより格段にガバガバだもんな。マイナンバーは原則として生涯変更出来ないので国家賠償請求してもいいのでは。やっぱクラスアクションがないとあかんよ。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:19"
+        },
+        {
+          "user": "xsde",
+          "comment": "確定申告中止されたら還付されなくなるのだが……",
+          "tags": [],
+          "timestamp": "2026/12/25 21:08"
         }
       ],
-      "fetchedAt": "2026-12-25T05:30:01.170231+00:00"
-    },
-    {
-      "id": "h_cc82416b",
-      "title": "「日本は死につつある」イーロン・マスク氏、出生数の減少に再び警鐘--「他の多くの国も同じ」とも",
-      "url": "https://japan.cnet.com/article/35256972/",
-      "domain": "japan.cnet.com",
-      "bookmarkCount": 81,
-      "summary": "米テスラのイーロン・マスク最高経営責任者（CEO）は12月25日（日本時間）、日本の人口減少について「日本は死につつある。他の多くの国も同じだ」とXに投稿した。「日本では毎年、亡くなる人の数が生まれる人の2倍に上る」と指摘した。",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256972/",
-      "comments": [
-        {
-          "user": "circled",
-          "comment": "イーロン、日本の子供達にもSpaceXの株を2株ずつ配ってくれていいんやで？",
-          "tags": [],
-          "timestamp": "2026/12/25 14:19"
-        },
-        {
-          "user": "Gka",
-          "comment": "問題先送りの国だからいつか破綻するよ。人口が減るとGDPが減りGDPが減ると税収が減るのに積極財政で歳出は毎年右肩上がりだからいつか破綻する。税は財源ではないと言いながら円は紙くずになるんだよ。",
-          "tags": [],
-          "timestamp": "2026/12/25 14:02"
-        },
-        {
-          "user": "ssfu",
-          "comment": "マスクはアニオタだから、日本のカルチャーが死んでいくのが嫌なんだと思う。",
-          "tags": [],
-          "timestamp": "2026/12/25 13:55"
-        },
-        {
-          "user": "tontonNeko2010",
-          "comment": "それはそう。出産費用を保険適用するかと思いきや産科助産施設が20万以上赤字確定の額で決定したからね。今後は産める場所自体なくなるから子供はもっと減る",
-          "tags": [],
-          "timestamp": "2026/12/25 13:54"
-        },
-        {
-          "user": "m-kawato",
-          "comment": "言われなくても分かっているのでマスク氏に言われると余計なお世話感",
-          "tags": [],
-          "timestamp": "2026/12/25 13:49"
-        },
-        {
-          "user": "R2M",
-          "comment": "韓国は0.9まで回復してきている。https://news.yahoo.co.jp/articles/16e3f9c40deb4af625f43d55e8dfccecab83e430 エコーブーマー世代が適齢期に入ったかららしい。日本はそこに就職氷河期世代を含むので…",
-          "tags": [
-            "社会"
-          ],
-          "timestamp": "2026/12/25 13:41"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:03.619477+00:00"
-    },
-    {
-      "id": "h_eed4514a",
-      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "domain": "zenn.dev",
-      "bookmarkCount": 59,
-      "summary": "みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "comments": [
-        {
-          "user": "Eiichiro",
-          "comment": "たしかに環境構築のために欲しくなるわ。 データ増えるほどに、匿名化処理が増えないかは気になるところ。 データ量どれぐらいなのか気になるところ。",
-          "tags": [],
-          "timestamp": "2026/12/25 14:26"
-        },
-        {
-          "user": "sirotar",
-          "comment": "権限持ってノウハウもある社長がやれるのが一番強い。ミニマムな起業と、トライアンドエラーには向いた時代。ただAI使えるだけには価値が無い。",
-          "tags": [],
-          "timestamp": "2026/12/25 13:35"
-        },
-        {
-          "user": "khtno73",
-          "comment": "AI開発時代に合う興味深い仕掛け/“JOINのONに相関サブクエリを書くと” データ量や実SQL見ないとわからんけど、この手の嫌な予感しかしないSQLはTiDBに怒られる前にAIで潰してほしくね？",
-          "tags": [],
-          "timestamp": "2026/12/25 12:36"
-        },
-        {
-          "user": "yarumato",
-          "comment": "“実装が速くなる中で、検証環境が1つ2つだと順番待ち。機能ごとに検証環境をすぐ立ち上げたい。となるとDBは、1つの環境を速く動かすより、小さな環境を、安く、すぐ立てられることの方が効く”",
-          "tags": [],
-          "timestamp": "2026/12/25 11:32"
-        },
-        {
-          "user": "y-pak",
-          "comment": "中央値29秒で専用のが立つんか。毎朝5時の匿名化に全部乗っけて、26時間止まったら鳴る仕組みまで含めて好きやわ",
-          "tags": [],
-          "timestamp": "2026/12/25 11:08"
-        },
-        {
-          "user": "nguyen-oi",
-          "comment": "実装が爆速になってもレビューと検証環境が詰まるのマジでわかる、個人情報抜きの毎日goldenコピーとTiDBブランチ29秒は普通に賢いな",
-          "tags": [],
-          "timestamp": "2026/12/25 09:19"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:03.907557+00:00"
-    },
-    {
-      "id": "h_66b0896b",
-      "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
-      "domain": "kaminashi-developer.hatenablog.jp",
-      "bookmarkCount": 58,
-      "summary": "はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だ...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
-      "comments": [
-        {
-          "user": "soulfulmiddleagedman",
-          "comment": "なるほど、この視点が必要か。",
-          "tags": [],
-          "timestamp": "2026/12/25 12:28"
-        },
-        {
-          "user": "nguyen-oi",
-          "comment": "/dev/nullがModeCharDeviceでtrueになる罠と--confirmにID手打ちさせてAIの脳死コピペ防ぐ設計、実務の解像度高すぎて草",
-          "tags": [],
-          "timestamp": "2026/12/25 09:19"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:05.222091+00:00"
+      "fetchedAt": "2026-12-25T13:27:00.549954+00:00"
     },
     {
       "id": "h_bf29a7ec",
       "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
       "domain": "itmedia.co.jp",
-      "bookmarkCount": 50,
+      "bookmarkCount": 241,
       "summary": "セカンドリテイリングは12月25日、中古品の買取・販売を手掛ける「セカンドストリート」の公式サイトが不正アクセスを受け、通販サイトを利用した顧客のクレジットカード情報と個人情報5万4059件が外部に漏えいしたと発表した。 漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリテ...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/25/2000004406/",
       "comments": [
         {
-          "user": "Falky",
-          "comment": "クレカ情報を意図的にロギングしてたというよりはフォームの送信値すべてがデフォルトでログに残る仕様でうっかり運用してたんちゃうかな。しらんけど。",
-          "tags": [
-            "!!"
-          ],
-          "timestamp": "2026/12/25 14:27"
-        },
-        {
-          "user": "takeishi",
-          "comment": "「漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコード」なんで持ってるのよ",
-          "tags": [
-            "クレジットカード",
-            "セキュリティ",
-            "プライバシー"
-          ],
-          "timestamp": "2026/12/25 14:26"
-        },
-        {
-          "user": "versatile",
-          "comment": "PIN を自分たちでもつなんて正気の沙汰じゃない。イシュアーだって不可逆暗号化しないと保存できないような情報だぞ...",
+          "user": "zorio",
+          "comment": "ログに書いちゃってたってのはありそうなミスだな。",
           "tags": [],
-          "timestamp": "2026/12/25 14:20"
+          "timestamp": "2026/12/25 20:45"
         },
         {
-          "user": "IvoryChi",
-          "comment": "アプリがネットワーク接続無しになるから何かあったなと思ってたらこれかー。注文手続き時にって、結局購入を確定したかどうかは関係あるのかな？",
+          "user": "lets_skeptic",
+          "comment": "これは今年一酷いやつでは？",
           "tags": [],
-          "timestamp": "2026/12/25 14:18"
+          "timestamp": "2026/12/25 20:41"
         },
         {
-          "user": "mmddkk",
-          "comment": "けっこう利用しているが、「2026年6月22日午前0時から12月21日午前9時10分まで」には利用していないようだからセーフ、かな……。",
-          "tags": [
-            "安全保護"
-          ],
-          "timestamp": "2026/12/25 14:14"
-        },
-        {
-          "user": "kouhei_kain",
-          "comment": "セキュリティコードってPCI DSSの国際基準で自社サーバーで処理や保存しない決まりだしカード会社側で照合する仕組みなのでショップ側のログに履く意味が不明。セカンド⋯社ってPマークやISMSも取得してないのね。。。",
+          "user": "guntz",
+          "comment": "otelにフォームデータ全部投げてたのかな",
           "tags": [],
-          "timestamp": "2026/12/25 14:07"
+          "timestamp": "2026/12/25 20:41"
+        },
+        {
+          "user": "strangedoll",
+          "comment": "セカストは使ってないけどゲオは一度使ったが、、、",
+          "tags": [],
+          "timestamp": "2026/12/25 20:15"
+        },
+        {
+          "user": "Vudda",
+          "comment": "詳しくないんだけど、これどうするつもりだったの？　これ漏洩なくても内部の人間がクレカ番号悪用してるケースもあるんじゃないの？",
+          "tags": [],
+          "timestamp": "2026/12/25 20:07"
+        },
+        {
+          "user": "sabinezu",
+          "comment": "これらが発生して2ヶ月以上経ってるのにチェックもしないでこんなことしてるのか。業者の名前は出すべきだよな。資格無いよ。",
+          "tags": [],
+          "timestamp": "2026/12/25 20:00"
         }
       ],
-      "fetchedAt": "2026-12-25T05:30:02.336363+00:00"
+      "fetchedAt": "2026-12-25T13:27:00.620415+00:00"
     },
     {
-      "id": "h_d869438e",
-      "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
-      "domain": "tech.speee.jp",
-      "bookmarkCount": 40,
-      "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは。デジタルトランスフォーメーション事業本部（以下、DX事業本部）の石井です。 最近、Elad Gil氏のAI 10X acceleration in 2027を読みました。AIを使う人同士でも、今後数年で仕事の進み方に大きな差が出るとElad Gil氏は予想...",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/explain-why-in-own-words",
+      "id": "h_80c366f3",
+      "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
+      "url": "https://note.com/mul73/n/n08ef10fec121",
+      "domain": "note.com",
+      "bookmarkCount": 152,
+      "summary": "最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/note.com/mul73/n/n08ef10fec121",
       "comments": [
         {
-          "user": "kappei",
-          "comment": "そんなこと起きるわけない。たいていの個人は流されて生きてる現実は変わらない",
+          "user": "ywdc",
+          "comment": "飲み会での人間関係に縋る立ち回りの方が余程先が無さそうに見えるのだが…",
           "tags": [],
-          "timestamp": "2026/12/25 14:08"
+          "timestamp": "2026/12/25 21:59"
         },
         {
-          "user": "nguyen-oi",
-          "comment": "並列エージェント回すと人間の確認がボトルネックになるのわかりみしかない。Anthropicの86%迎合データはガチで他人事じゃないな",
+          "user": "ukawasaki",
+          "comment": "AI時代の「自分探し」みたいで驚いてる。モラトリアムとかフリーターとかFIREが持て囃された時代でも飲み会ネットワークは有効だったよなぁ（回顧",
+          "tags": [
+            "AI",
+            "世代",
+            "組織"
+          ],
+          "timestamp": "2026/12/25 21:49"
+        },
+        {
+          "user": "kei_1010",
+          "comment": "「若いうちから人との付き合いを避けることに対して、もう少し危機感を持った方がいい」違うんだな。避けたい人は避けたくない人と同じ土俵で戦うべきでは無いんだよ。https://kei-1010.hatenablog.com/entry/2026/11/30/133525",
           "tags": [],
-          "timestamp": "2026/12/25 12:05"
+          "timestamp": "2026/12/25 21:39"
+        },
+        {
+          "user": "umi-be",
+          "comment": "会社に所属するから飲み会に行く行かないの判断が必要だしAIに負けるんだよ。まず会社員を疑え。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:39"
+        },
+        {
+          "user": "TakamoriTarou",
+          "comment": "これはある程度事実で、飲み会は仕事だと割切って、擬態するんですよ。擬態。そのあと反動が来てむっちゃエネルギー吸われるけど。なんなら寿命が縮む感じすらするが仕方が無い。命の火を燃やそう",
+          "tags": [],
+          "timestamp": "2026/12/25 21:38"
+        },
+        {
+          "user": "number917",
+          "comment": "氷河期時代とは真逆で、圧倒的な人材不足がずっと続くどころか悪化し続けるからな、賢い",
+          "tags": [],
+          "timestamp": "2026/12/25 21:34"
         }
       ],
-      "fetchedAt": "2026-12-25T05:30:04.441816+00:00"
-    },
-    {
-      "id": "h_f5fbbb54",
-      "title": "【AIこんな感じで使ってます】 AIサブスクは月額6万超えのエンジョイ勢です",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html",
-      "domain": "pc.watch.impress.co.jp",
-      "bookmarkCount": 38,
-      "summary": "",
-      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html",
-      "comments": [
-        {
-          "user": "hatest",
-          "comment": "仕事にぜんぶ(気分が乗れば)がついてるのでたぶん仕事してない",
-          "tags": [],
-          "timestamp": "2026/12/25 14:01"
-        },
-        {
-          "user": "call_me_nots",
-          "comment": "さすがにシンプルな課金で全自動でアプリ開発とはなかなかいかないので、2つのAIを行き来して開発進捗をコントロールするというのは実体験として分かる。AIのモデルごとにクセがあるので使い分けたいよね",
-          "tags": [],
-          "timestamp": "2026/12/25 12:59"
-        },
-        {
-          "user": "nguyen-oi",
-          "comment": "AIに働かせて自分は応援するスタイルかと思いきや結局人間の仕事が終わらなくなってるの笑う",
-          "tags": [],
-          "timestamp": "2026/12/25 12:54"
-        }
-      ],
-      "fetchedAt": "2026-12-25T05:30:04.728453+00:00"
+      "fetchedAt": "2026-12-25T13:27:00.587425+00:00"
     },
     {
       "id": "h_03985100",
       "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
       "domain": "nikkei.com",
-      "bookmarkCount": 24,
-      "summary": "古川俊治デジタル相は25日の閣議後の記者会見で、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受けて、国民の個人情報約30万人分が漏洩した恐れがあると発表した。一部にマイ",
+      "bookmarkCount": 112,
+      "summary": "古川俊治デジタル相は25日、政府の行政手続きサイト「マイナポータル」のシステムへの不正アクセスに伴い、個人情報が漏洩した可能性があると発表した。9000人ほどのマイナンバーを含む約30万人分の情報が漏洩したおそれがある。閣議後の記者会見で説明した。デジタル庁は19日に不正アクセスを検知して同日中に通信を遮...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
       "comments": [
         {
-          "user": "kouhei_kain",
-          "comment": "確かコロナ禍の最中に窓口まで行って登録して最大2万円だったかの給付があったと思うのだけど、危険を犯してまでカード作って登録した結果がこれかよ⋯",
+          "user": "nobububu",
+          "comment": "ナンバーはだれにも教えるなとか、言われてたよな",
           "tags": [],
-          "timestamp": "2026/12/25 14:20"
+          "timestamp": "2026/12/25 21:55"
         },
         {
-          "user": "tarodja3",
-          "comment": "【マイナポータル不正アクセス≫",
+          "user": "hanamichi36",
+          "comment": "タイムズは3千円配ってましたが",
           "tags": [],
-          "timestamp": "2026/12/25 14:15"
+          "timestamp": "2026/12/25 20:54"
         },
         {
-          "user": "hanakuso44",
-          "comment": "「転出・転入手続きやパスポート手続き申請などを行った際に入力した氏名、電話番号、住所、口座番号を含む情報が漏れた」　このへんだけ漏れたのはなぜだろ",
+          "user": "mrnns",
+          "comment": "あーあ",
           "tags": [],
-          "timestamp": "2026/12/25 14:10"
+          "timestamp": "2026/12/25 20:53"
         },
         {
-          "user": "tetsutalow",
-          "comment": "やられた。これは厳しいな。マイナポータル自身にある情報は限られるので、連携先のどこかから漏れた？",
+          "user": "ohohnyan",
+          "comment": "ここが陥落したら、もう他無理じゃね？",
           "tags": [],
-          "timestamp": "2026/12/25 14:09"
+          "timestamp": "2026/12/25 20:39"
         },
         {
-          "user": "circled",
-          "comment": "山岡「やれやれ、こんな漏洩件数で驚いているようじゃ、先が思いやられる。」  栗田「山岡さん、30万人分ですよ！？」  山岡「明日もう一度来てください。本当の漏洩件数をお見せしますよ！」",
+          "user": "nika1vf",
+          "comment": "今回のマイナポータルのに限らず、いい加減ネット含むマスコミは「情報漏洩」と騒ぐ前に、「本体への被害」が主なのか「中間や提携先」なのか「保護が杜撰」なのか「ランサムウェア」か、そこら辺書き分けてくれや。",
           "tags": [],
-          "timestamp": "2026/12/25 14:04"
+          "timestamp": "2026/12/25 20:20"
         },
         {
-          "user": "xorzx",
-          "comment": "全国民じゃ無い理由、一部の人だけ漏れた理由を知りたい。",
+          "user": "Hidemonster",
+          "comment": "ところで、事業所タブレット等でのマイナ保険証確認でログインした状態のタブを無限に作れてしまう(しかも何日もタイムアウトしない)仕様は改修したのかな。厚労省から報告があると思うのだが。",
           "tags": [],
-          "timestamp": "2026/12/25 14:02"
+          "timestamp": "2026/12/25 20:00"
         }
       ],
-      "fetchedAt": "2026-12-25T05:30:04.162882+00:00"
+      "fetchedAt": "2026-12-25T13:27:00.690567+00:00"
+    },
+    {
+      "id": "h_8acfc056",
+      "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
+      "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
+      "domain": "rakuten-wallet.co.jp",
+      "bookmarkCount": 98,
+      "summary": "平素より「楽天ウォレット」をご利用いただき、誠にありがとうございます。 当社では、昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み、お客様の大切な資産を不正アクセス等のリスクから守るため、認証基盤を「パスキー認証」へ完全移行することといたしました。 つきましては、誠に恐れ入りますが、以...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.rakuten-wallet.co.jp/news/2026/122404/",
+      "comments": [
+        {
+          "user": "at_yasu",
+          "comment": "お疲れ様です",
+          "tags": [],
+          "timestamp": "2026/12/25 21:43"
+        },
+        {
+          "user": "hirata_yasuyuki",
+          "comment": "TOTPのsecretが漏洩しているとかじゃないよな。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:39"
+        },
+        {
+          "user": "TETSUYA01",
+          "comment": "こんなおかしなタイトルでリリースを出すしちゃう上場企業マジやばいな。ガバナンスがなにも機能していない。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:32"
+        },
+        {
+          "user": "fujihiro0",
+          "comment": "TOTP は phishing で騙し取れるので、誰か被害にあったのかな。この機会に Passkey 使っているとこは Authenticator 使用中止した。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:20"
+        },
+        {
+          "user": "mino90",
+          "comment": "Google Authenticator はユーザーが手入力するからセキュリティ的に弱い（フィッシング詐欺）ってことなのかしら…",
+          "tags": [],
+          "timestamp": "2026/12/25 21:12"
+        },
+        {
+          "user": "nazx7293",
+          "comment": "厳格なCSPをHTTPレスポンスヘッダ（Content-Security-Policy）で提示するようサイトを構築するのが先だとは思う。CSPは事業者選定の際、ここはサイトのスクリプト構成など把握されているのかなど、一つの目安になる。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:10"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:00.655147+00:00"
     },
     {
       "id": "h_03820c34",
       "title": "セカンドストリートで5万4059件の情報漏えい カード番号全桁やセキュリティコードがログに残存",
       "url": "https://ascii.jp/elem/000/004/464/4464342/",
       "domain": "ascii.jp",
-      "bookmarkCount": 21,
+      "bookmarkCount": 88,
       "summary": "セカンドリテイリングは12月25日、「セカンドストリート」の通販サイトへの不正アクセスにより、注文時に入力されたクレジットカード情報や個人情報5万4059件が漏えいしたと発表した。対象者にカードの再発行を求め、費用は同社が負担する。 対象は2026年6月22日0時から12月21日9時10分までに、セカンドストリートの通販...",
       "commentPageUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/464/4464342/",
       "comments": [
         {
-          "user": "mobile_neko",
-          "comment": "え、サイト改竄とかのWebスキミングじゃなくて、カード番号とセキュリティコードを半年保持して漏洩していたの？しかもここ数ヶ月あれだけ騒がれていたのに？",
+          "user": "Crone",
+          "comment": "頑張って対策してたけどAIの台頭で脆弱性突かれちゃったケースは同情するものの、こういうルール無視、やるべきことやってなかったケースは論外。 漏れた点では同じ、と言ってしまえばそれまでなんだけど…。",
           "tags": [],
-          "timestamp": "2026/12/25 14:21"
+          "timestamp": "2026/12/25 19:22"
         },
         {
-          "user": "nilab",
-          "comment": "“注文時に入力されたカード情報などが、システムのログに6カ月間記録される仕組みになっていた。GEO IDの会員情報にはデータを伏せる処理をしていたが、注文時の入力情報がログに残っていた”",
-          "tags": [],
-          "timestamp": "2026/12/25 14:19"
+          "user": "ene0kcal",
+          "comment": "お？シリアルキラーの過去トラウマに関する殺人ポイントか？（クリミナルマインド脳）",
+          "tags": [
+            "セキュリティ",
+            "情報漏洩"
+          ],
+          "timestamp": "2026/12/25 19:11"
         },
         {
-          "user": "nabe1121sir",
-          "comment": "エグい",
+          "user": "dpprkng",
+          "comment": "信販会社も損害賠償を求めていいんじゃないか",
           "tags": [],
-          "timestamp": "2026/12/25 14:16"
+          "timestamp": "2026/12/25 18:47"
         },
         {
-          "user": "ustar",
-          "comment": "今セキュリティコードって言った！？",
+          "user": "napsucks",
+          "comment": "名簿がセカストで売られる日も近い",
           "tags": [],
-          "timestamp": "2026/12/25 14:09"
+          "timestamp": "2026/12/25 18:13"
         },
         {
-          "user": "homarara",
-          "comment": "カード全桁にセキュリティコードって、それは自サーバに絶対送らせたくないやつじゃん。PCIDSS的にありえなくなくいか",
+          "user": "lilicarium",
+          "comment": "もう罰則がないからリテラシーの低い企業はやりたい放題だな。四大公害病の頃の化学メーカーみたいだ。",
           "tags": [],
-          "timestamp": "2026/12/25 14:04"
+          "timestamp": "2026/12/25 17:41"
         },
         {
-          "user": "yash268925",
-          "comment": "https://www.release.tdnet.info/inbs/140120261225503545.pdf 「非保持化の方針を認識」の釈明にマスキングを持ち出すあたり、きちんと理解してなかったのだろう。https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf#page=33",
+          "user": "inazuma2073",
+          "comment": "きっと開発者はヨドバシで買い物したことがないのであろう。",
           "tags": [],
-          "timestamp": "2026/12/25 14:01"
+          "timestamp": "2026/12/25 17:23"
         }
       ],
-      "fetchedAt": "2026-12-25T05:30:04.973201+00:00"
+      "fetchedAt": "2026-12-25T13:27:01.178466+00:00"
+    },
+    {
+      "id": "h_85e5cabb",
+      "title": "僕もAIも高速なコードを書く | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
+      "domain": "gihyo.jp",
+      "bookmarkCount": 81,
+      "summary": "最近、AIの進歩が目覚ましいですね。2022年末にChatGPTが出てきた時には、コンピュータと会話ができることに驚いていたわけですが、いまでは数学のミレニアム問題を解決しても、「⁠また解いたんだ」となるだけになってしまいました。人間の慣れというのは恐ろしいものです。このエッセイでは、AIの進歩と社会がそれをど...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
+      "comments": [
+        {
+          "user": "syu-m-5151",
+          "comment": "moldのRust移植はほぼ一晩でできても、そのまま出したわけではない。不要な差分を直させ、既存のGentoo全パッケージ再ビルド試験も使う。生成の速さの話に、用意していた検証の仕事が残っている。",
+          "tags": [
+            "#nwiizoがいいぞと思った"
+          ],
+          "timestamp": "2026/12/25 18:42"
+        },
+        {
+          "user": "sezemi",
+          "comment": "“「⁠AIはお絵描きはしてくれるけど確定申告みたいな雑務はしてくれない」というのも数年以内に解決される” いい未来",
+          "tags": [],
+          "timestamp": "2026/12/25 16:42"
+        },
+        {
+          "user": "atsushieno",
+          "comment": "OS、プラットフォーム、ライブラリと、多数の人間に等しく届く必要があるソフトウェアは（グラデーションはあるものの）まだまだあるので、人間が設計してきたコードのエコシステムはまだ重要",
+          "tags": [],
+          "timestamp": "2026/12/25 16:15"
+        },
+        {
+          "user": "yarumato",
+          "comment": "“新規プロジェクトではコードは細かく読んでいない。AIに概略や実装方針を説明してもらって、いまいちなときにはまた別の方法で実装を頼むときも読まない。すごくできる部下に仕事を頼むのと同じ感じ”",
+          "tags": [],
+          "timestamp": "2026/12/25 15:40"
+        },
+        {
+          "user": "kyahi227",
+          "comment": "無言ブクマ。",
+          "tags": [],
+          "timestamp": "2026/12/25 13:56"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "moldの作者がAIで一晩でRust書き換え完了とか別次元すぎて草、テスト基盤ガチ勢の勝利だな",
+          "tags": [],
+          "timestamp": "2026/12/25 13:10"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:01.427530+00:00"
+    },
+    {
+      "id": "h_af0ac841",
+      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "domain": "itmedia.co.jp",
+      "bookmarkCount": 44,
+      "summary": "ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "comments": [
+        {
+          "user": "kaputte",
+          "comment": "いや、stg.example.comとかのよく使われるURLくらい、オモテに見えて無くても攻撃者なら試すだろ",
+          "tags": [],
+          "timestamp": "2026/12/25 18:41"
+        },
+        {
+          "user": "ustam",
+          "comment": "stgが検索インデックスされている会社もたまにあるからな。そこまで行かなくても、stgは色んな人たちが検証したりするので、Basic認証だけで見れちゃうサービスも多い。本番データが入ってるのは流石に見たことないが。",
+          "tags": [],
+          "timestamp": "2026/12/25 17:26"
+        },
+        {
+          "user": "y-pak",
+          "comment": "devとかstgって名前、証明書の履歴から誰でも拾えるんか。隠してるつもりの裏口に表札出てるやん",
+          "tags": [
+            "セキュリティ",
+            "楽天証券"
+          ],
+          "timestamp": "2026/12/25 17:04"
+        },
+        {
+          "user": "x100jp",
+          "comment": "なんかもう、すごいキッチリしてないと何もできなくなるな。せっかくの一億総開発者時代なのに。",
+          "tags": [],
+          "timestamp": "2026/12/25 16:46"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "承認ルール形骸化、CTログ露出、CDNバイパス、SQLiの役満すぎて草も生えない。IT担当役員のstgは緩くていい発言が一番怖いわ",
+          "tags": [],
+          "timestamp": "2026/12/25 16:36"
+        },
+        {
+          "user": "JULY",
+          "comment": "ふと思うんだけど、IP アドレス制限や VPN を使うといったネットワークによる防御が、ゼロトラストというキーワードによって不当に低く評価されていないだろうか？ 開発環境ならネットワークで防御しやすいのに。",
+          "tags": [
+            "セキュリティ"
+          ],
+          "timestamp": "2026/12/25 16:33"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:01.389661+00:00"
+    },
+    {
+      "id": "h_ba559b05",
+      "title": "株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社",
+      "url": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
+      "domain": "honyaku-shuppan-sha.co.jp",
+      "bookmarkCount": 36,
+      "summary": "株式会社ディーエイチシー翻訳・通訳事業の事業承継に関するお知らせ — 翻訳業界における老舗企業としてのクオリティと信頼を承継 — 2026年12月25日付をもちまして、株式会社ホンヤク出版社（以下「当社」）は、株式会社ディーエイチシー（以下「DHC社」）の翻訳・通訳事業を、事業譲渡の形で承継いたしましたので、ここ...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/www.honyaku-shuppan-sha.co.jp/news/805/",
+      "comments": [
+        {
+          "user": "hugie",
+          "comment": "DHC社はDC社に改名しなきゃ……",
+          "tags": [],
+          "timestamp": "2026/12/25 22:11"
+        },
+        {
+          "user": "mohno",
+          "comment": "大学翻訳センターだったのに。「株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました」←機械翻訳が進んで“ただの翻訳仕事”は減ってるのだろうなあ。",
+          "tags": [
+            "ホンヤク出版社",
+            "DHC",
+            "翻訳",
+            "ビジネス",
+            "譲渡",
+            "雇用",
+            "仕事",
+            "機械翻訳"
+          ],
+          "timestamp": "2026/12/25 21:58"
+        },
+        {
+          "user": "kuroyagi-x",
+          "comment": "あの吉田嘉明氏が1972年に創業した大学翻訳センター、略してDHC。創業者が差別発言と業績悪化で退任し、いま祖業も売却、と。",
+          "tags": [
+            "虎ノ門ニュースとか"
+          ],
+          "timestamp": "2026/12/25 21:22"
+        },
+        {
+          "user": "nyankosenpai",
+          "comment": "DHCはおかしくなる前にマイナーな海外文学出してておもしろい本いっぱいあったんだよ。どうしてこうなった……？",
+          "tags": [],
+          "timestamp": "2026/12/25 21:17"
+        },
+        {
+          "user": "kamezo",
+          "comment": "株式会社ホンヤク出版社が事業継承したと。大学翻訳センターでDHCだったのね／ブコメ〈1957年から防衛翻訳を請け負っている〉は継承した「ホンヤク出版」の話らしい。",
+          "tags": [],
+          "timestamp": "2026/12/25 21:16"
+        },
+        {
+          "user": "kokumaijp",
+          "comment": "ホンヤク出版社、長嶋茂雄が巨人軍に入団したのがきっかけで事業を始めたみたいな沿革だ https://www.honyaku-shuppan-sha.co.jp/history/",
+          "tags": [],
+          "timestamp": "2026/12/25 20:32"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:00.900804+00:00"
+    },
+    {
+      "id": "h_7ab459b2",
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "domain": "zenn.dev",
+      "bookmarkCount": 33,
+      "summary": "この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "comments": [
+        {
+          "user": "onesplat",
+          "comment": "なんかよくわかんね。結局何が言いたいんだ",
+          "tags": [],
+          "timestamp": "2026/12/25 21:55"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "UI操作が遅くて不安定だった時代の前提が崩れてきてるのは分かるけど、AI組み込んだE2E回しまくってCI時間と実行コストで爆死しそう",
+          "tags": [],
+          "timestamp": "2026/12/25 18:45"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:01.991474+00:00"
+    },
+    {
+      "id": "h_909ed99a",
+      "title": "BFFに頼らずセキュアにAccess Tokenを管理したい - クロスマート Tech Blog",
+      "url": "https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
+      "domain": "xmart-techblog.hatenablog.com",
+      "bookmarkCount": 28,
+      "summary": "こんにちは、基盤チームの往蔵です。 基盤チームでは現在、マルチプロダクトでのユーザーのログインの体験を改善すること等を目的として認証基盤の開発を行なっております。 今回、Access Token、Refresh Tokenをどのように管理するかの観点で意思決定を行なったので、それについての紹介をしようと思います。 背景 Acce...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
+      "comments": [
+        {
+          "user": "onesplat",
+          "comment": "DPoPでいいのでは",
+          "tags": [],
+          "timestamp": "2026/12/25 21:47"
+        },
+        {
+          "user": "nguyen-oi",
+          "comment": "レガシーなURL設計でCookie共有できない縛りの中、TMBとハッシュ照合Cookieで落とし所つけるの現実解として参考になるわ",
+          "tags": [],
+          "timestamp": "2026/12/25 20:02"
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:27:01.145681+00:00"
+    },
+    {
+      "id": "h_3ed13a9a",
+      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "domain": "gigazine.net",
+      "bookmarkCount": 6,
+      "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手...",
+      "commentPageUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "comments": [],
+      "fetchedAt": "2026-12-25T13:27:01.762463+00:00"
     }
   ],
-  "lastCollection": "2026-12-25T05:30:05.222117+00:00"
+  "lastCollection": "2026-12-25T13:27:01.991502+00:00"
 }
