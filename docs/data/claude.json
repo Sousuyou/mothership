@@ -1,43 +1,13 @@
 {
   "items": [
     {
-      "id": "cc_b5ee0b4a",
-      "title": "Claude課金版で議事録を作らせた実測：誤りは無料版と同じ1件だった",
-      "url": "https://zenn.dev/komichiseisaku/articles/d501c842f2c005",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652917+00:00",
-      "excerpt": "結論から書きます。同じ文字起こしをClaudeの課金版（Pro）に渡して議事録を作らせたところ、議事録化の誤りは1件で、無料版と同数でした。課金しても誤りは減らず、間違う場所が変わっただけです。ただし課金版だけ、文字起こしの表記揺れに自分で注意書きを付ける、という無料版にない動きがありました。 この記事は、AI道具の実験室で公開している実測（実験16）のZenn版です。条件と数字は元記事の記録のま"
-    },
-    {
-      "id": "cc_fb82862d",
-      "title": "Claude Code が英語で返してくるのを、お願いではなく Stop hook で止めた",
-      "url": "https://zenn.dev/kumukumu/articles/aiplay-japanese-stop-hook",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652677+00:00",
-      "excerpt": "Claude Code に「返事は日本語で」と頼んでいても、長い作業の終わりに、ふと英語で報告してくることがあります。 指示ファイル（CLAUDE.md）にも、メモリにも「出力は常に日本語」と何度も書きました。それでも、長い作業の締めくくりで、また英語に戻ります。 お願いを増やすのはやめて、Stop hook で機械的に止めることにしました。この記事は、その仕組みと、作るときに気をつけたことのメモ"
-    },
-    {
-      "id": "cc_082ae305",
-      "title": "Claude ProjectsのPauseで止まらない作業",
-      "url": "https://zenn.dev/student_blog/articles/claude-projects-pause-local-thread",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652541+00:00",
-      "excerpt": "Claude Projectsで、コードの調査とアプリの動作確認を同時に頼んだあとで、対象のバージョンが違うと気づいた。両方を止めるには、プロジェクトの「Pause」を押せば十分でしょうか。 Remote Controlで手元のPCに任せた作業は、Pauseを押しても続きます。 その作業を止めるには、該当するスレッドのノートPCのアイコンから「Disconnect」を選びます。 逆に、PCをスリー"
-    },
-    {
       "id": "cc_cd31a490",
       "title": "すきま時間に AI とキャリアの棚卸し。運転中に Claude の音声と自作の MCP サーバーで想定問答を 8 問作った",
       "url": "https://zenn.dev/yamamotosaishu/articles/claude-voice-mcp-interview-qa",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652389+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746277+00:00",
       "excerpt": "先日、車を運転しながら、面接の想定問答を 8 問作りました。使ったのは、Claude のスマホアプリの音声の会話と、私が作って運用している CareerCentral AI の MCP サーバーです。私が声で話した内容を Claude が文章に整えて、そのまま私のサービスの想定問答に保存する、という流れです。保存の時刻で見ると、1 問目を保存してから 8 問目を保存するまでが約 30 分でした。用"
     },
     {
@@ -47,7 +17,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652254+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746219+00:00",
       "excerpt": "皆さんこんにちは。鳳エンジニアリングの粉川です。 前回の記事で、AI動画スタジオ「Nereo」を使って自社サービス「TrustScope」のX広告用動画を作成した記録を書きました。 今回はその続編として、「Nereoで作った動画」と「通常のClaudeで組んだ動画」を実際にX広告で同じ期間・ほぼ同じ予算で配信してみたら、結果に差が出るのか？ を検証してみたレポートです。 結論から言うと、クリック数"
     },
     {
@@ -57,7 +27,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.652126+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746184+00:00",
       "excerpt": "Claude Codeの作者であるBoris Cherny氏（@bcherny）が、2026年12月24日（日本時間）に、現在のClaude Codeの使い方を12個のTipsとしてXに投稿しました。 この記事では、スレッド本体と、会話欄での本人の返信をもとに内容を整理します。投稿順ではなく、テーマごとに並べ替えています。見出し末尾の番号は元スレッドのTips番号です。 本文は投稿の要約です。機能"
     },
     {
@@ -67,7 +37,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651961+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746146+00:00",
       "excerpt": "Claude Codeの使い方やハーネス設計については、すでに多くの資料があります。ただ、「指示ファイルは何行がよいか」「失敗したらルールを足すべきか」といった点は、資料によって言うことが違います。 そこで、次の3つを読み比べ、共通する点と食い違う点を整理しました。 3資料に共通するのは、指示は短く保ち、守らせたいことは仕組みで強制し、失敗をエージェントに返して直させるという方針です。食い違う点は"
     },
     {
@@ -77,7 +47,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651793+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746102+00:00",
       "excerpt": "Opus 5.6 / Sonnet 5.6 は、5.5 からモデル ID を差し替えるだけでは動かないことがある。公式の「What's new」は、Opus 5.6 で8件、Sonnet 5.6 で9件の破壊的変更を挙げている 多くのコードに効くのは3つ。thinking が常にオンで、レスポンスが thinking ブロックから始まる（content[0].text が壊れる）、過去ターンを書き"
     },
     {
@@ -87,7 +57,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651619+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746060+00:00",
       "excerpt": "確定した上半身。上が灰色、下が色つき。正面、横、後ろ。 「サトシ」は、『バレずに筋トレしろ』というゲームに出てくるマッチョな男です。頭の下敷きをTripoで1回作り、残りはClaude Opus 5.6と作りました。 上半身を作るとき、最初は筋肉の境目に線を引いて、そこを溝として彫りました。彫った線は影にはなりますが、筋肉のふくらみには見えませんでした。matap studio でやり直した手順を"
     },
     {
@@ -97,7 +67,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651451+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.746018+00:00",
       "excerpt": "Anthropic の認定資格 Claude Certified Architect – Foundations（CCAR-F） を受験して合格しました。スコアは 876 / 1000 です（合格ラインは 720）。 勉強は、Claude Code の上に自分で作った学習環境で進めました。講義をする、演習を進める、学習の記録をつける、といった仕組みを Claude Code のスキルやスラッシュコ"
     },
     {
@@ -107,7 +77,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651303+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.745978+00:00",
       "excerpt": "株式会社キカガクでソフトウェアエンジニアをしています、茂木 駿太です。普段は法人向けの e ラーニングサービス AIDX-Navi の開発を担当しています。 前回の記事では、チームの Claude Code のトークン消費を測り、設定のスリム化と会話の区切り方を見直しました（前回の記事はこちら）。ただ、1 回測って対策を入れても、放っておけば数週間で元に戻ります。 そこで今回は、会話の中身を外に出"
     },
     {
@@ -117,38 +87,8 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.651131+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.745940+00:00",
       "excerpt": "Claudeに3Dの設計ができる「3D Builds」が追加されたので、Claude Codeから使って、二階建てのモデルハウスを実際の大きさで作ってみました。 前半では完成したモデルハウスを紹介し、後半では3D BuildsとBlenderの使い分けなど、技術的な話をします。 延べ床面積が約162m²（約49坪）の二階建てです。ブラウザで開くと、家の中を目の高さで自由に歩けます。 「おまかせ」と"
-    },
-    {
-      "id": "cc_94b83cb1",
-      "title": "「落ちるチェック」を渡したら、Claude Code は文字崩れを自分で直せるのか試してみた",
-      "url": "https://zenn.dev/kitadesign/articles/astryx-overflow-check",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560969+00:00",
-      "excerpt": "こんにちは、kitadesignです！ 前回、AI 向けデザインシステム Astryx を試すために、Claude Code に同じ売上ダッシュボードを 3 パターン × 3 回作らせてみました。 そのうち、Astryx の部品と使い方の手引きをセットで渡したパターンに、こんな崩れが残ってたんですよね、、 テーマを変えると、注文番号が「ORD-1…」と見切れる スマホ幅だと、金額が「￥1,234,"
-    },
-    {
-      "id": "cc_f8cc8de7",
-      "title": "Claude CodeにAddnessのMCPをつなぎ、読み取りだけ確認なしで使い始める",
-      "url": "https://zenn.dev/addness/articles/6f3f16505dcd33",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560856+00:00",
-      "excerpt": "この記事は Addness を提供しているアドネス株式会社が書いています。文章の作成には生成AIを使い、コマンドの出力は下の環境で実際に動かしたものを載せています。 Claude Codeからチームのタスクを読むには、ターミナルで次の3つを順に実行します。APIキーの作成は要りません。 最後のコマンドで ✔ Connected と出れば、つながっています。ここまで済んだ人は、手順3の後半から読んで"
-    },
-    {
-      "id": "cc_1d092f46",
-      "title": "【ハーネスエンジニアリング】Claude Codeにルールを守らせながらHR SaaSを作ってみた",
-      "url": "https://zenn.dev/t_miyashita/articles/1ae9755a6310d4",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560783+00:00",
-      "excerpt": "表題のとおりですが、個人開発でマルチテナント型のHR SaaS（タレントマネジメントシステム）を作成しました。 実装のかなりの部分をClaude Codeに任せているのですが、渡したルールが守られないことがあったので、自動で確認する仕組みを作りました。 こういった取り組みは「ハーネスエンジニアリング」と呼ばれているようなので、今回はその内容を中心にまとめさせて頂きます。 （AIに渡すルールやチェッ"
     },
     {
       "id": "cc_c5a1056c",
@@ -157,38 +97,38 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560689+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.745903+00:00",
       "excerpt": "Claude Duetは、頼む前に自分から動いてくれるClaudeのアプリや。カレンダーやメールを見て、「この返信の下書き、作りましょか」と先に声をかけてくる。 使ってみて、ワイの中での置き場所は決まった。メールや予定みたいな雑務はDuet、込み入った作業は今までどおりClaude Codeや。 この記事では、そう分ける理由と、似た機能であるChatGPTのdotsとの違い、任せるときに気をつけた"
     },
     {
-      "id": "cc_14bb3ad1",
-      "title": "DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude",
-      "url": "https://zenn.dev/boluoji/articles/d82268ccc6a9d8",
+      "id": "cc_108ff267",
+      "title": "Claude Projectsで完成した2026開発フローの最終系",
+      "url": "https://zenn.dev/nishisuke/articles/fe3c19d82f1bf6",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560595+00:00",
-      "excerpt": "CLIベースのAIコーディングエージェントを日常の開発に組み込むと、長時間のコード生成やリファクタリングを走らせたまま席を離れる場面が必ず出てきます。その際、手元のスマートフォンから進捗を確認して次のコマンドを承認したいものの、ローカルのソースコードやシェル権限を外部のクラウド中継サーバーへ預ける設計には踏み切りにくいのが実情です。 オープンソースのコミュニティクライアントであるDSH Goは、こ"
+      "fetchedAt": "2026-12-29T01:40:05.745867+00:00",
+      "excerpt": "今やるべきことを確認、検討する Claude Projectsが返してくる質問などに対応 一部PRのApprove 本番デプロイのApprove Slack対応 biz役のAIに取り組む方針を考えさせる。月1ブラッシュアップする pdm役AIが1の方針と現実装を照らし合わせやるべきタスクを生み出す PdMやエンジニアなど他の人間から降ってきたタスクと2のタスクをClaude Projectsにまと"
     },
     {
-      "id": "cc_e106e578",
-      "title": "チェックポイント入門｜Claude Codeで変更を巻き戻す仕組みを公式ドキュメントで整理",
-      "url": "https://zenn.dev/ai_lab_0358/articles/checkpointing-intro",
+      "id": "cc_b169fb88",
+      "title": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
+      "url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560530+00:00",
-      "excerpt": "3行まとめ チェックポイントは、Claudeが編集したファイルの復元ポイントです。ターンを開始するプロンプトごとに自動で作られ、セッション内の直近100件分が保持されます 巻き戻しは /rewind（別名 /undo）でメニューを開き、「コードと会話の両方」「会話のみ」「コードのみ」から戻す範囲を選べます。要約で文脈だけを圧縮する使い方もあります Bashだけで変更されたファイルやサブエージェント"
+      "fetchedAt": "2026-12-29T01:40:05.745829+00:00",
+      "excerpt": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScr"
     },
     {
-      "id": "cc_745d18a1",
-      "title": "AIエージェントに「進め方」を教える——Claude Codeのsuperpowersでブログ運用の仕組みを作った話",
-      "url": "https://zenn.dev/satori_tech/articles/66c40148b994a1",
+      "id": "cc_3bfad346",
+      "title": "Claudeに個人AIメディアの日々の運用を任せてみた：Googleドライブを「頭脳」にした運用フローの全体像",
+      "url": "https://zenn.dev/aidol_315/articles/5a71a31fdbafdf",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560464+00:00",
-      "excerpt": "Claude Codeに「〇〇を作って」と頼むと、たいてい即座にファイルを書き始めます。速いです。ただ、しばらく待って出てきたものを見て、こう思ったことはないでしょうか。 「動くけど、頼みたかったのはこれじゃない」 原因はモデルの賢さ不足ではないことが多い、というのが私の実感です。こちらが渡した情報が足りていない、あるいは「どういう順番で進めるか」の合意がないまま走り出している。人間の開発でも、要"
+      "fetchedAt": "2026-12-29T01:40:05.745725+00:00",
+      "excerpt": "「AIに作業を任せてみたいけど、どこまで任せていいのか分からない」。そんな迷いを持っている人は、きっと多いと思います。 AI WORKラボ編集部です。私たちは、AIツールの使い方・料金・仕事での活かし方をまとめるメディア「AI WORKラボ」を運営しています。 このメディアでは、記事の企画・執筆・公開、SNSの投稿案づくり、数字の記録といった日々の運用の大部分を、AIアシスタントのClaudeに任"
     },
     {
       "id": "cc_8a1728b5",
@@ -197,7 +137,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560397+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.717991+00:00",
       "excerpt": "Claude Codeは、作業フォルダより上にあるCLAUDE.mdも起動時に全部読みます。自分は複数のプロジェクトを入れた親フォルダのCLAUDE.mdに「テストはまだ無い」と書いたまま、テストを入れたあとも22日間気づいていませんでした。 CLAUDE.mdがいつ読まれるのかを、親フォルダ・作業フォルダの直下・サブフォルダに別々の合言葉を書いて確かめました。起動時に渡っていたのは親と直下の2つ"
     },
     {
@@ -207,7 +147,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560325+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.717955+00:00",
       "excerpt": "同じ Skill を、いくつものリポジトリにコピーしていませんか？🧐 1つ直すたびに全部を直して回るのは、少し面倒ですよね。 2026年12月18日の Claude Code 2.1.353 で、MCP サーバーから Skill を配る機能が正式提供になりました。 サーバーにつなぐだけで、/docs:brief のような形で Skill を呼べます。 では、手元の Skill を MCP に移せば"
     },
     {
@@ -217,8 +157,38 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T16:03:23.560211+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.717903+00:00",
       "excerpt": "水面: 川・池・海に水面がつくようになりました。桟橋や埋め立て地は「更地」で陸にできます 3Dモデル: GLB を取り込んで町に置けるようになりました 写真で見る: 編集ページで撮った完成イメージを、拡大・縮小して確認できるようになりました 自分の家の周りを、3Dで再現して、徘徊してみたかった 今年の冬休みの題材を探していた そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開"
+    },
+    {
+      "id": "cc_02f850ed",
+      "title": "Claude Codeの定期実行で、ニュース・雑学・考察を毎日Discordに届ける",
+      "url": "https://zenn.dev/trainwindow/articles/0f1d1d10e84f32",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T01:40:05.717846+00:00",
+      "excerpt": "ニュースアプリが続かなかったので、毎日使っているDiscordに、AIが選んで書いた読み物を届けてもらうことにしました。11月から動かして直してきたことを、設計を中心に書きます。 届け先は自分しか入っていないDiscordのサーバーです。 サーバーは立てていません。Claude Codeのスケジュールされたタスク（以前の名前はルーティン）が、決めた時刻にクラウドで動きます。 タスクは配信ごとに1つ"
+    },
+    {
+      "id": "cc_3b7088d9",
+      "title": "Claude Codeのガードフックを正規表現で書いたら、2巡のレビューで7通りすり抜けた",
+      "url": "https://zenn.dev/devlog/articles/regex-guard-hook-bypass",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T01:40:05.717766+00:00",
+      "excerpt": "Claude CodeのPreToolUseフックで、Bashのコマンド文字列を正規表現で見て危ない操作を止める。手軽なので私もよく書きます。ただ、これは壁ではありません。同じ意味のコマンドの書き方がほぼ無限にあるので、塞いでも塞いでも裾野が残ります。 私が書いた「保護ブランチへの git push を確認に落とすフック」は、2巡のレビューで7通りの抜け道が見つかりました。1巡目で塞いだ修正が、2"
+    },
+    {
+      "id": "cc_3323bab8",
+      "title": "Claude Code の無人運転ハーネス Okloom は、なぜこの構成なのか",
+      "url": "https://zenn.dev/satoh_y_0323/articles/ef51c85a8b44d4",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T01:40:05.717698+00:00",
+      "excerpt": "前回の記事で、Claude Code に Issue を渡して PR まで作らせるハーネス、Okloom（オーケールーム）の v0.3.0 を紹介しました。 そのあと、X で中国語で紹介してくださった投稿を見つけました。投稿の最後にあったのは、「型チェックや E2E のスクリーンショット、独立した判定役を作業するエージェントの外に置くことは、チームが AI に PR を任せるための最低条件と言える"
     },
     {
       "id": "cc_338ca041",
@@ -227,7 +197,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-12-03T18:19:21+09:00",
-      "fetchedAt": "2026-12-28T16:03:24.220756+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.960024+00:00",
       "excerpt": "Claudeが公開している技術ブログclaude.devを日本語訳したサイトを公開しました。 claude.dev 日本語訳 作成・公開した経緯 私は日頃ClaudeやClaude Codeを使って仕事をしています。 Claudeに関するスキルのキャッチアップとしてなるべ..."
     },
     {
@@ -237,7 +207,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-07T10:02:34+09:00",
-      "fetchedAt": "2026-12-28T16:03:24.220826+00:00",
+      "fetchedAt": "2026-12-29T01:40:05.960068+00:00",
       "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claude Cod..."
     },
     {
@@ -247,7 +217,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-03T04:27:29+09:00",
-      "fetchedAt": "2026-12-28T16:03:24.463554+00:00",
+      "fetchedAt": "2026-12-29T01:40:06.196176+00:00",
       "excerpt": "Official Claude Code Extension Compromise: Security Advisory という記事を読み、開発者が日常的に利用するエディタ拡張機能に潜むリスクについて、改めて整理しておく必要があると感じました。 開発環境が直接狙われるのは、..."
     },
     {
@@ -257,7 +227,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-28T23:34:14+09:00",
-      "fetchedAt": "2026-12-28T16:03:24.463642+00:00",
+      "fetchedAt": "2026-12-29T01:40:06.196221+00:00",
       "excerpt": "月末になると必ず発生する「あの作業」 月末が近づくたびに、こういう状況になっていませんか？ 「今月もExcelの集計シートを手動で更新しないといけない。各担当者のデータを一つひとつ貼り付けて、合計を確認して、グラフを更新して……」 私もそうでした。月次の売上集計は、業務と..."
     },
     {
@@ -267,9 +237,9 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-21T22:38:52+09:00",
-      "fetchedAt": "2026-12-28T16:03:24.463707+00:00",
+      "fetchedAt": "2026-12-29T01:40:06.196313+00:00",
       "excerpt": "定型メール返信を自動化して週2時間を取り戻した方法【Claude Code実践】 受信トレイに吸われ続けた時間 「返信はすぐにしなければ」と思いながら、1通メールを書き始めると10分経っている。そんな経験はないでしょうか。 商談のお礼、資料送付の案内、問い合わせへの返答..."
     }
   ],
-  "lastCollection": "2026-12-28T16:03:24.463722+00:00"
+  "lastCollection": "2026-12-29T01:40:06.196329+00:00"
 }
