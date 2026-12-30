@@ -1,33 +1,13 @@
 {
   "items": [
     {
-      "id": "cc_28cbe5e2",
-      "title": "Claude Codeの定期実行が黙って止まる8つの形と、気づくための見張り1本",
-      "url": "https://zenn.dev/kazuyuki_ai_lab/articles/e27430a5b1d6b3",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999832+00:00",
-      "excerpt": "夜に回していた取り込みの仕事が、1か月ほど毎晩失敗していました。その間、Windowsのタスクスケジューラの結果は毎晩「成功（0x0）」でした。 起動はできていたからです。中で何が起きたかは、その表示には出ません。 この記事では、定期実行が「エラーを出さずに止まる」形を8つに分けて、直し方と一緒に並べます。最後に、終了コードではなく出力ファイルを見る見張りを1本、全文で載せます。 形3・4は Cl"
-    },
-    {
-      "id": "cc_a25a26dc",
-      "title": "2027年1月のAI API値上げ・提供終了まとめ（Gemini・OpenAI・Claude）",
-      "url": "https://zenn.dev/tetra_hy0635/articles/2a243f96e99273",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999725+00:00",
-      "excerpt": "2027年1月は、Gemini・OpenAI・Claude の API で値上げと提供終了が続きます。放っておくと、Gemini 3.8 Flash は請求が2倍になり、gpt-4o や Claude Opus 4.5 を呼んでいるコードは動かなくなります。 見落としやすいのは、単価の下がるモデルへ移っても請求が増えるケースです。この記事では、1月の日程と、手元のコードが対象かどうかを調べる検索コ"
-    },
-    {
       "id": "cc_2414b41a",
       "title": "Claude Codeが書き換えたファイルは全部元に戻せる？--rewind-filesで試してみた",
       "url": "https://zenn.dev/parsetree/articles/claude-code-rewind-files-bash-changes",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999635+00:00",
+      "fetchedAt": "2026-12-30T23:27:29.992597+00:00",
       "excerpt": "Claude Code が書き換えたファイルを巻き戻しても、全部は元に戻りませんでした。試したのは画面の /rewind ではなく、公式のコマンド --rewind-files です（2026-12-28、各3回）。分かれ目は、Claude がそのファイルを先に Edit や Write（ファイルを編集する専用のツール）で触っていたかどうかでした。 画面で /rewind を開いた時の結果と表示は"
     },
     {
@@ -37,68 +17,8 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999552+00:00",
+      "fetchedAt": "2026-12-30T23:27:29.992515+00:00",
       "excerpt": "米国株の決算分析や未上場スタートアップの資金調達リサーチを Claude Code / Claude Desktop で自動化しようとすると、多くの開発者が「金融APIの月額課金が高すぎる」「SECのHTML/XBRLが生のままではトークンを消費しすぎる」という壁にぶつかります。 実は、米国証券取引委員会（SEC）の公式 EDGAR JSON API（data.sec.gov / efts.sec"
-    },
-    {
-      "id": "cc_5ed1a787",
-      "title": "Claude Code・CursorのMCPエージェントがAI動画API予算を溶かすのを防ぐ実践ガイド【上限ガードレール設計】",
-      "url": "https://zenn.dev/cnych/articles/de69c6e202fa82",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999416+00:00",
-      "excerpt": "エージェント用シェルやCIスクリプトに次のハード上限付きCLIコマンドを1行仕込むだけで、リアルタイム見積もりが $1.50 を超えた場合（または非対話環境で --max-cost 未指定の場合）に、1セントも課金される前に 終了コード 6 で即座に実行を中断できます。 また、CLIではなく Claude Code・Cursor・Claude Desktop 上で Remote MCP を使ってい"
-    },
-    {
-      "id": "cc_c77e7e67",
-      "title": "2027年1月に終了する OpenAI・Claude・Gemini のモデル：名前の置き換えで済むもの、済まないもの",
-      "url": "https://zenn.dev/it_navi/articles/ai-models-shutdown-january-2027",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999334+00:00",
-      "excerpt": "2027年1月は AI の API でモデルの終了が続きます。OpenAI の gpt-4o と gpt-4.1 は1月14日、Claude Opus 4.5 は1月22日、Vertex AI の Gemini 3.6 Flash と 3.7 Flash は1月28日です。 言語や OS のサポート終了と違い、終了日を過ぎたモデルへのリクエストは、OpenAI や Anthropic の API "
-    },
-    {
-      "id": "cc_761b2641",
-      "title": "Claude Code の承認ボタンに張り付かないための設定3つ",
-      "url": "https://zenn.dev/lovebird/articles/52dc7876257710",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999261+00:00",
-      "excerpt": "AI に任せたはずなのに、画面の前で「実行していいですか？」を押し続けている。気づいたら、任せる前より時間が溶けている。 note の記事を260本ほど調べたら、同じ悩みがいくつも並んでいました。承認を押し続けて、平日は15分しか触れない。4日間止まっていたのに気づかなかった、などです。 この記事では、私が実際に使っている設定を、効く順番に3つ並べます。どれも Anthropic の公式の説明（2"
-    },
-    {
-      "id": "cc_0d729338",
-      "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
-      "url": "https://zenn.dev/office_canard/articles/4f6429816b3988",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999197+00:00",
-      "excerpt": "縦に長いスクショをClaudeに渡すと、細かい文字を読み違えることがあります。原因の一つは、画像が読まれる前に縮小されることです。どこまで縮むのかを計算しました。 Anthropicの公式資料には、2つの上限が書かれています。 画像は28×28pxのマスに分けられ、1マスが1トークンです。どちらかの上限を超えると、縦横比を保ったまま、両方に収まる大きさまで縮みます。 縦長の画像では、先に長い辺の上"
-    },
-    {
-      "id": "cc_46fb4b7a",
-      "title": "用途と面積を入れると、必要な消防設備が出るHTMLをClaudeと作った",
-      "url": "https://zenn.dev/hitomi_mep/articles/shobo-check-html-claude",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999127+00:00",
-      "excerpt": "建築設備の設計をしています。消防設備がどれだけ要るかは、建物の用途や延べ面積、階数で決まります。私は毎回、消防法施行令の条文と表を見ながら確かめていて、地味に時間がかかっていました。 そこで、確認用のツールをClaudeに作ってもらいました。この記事では、どう頼んで、何ができて、どこが良かったかを書きます。 私がClaudeに送ったのは、この一文だけです。 消防設備の自動確認ツール欲しい！面積、用"
-    },
-    {
-      "id": "cc_b9fb2aac",
-      "title": "Claude Skills over MCPを試してみた：Azureに置いたスキルをclaude.aiから使う",
-      "url": "https://zenn.dev/seiuchi3939/articles/claude-skills-over-mcp-azure-4b7d",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.999047+00:00",
-      "excerpt": "Claudeのスキル（作業手順書）を、MCPサーバから配れる「Skills over MCP」を試してみました。 結論： Azureに置いたスキルを、claude.aiから使えました。「引き継ぎメモを作って」と頼むだけで、Claudeが自分でスキルを選び、手順書と参照ファイルをサーバから読み込んでいます。自分のPCにスキルのファイルを置く必要はありません。 検証日：2026年12月30日 Clau"
     },
     {
       "id": "cc_08498971",
@@ -107,18 +27,8 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.941129+00:00",
+      "fetchedAt": "2026-12-30T23:27:29.992450+00:00",
       "excerpt": "「AI討論 MAGI Games 開発記」の番外編、8本目です。本編は第1回から第16回まで。この記事は、本編を読んでいなくても読めるように書きました。モデルが新しくなった1週間の、観察の記録です。 毎朝3時に、Claude Code を自動で動かしています。使うモデルは「opus」「sonnet」という呼び名で指定していました。12月23日の朝、その呼び名の指す先が、新しいモデルに替わりました。"
-    },
-    {
-      "id": "cc_8f293bf5",
-      "title": "Codex の会話を Claude Code に引き継ぐ：co handoff でセッションを渡す方法",
-      "url": "https://zenn.dev/connectonion/articles/f1075d51285310",
-      "domain": "zenn.dev",
-      "source": "Zenn",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.941065+00:00",
-      "excerpt": "ターミナルでコードを書いていると、Codex で方針をじっくり詰めたあと、続きの実装は Claude Code でやりたくなることがあります。ところが、いざ切り替えようとすると、長いやり取りをまるごとコピーして貼り直すしかありません。途中まで調べた不具合を同僚に渡すときも同じで、スクリーンショットを何枚か撮り、説明を書き足して送っても、受け取った側は結局「ここまで何が決まっていたんでしたっけ」と聞"
     },
     {
       "id": "cc_377b8b1b",
@@ -127,7 +37,7 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.940951+00:00",
+      "fetchedAt": "2026-12-30T23:27:29.992389+00:00",
       "excerpt": "Claude Codeを利用していると、キャッシュによってトークン消費が抑えられるという説明を目にします。しかし、キャッシュには5分と1時間という二つのTTL（Time To Live：有効期間）があり、それぞれ料金も異なります。これだけを聞くと、利用者がプロンプトを送信するたびにTTLを選択するのか、Claude Codeが利用状況を分析して選択するのか、あるいはクラウド側が判断するのかが分かり"
     },
     {
@@ -137,18 +47,118 @@
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.940879+00:00",
+      "fetchedAt": "2026-12-30T23:27:29.992328+00:00",
       "excerpt": "同じ頼み方をしているのに、AIが毎回違うことをする。そんな壁に当たった、プログラミングをしない人向けの本です。指示書の育て方、危ない動作を仕組みで止める方法、別のAIによる確認、引き継ぎの記録の残し方を、実際に起きた失敗と直し方をもとに説明します。第1章と第2章は無料で読めます。本文の作成にはAI（Claude）を使っています。"
     },
     {
-      "id": "cc_fd4a2c15",
-      "title": "一人でチーム開発：Claude Code と GitHub Copilot の Project で UE ゲームを作る",
-      "url": "https://zenn.dev/lushlife/articles/11-github-copilot-app-project",
+      "id": "cc_5ed1a787",
+      "title": "Claude Code・CursorのMCPエージェントがAI動画API予算を溶かすのを防ぐ実践ガイド【上限ガードレール設計】",
+      "url": "https://zenn.dev/cnych/articles/de69c6e202fa82",
       "domain": "zenn.dev",
       "source": "Zenn",
       "publishedAt": null,
-      "fetchedAt": "2026-12-30T13:57:05.940410+00:00",
-      "excerpt": "はじめまして、kotch です。 GitHub Copilot / Unreal Engine / Blender を利用して、ゲームを開発しています。 このチャンネルでは、開発の中で学んだことを共有していきます。 一人でゲームを作っていると、企画を考え、不具合を直し、テストを回し、宣伝の文まで書くことになります。不具合を追っている途中で宣伝の話を始めると、どこまで進んでいたかを思い出すだけで、ひ"
+      "fetchedAt": "2026-12-30T23:27:29.992235+00:00",
+      "excerpt": "エージェント用シェルやCIスクリプトに次のハード上限付きCLIコマンドを1行仕込むだけで、リアルタイム見積もりが $1.50 を超えた場合（または非対話環境で --max-cost 未指定の場合）に、1セントも課金される前に 終了コード 6 で即座に実行を中断できます。 また、CLIではなく Claude Code・Cursor・Claude Desktop 上で Remote MCP を使ってい"
+    },
+    {
+      "id": "cc_c77e7e67",
+      "title": "2027年1月に終了する OpenAI・Claude・Gemini のモデル：名前の置き換えで済むもの、済まないもの",
+      "url": "https://zenn.dev/it_navi/articles/ai-models-shutdown-january-2027",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.992154+00:00",
+      "excerpt": "2027年1月は AI の API でモデルの終了が続きます。OpenAI の gpt-4o と gpt-4.1 は1月14日、Claude Opus 4.5 は1月22日、Vertex AI の Gemini 3.6 Flash と 3.7 Flash は1月28日です。 言語や OS のサポート終了と違い、終了日を過ぎたモデルへのリクエストは、OpenAI や Anthropic の API "
+    },
+    {
+      "id": "cc_0d729338",
+      "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
+      "url": "https://zenn.dev/office_canard/articles/4f6429816b3988",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.992066+00:00",
+      "excerpt": "縦に長いスクショをClaudeに渡すと、細かい文字を読み違えることがあります。原因の一つは、画像が読まれる前に縮小されることです。どこまで縮むのかを計算しました。 Anthropicの公式資料には、2つの上限が書かれています。 画像は28×28pxのマスに分けられ、1マスが1トークンです。どちらかの上限を超えると、縦横比を保ったまま、両方に収まる大きさまで縮みます。 縦長の画像では、先に長い辺の上"
+    },
+    {
+      "id": "cc_46fb4b7a",
+      "title": "用途と面積を入れると、必要な消防設備が出るHTMLをClaudeと作った",
+      "url": "https://zenn.dev/hitomi_mep/articles/shobo-check-html-claude",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.992004+00:00",
+      "excerpt": "建築設備の設計をしています。消防設備がどれだけ要るかは、建物の用途や延べ面積、階数で決まります。私は毎回、消防法施行令の条文と表を見ながら確かめていて、地味に時間がかかっていました。 そこで、確認用のツールをClaudeに作ってもらいました。この記事では、どう頼んで、何ができて、どこが良かったかを書きます。 私がClaudeに送ったのは、この一文だけです。 消防設備の自動確認ツール欲しい！面積、用"
+    },
+    {
+      "id": "cc_b9fb2aac",
+      "title": "Claude Skills over MCPを試してみた：Azureに置いたスキルをclaude.aiから使う",
+      "url": "https://zenn.dev/seiuchi3939/articles/claude-skills-over-mcp-azure-4b7d",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.991925+00:00",
+      "excerpt": "Claudeのスキル（作業手順書）を、MCPサーバから配れる「Skills over MCP」を試してみました。 結論： Azureに置いたスキルを、claude.aiから使えました。「引き継ぎメモを作って」と頼むだけで、Claudeが自分でスキルを選び、手順書と参照ファイルをサーバから読み込んでいます。自分のPCにスキルのファイルを置く必要はありません。 検証日：2026年12月30日 Clau"
+    },
+    {
+      "id": "cc_761b2641",
+      "title": "Claude Code の承認ボタンに張り付かないための設定3つ",
+      "url": "https://zenn.dev/lovebird/articles/52dc7876257710",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.962474+00:00",
+      "excerpt": "AI に任せたはずなのに、画面の前で「実行していいですか？」を押し続けている。気づいたら、任せる前より時間が溶けている。 note の記事を260本ほど調べたら、同じ悩みがいくつも並んでいました。承認を押し続けて、平日は15分しか触れない。4日間止まっていたのに気づかなかった、などです。 この記事では、私が実際に使っている設定を、効く順番に3つ並べます。どれも Anthropic の公式の説明（2"
+    },
+    {
+      "id": "cc_ae061814",
+      "title": "TaroBird 1.16.2：独自ドメインでMuseとGrok BotをClaude Code、Codex、Antigravityにつなぐ",
+      "url": "https://zenn.dev/deveric_ai/articles/ca5ac50564b9b8",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.962397+00:00",
+      "excerpt": "TaroBird 1.16.2 では、自分で管理するドメインを使って Muse や Grok Bot などの外部アシスタントを接続できます。このアドレスは再起動後も変わらないため、外部アシスタントは同じドメインから、パソコン上の Claude Code、Codex、Antigravity に作業を依頼し、進捗の確認や結果の受け取りができます。 TaroBird は、チャットアプリ（IM）のようなオ"
+    },
+    {
+      "id": "cc_2ef555ad",
+      "title": "はじめてのMMMをClaude Codeで動かす",
+      "url": "https://zenn.dev/wise_nyaa2761/articles/ai-mmm-01-first-run",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.962237+00:00",
+      "excerpt": "どの広告が効いているのか、楽に知りたい。できればAIに任せたい。そう思ってMMM（マーケティング・ミックス・モデリング）を調べると、出てくるのは統計の言葉ばかり。これでは手が止まります。 連載「AIに任せるMMM」は、そこを何とかするためのものです。目指すのは、AIのClaude Codeに一度頼めば、Google Cloudで分析が動き、報告の下書きまで返ってくる形です。 とはいえ、いきなり全部"
+    },
+    {
+      "id": "cc_2855401f",
+      "title": "「Macの負担を減らしたい」TAKTのリモートワーカーをClaudeのクラウドで動かせるようになりました！",
+      "url": "https://zenn.dev/kanae_chaika/articles/takt-remote-worker-claude-cloud",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.962148+00:00",
+      "excerpt": "16GB の Mac では、AI 駆動開発をしているだけで、スワップが 20GB 前後になることもしばしばで、さらに TAKT で run を3つほど同時に動かすと、重くなって時間がかかりすぎることがありました。 メモリの多い Mac に買い換えるしかないのか、それとも、ほかに方法はないのか。 いろいろ検討して、たどり着いたのが TAKT のリモートワーカーです。 試してみたところ、TAKT のタ"
+    },
+    {
+      "id": "cc_e658d58f",
+      "title": "寝ているあいだも Claude Code にチケットを進めてほしいのに、すぐ止まってしまうので hook で止まらせないようにした",
+      "url": "https://zenn.dev/satoyoshi/articles/mapsmile-night-loop-pm",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.962075+00:00",
+      "excerpt": "この記事は MapSmile Advent Calendar 2026 の17日目の記事。 Claude Code を /loop（同じ作業を自動で繰り返させるコマンド）で一晩中動かしている、という投稿や記事をよく目にするようになった。けれども僕は、ずっと試せずにいた。Claude Code は隣で見ていても確認や手直しがかなり要るので、目を離した一晩のあいだにまともに進むとは思えなかったからだ。"
+    },
+    {
+      "id": "cc_6bf81445",
+      "title": "Claude Code の hook で git push と .env の読み取りを止める設定",
+      "url": "https://zenn.dev/bytekiln/articles/a9ed5f2c65357d",
+      "domain": "zenn.dev",
+      "source": "Zenn",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-30T23:27:29.961888+00:00",
+      "excerpt": "AI エージェントにコードを任せていると、「勝手に push しないで」「.env は読まないで」とルールファイルに書きたくなります。書くのは有効ですが、それはお願いです。機械的に止めるには、権限設定の deny と、ツール実行前に走る hook を使います。 この記事では、次の2つを止める設定を、コピーして試せる形で紹介します。 git push（git -C . push のような書き方も含む"
     },
     {
       "id": "cc_338ca041",
@@ -157,7 +167,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-12-03T18:19:21+09:00",
-      "fetchedAt": "2026-12-30T13:57:06.215753+00:00",
+      "fetchedAt": "2026-12-30T23:27:30.226914+00:00",
       "excerpt": "Claudeが公開している技術ブログclaude.devを日本語訳したサイトを公開しました。 claude.dev 日本語訳 作成・公開した経緯 私は日頃ClaudeやClaude Codeを使って仕事をしています。 Claudeに関するスキルのキャッチアップとしてなるべ..."
     },
     {
@@ -167,7 +177,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-07T10:02:34+09:00",
-      "fetchedAt": "2026-12-30T13:57:06.215824+00:00",
+      "fetchedAt": "2026-12-30T23:27:30.226985+00:00",
       "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claude Cod..."
     },
     {
@@ -177,7 +187,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-11-03T04:27:29+09:00",
-      "fetchedAt": "2026-12-30T13:57:06.379568+00:00",
+      "fetchedAt": "2026-12-30T23:27:30.420633+00:00",
       "excerpt": "Official Claude Code Extension Compromise: Security Advisory という記事を読み、開発者が日常的に利用するエディタ拡張機能に潜むリスクについて、改めて整理しておく必要があると感じました。 開発環境が直接狙われるのは、..."
     },
     {
@@ -187,7 +197,7 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-28T23:34:14+09:00",
-      "fetchedAt": "2026-12-30T13:57:06.379644+00:00",
+      "fetchedAt": "2026-12-30T23:27:30.420720+00:00",
       "excerpt": "月末になると必ず発生する「あの作業」 月末が近づくたびに、こういう状況になっていませんか？ 「今月もExcelの集計シートを手動で更新しないといけない。各担当者のデータを一つひとつ貼り付けて、合計を確認して、グラフを更新して……」 私もそうでした。月次の売上集計は、業務と..."
     },
     {
@@ -197,9 +207,9 @@
       "domain": "qiita.com",
       "source": "Qiita",
       "publishedAt": "2026-04-21T22:38:52+09:00",
-      "fetchedAt": "2026-12-30T13:57:06.379733+00:00",
+      "fetchedAt": "2026-12-30T23:27:30.420784+00:00",
       "excerpt": "定型メール返信を自動化して週2時間を取り戻した方法【Claude Code実践】 受信トレイに吸われ続けた時間 「返信はすぐにしなければ」と思いながら、1通メールを書き始めると10分経っている。そんな経験はないでしょうか。 商談のお礼、資料送付の案内、問い合わせへの返答..."
     }
   ],
-  "lastCollection": "2026-12-30T13:57:06.379749+00:00"
+  "lastCollection": "2026-12-30T23:27:30.420798+00:00"
 }
